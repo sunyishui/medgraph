@@ -1,0 +1,72 @@
+[
+  {
+    "chunk": {
+      "id": "258d8d77-19df-5bde-9800-7ea8b5398645",
+      "document_id": "PMC6031728",
+      "propositions": [
+        "Supervised lifestyle interventions including dietary and exercise programs may be infeasible to implement in real-world settings.",
+        "This study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.",
+        "Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to groups: an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet educatn"
+      ],
+      "text": "Supervised lifestyle interventions including dietary and exercise programs may be infeasible to implement in real-world settings.\nThis study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.\nEighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to groups: an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet educatn",
+      "source_paragraphs": [
+        {
+          "index": 0,
+          "start": 0,
+          "end": 594,
+          "text": "Supervised lifestyle interventions, including dietary and exercise programs, may be infeasible to implement in real-world settings. Therefore, this study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management. Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet education group (D group, n=30), or a DASH and home-based exercise group (D+Ex group, n=27)."
+        }
+      ],
+      "metadata": {
+        "title": "Evaluation of Home-Based Lifestyle Modification for Blood Pressure Management",
+        "summary": "This study aimed at assessing the effectiveness of a home-based lifestyle modification intervention, specifically focusing on dietary and exercise programs. The research involved eighty-five patients aged over 20 years diagnosed with prehypertension,"
+      },
+      "tokens": 98
+    },
+    "extraction": {
+      "entities": [
+        {
+          "entity_name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+          "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+          "description": "A therapeutic procedure aimed at educating patients on the DASH diet for blood pressure management."
+        },
+        {
+          "entity_name": "BLOOD PRESSURE",
+          "entity_type": "CLINICAL ATTRIBUTE",
+          "description": "Blood Pressure is a physiological function that can be managed through lifestyle interventions and dietary approaches like DASH."
+        },
+        {
+          "entity_name": "PREHYPERTENSION OR MILD HYPERTENSION",
+          "entity_type": "DISEASE OR SYNDROME",
+          "description": "A population group of patients diagnosed with prehypertension or mild hypertension who participated in the study."
+        }
+      ],
+      "relationships": [
+        {
+          "src": "DIETARY APPROACHES TO STOP HYPERTENSION",
+          "tgt": "BLOOD PRESSURE",
+          "description": "The DASH diet is a therapeutic procedure used for managing blood pressure, which is a clinical attribute.",
+          "strength": "8"
+        },
+        {
+          "src": "PREHYPERTENSION OR MILD HYPERTENSION",
+          "tgt": "DASH DIET EDUCATION",
+          "description": "Patients diagnosed with prehypertension or mild hypertension were educated on the DASH diet as part of the study intervention.",
+          "strength": "7"
+        }
+      ],
+      "review_status": "unreviewed",
+      "source_binding": {
+        "tree": "working",
+        "source": "creat_graph_with_description.py",
+        "functions": [
+          "clean_str",
+          "extract_entities_with_description"
+        ],
+        "sha256": "c696fa38e231cc825fbadc472da3e768fe62163c4f3bf56e12dc9d944f3c0e8e",
+        "loading": "Original function bodies; dependency injection avoids unrelated framework backend imports."
+      },
+      "adapter": "Actual upstream task/parser; bounded JSON-to-tuple protocol; max5 entities/max3 relations"
+    }
+  }
+]

@@ -1,0 +1,36 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0002758",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0002758",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T005291",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "The mass or quantity of heaviness of an individual. It is expressed by units of pounds or kilograms."
+  },
+  "label" : {
+    "@language" : "en",
+    "@value" : "Body Weight"
+  },
+  "@context" : {
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    }
+  }
+}

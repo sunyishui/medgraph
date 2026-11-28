@@ -1,0 +1,96 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D012982",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000378", "http://id.nlm.nih.gov/mesh/Q000009", "http://id.nlm.nih.gov/mesh/Q000097", "http://id.nlm.nih.gov/mesh/Q000600", "http://id.nlm.nih.gov/mesh/Q000276", "http://id.nlm.nih.gov/mesh/Q000266", "http://id.nlm.nih.gov/mesh/Q000494", "http://id.nlm.nih.gov/mesh/Q000506", "http://id.nlm.nih.gov/mesh/Q000138", "http://id.nlm.nih.gov/mesh/Q000008", "http://id.nlm.nih.gov/mesh/Q000302", "http://id.nlm.nih.gov/mesh/Q000592", "http://id.nlm.nih.gov/mesh/Q000633", "http://id.nlm.nih.gov/mesh/Q000037", "http://id.nlm.nih.gov/mesh/Q000627", "http://id.nlm.nih.gov/mesh/Q000652", "http://id.nlm.nih.gov/mesh/Q000191", "http://id.nlm.nih.gov/mesh/Q000134", "http://id.nlm.nih.gov/mesh/Q000493", "http://id.nlm.nih.gov/mesh/Q000145", "http://id.nlm.nih.gov/mesh/Q000032", "http://id.nlm.nih.gov/mesh/Q000528", "http://id.nlm.nih.gov/mesh/Q000819" ],
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "/adv eff: coord with disease /etiol, not /chem ind; /defic = SODIUM /defic but consider also HYPONATREMIA; for intake of table salt index under SODIUM CHLORIDE, DIETARY"
+  },
+  "broaderDescriptor" : "http://id.nlm.nih.gov/mesh/D017670",
+  "dateIntroduced" : "1988-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "88"
+  },
+  "identifier" : "D012982",
+  "lastUpdated" : "2018-07-02",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0020120",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T038262",
+  "previousIndexing" : [ {
+    "@language" : "en",
+    "@value" : "Sodium Chloride (1966-1987)"
+  }, {
+    "@language" : "en",
+    "@value" : "Sodium Glutamate (1975-1987)"
+  }, {
+    "@language" : "en",
+    "@value" : "Diet, Sodium-Restricted (1966-1987)"
+  }, {
+    "@language" : "en",
+    "@value" : "Sodium (1966-1987)"
+  } ],
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "88"
+  },
+  "treeNumber" : "http://id.nlm.nih.gov/mesh/D01.857.875",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Sodium, Dietary"
+  },
+  "@context" : {
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "previousIndexing" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"The Dietary Approaches to Stop Hypertension (DASH) diet is known to lower estimated 10-year ASCVD risk.\", \"However, the effects of dietary sodium reduction on ASCVD risk are uncertain according to some studies.\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n    \"title\": \"ASCVD Risk and Sodium Reduction\",\n    \"summary\": \"The DASH diet has been shown to reduce estimated 10-year ASCVD (Atherosclerotic Cardiovascular Disease) risk. However, the impact of reducing dietary sodium on ASCVD risk remains uncertain in some studies.\"\n}",
+  "finish_reason": "stop",
+  "seconds": 5.5,
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 78,
+    "total_tokens": 144,
+    "prompt_tokens_details": {
+      "cached_tokens": 52
+    }
+  }
+}

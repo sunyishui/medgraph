@@ -1,0 +1,89 @@
+[
+  {
+    "chunk": {
+      "id": "f67afcca-da93-50c1-a287-bdd0e9d98618",
+      "document_id": "PMC11902993",
+      "propositions": [
+        "In hypertension management, lifestyle changes are recommended alongside pharmacological treatment.",
+        "A randomized controlled intervention study compared DASH diet effects to a salt-free diet on blood pressure in primary hypertension patients (n=60).",
+        "One group of 30 participants followed an individualized DASH diet for two months while the other group was given a salt-free diet, both groups had similar baseline characteristics.",
+        "The study aimed to determine which dietary approach is more effective at lowering blood pressure in hypertensive patients."
+      ],
+      "text": "In hypertension management, lifestyle changes are recommended alongside pharmacological treatment.\nA randomized controlled intervention study compared DASH diet effects to a salt-free diet on blood pressure in primary hypertension patients (n=60).\nOne group of 30 participants followed an individualized DASH diet for two months while the other group was given a salt-free diet, both groups had similar baseline characteristics.\nThe study aimed to determine which dietary approach is more effective at lowering blood pressure in hypertensive patients.",
+      "source_paragraphs": [
+        {
+          "index": 0,
+          "start": 1,
+          "end": 551,
+          "text": "Background In the management of hypertension lifestyle changes are recommended along with pharmacological treatment. Methods This randomized controlled intervention study aimed to compare the effects of a dietary approaches to stop hypertension (DASH) diet and a salt-free diet on blood pressure in hypertension patients. This study was conducted with 60 patients with primary hypertension. One group (n = 30) was given an individualized DASH diet, the other group was given a salt-free diet (n = 30), and the participants were followed for 2-months."
+        }
+      ],
+      "metadata": {
+        "title": "Dietary Approaches for Hypertension Management",
+        "summary": "This study compared the effects of a DASH diet and a salt-free diet on primary hypertension. The findings suggest that following an individualized DASH diet may be more effective at lowering blood pressure in hypertensive patients, as it resulted in "
+      },
+      "tokens": 94
+    },
+    "extraction": {
+      "entities": [
+        {
+          "entity_name": "LIFESTYLE CHANGES",
+          "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+          "description": "Lifestyle changes are recommended alongside pharmacological treatment for hypertension management."
+        },
+        {
+          "entity_name": "PHARMACOLOGICAL TREATMENT",
+          "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+          "description": "Pharmacological treatment is part of the overall strategy to manage hypertension, often used in conjunction with lifestyle modifications."
+        },
+        {
+          "entity_name": "HYPERTENSION",
+          "entity_type": "DISEASE OR SYNDROME",
+          "description": "Hypertension refers to a medical condition characterized by persistently high blood pressure and requires management through various approaches including diet,藥"
+        },
+        {
+          "entity_name": "DASH DIET",
+          "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+          "description": "The DASH (Dietary Approaches to Stop Hypertension) diet is a dietary pattern recommended for hypertension management that emphasizes fruits, vegetables, and low"
+        },
+        {
+          "entity_name": "SALT-FREE DIET",
+          "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+          "description": "A salt-free diet is one of the dietary approaches compared in the study to determine its effectiveness at lowering blood pressure in hypertensive patients."
+        }
+      ],
+      "relationships": [
+        {
+          "src": "HYPERTENSION",
+          "tgt": "LIFESTYLE CHANGES",
+          "description": "Hypertension, a medical condition, requires management through lifestyle modifications which include recommended lifestyle changes.",
+          "strength": "8"
+        },
+        {
+          "src": "DASH DIET",
+          "tgt": "HYPERTENSION",
+          "description": "The DASH diet is one of the dietary approaches used in hypertension management to lower blood pressure.",
+          "strength": "9"
+        },
+        {
+          "src": "SALT-FREE DIET",
+          "tgt": "HYPERTENSION",
+          "description": "A salt-free diet was compared with the DASH diet in a study aimed at determining its effectiveness for lowering blood pressure in hypertensive patients.",
+          "strength": "7"
+        }
+      ],
+      "review_status": "unreviewed",
+      "source_binding": {
+        "tree": "working",
+        "source": "creat_graph_with_description.py",
+        "functions": [
+          "clean_str",
+          "extract_entities_with_description"
+        ],
+        "sha256": "c696fa38e231cc825fbadc472da3e768fe62163c4f3bf56e12dc9d944f3c0e8e",
+        "loading": "Original function bodies; dependency injection avoids unrelated framework backend imports."
+      },
+      "adapter": "Actual upstream task/parser; bounded JSON-to-tuple protocol; max5 entities/max3 relations"
+    }
+  }
+]

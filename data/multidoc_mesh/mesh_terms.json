@@ -1,0 +1,3013 @@
+[
+  {
+    "id": "D006973",
+    "name": "Hypertension",
+    "scope_note": "Persistently high systemic arterial BLOOD PRESSURE. Based on multiple readings (BLOOD PRESSURE DETERMINATION), hypertension is currently defined as when SYSTOLIC PRESSURE is consistently greater than 140 mm Hg or when DIASTOLIC PRESSURE is consistently 90 mm Hg or more.",
+    "uri": "http://id.nlm.nih.gov/mesh/D006973",
+    "broader": "http://id.nlm.nih.gov/mesh/D014652",
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D006973",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000503",
+        "http://id.nlm.nih.gov/mesh/Q000201",
+        "http://id.nlm.nih.gov/mesh/Q000134",
+        "http://id.nlm.nih.gov/mesh/Q000145",
+        "http://id.nlm.nih.gov/mesh/Q000276",
+        "http://id.nlm.nih.gov/mesh/Q000662",
+        "http://id.nlm.nih.gov/mesh/Q000378",
+        "http://id.nlm.nih.gov/mesh/Q000196",
+        "http://id.nlm.nih.gov/mesh/Q000097",
+        "http://id.nlm.nih.gov/mesh/Q000150",
+        "http://id.nlm.nih.gov/mesh/Q000652",
+        "http://id.nlm.nih.gov/mesh/Q000821",
+        "http://id.nlm.nih.gov/mesh/Q000473",
+        "http://id.nlm.nih.gov/mesh/Q000517",
+        "http://id.nlm.nih.gov/mesh/Q000534",
+        "http://id.nlm.nih.gov/mesh/Q000235",
+        "http://id.nlm.nih.gov/mesh/Q000191",
+        "http://id.nlm.nih.gov/mesh/Q000453",
+        "http://id.nlm.nih.gov/mesh/Q000266",
+        "http://id.nlm.nih.gov/mesh/Q000469",
+        "http://id.nlm.nih.gov/mesh/Q000401",
+        "http://id.nlm.nih.gov/mesh/Q000208",
+        "http://id.nlm.nih.gov/mesh/Q000151",
+        "http://id.nlm.nih.gov/mesh/Q000000981",
+        "http://id.nlm.nih.gov/mesh/Q000601",
+        "http://id.nlm.nih.gov/mesh/Q000532",
+        "http://id.nlm.nih.gov/mesh/Q000628",
+        "http://id.nlm.nih.gov/mesh/Q000451",
+        "http://id.nlm.nih.gov/mesh/Q000175",
+        "http://id.nlm.nih.gov/mesh/Q000523",
+        "http://id.nlm.nih.gov/mesh/Q000139",
+        "http://id.nlm.nih.gov/mesh/Q000178",
+        "http://id.nlm.nih.gov/mesh/Q000209",
+        "http://id.nlm.nih.gov/mesh/Q000382",
+        "http://id.nlm.nih.gov/mesh/Q000188"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "not for intracranial or intraocular pressure; relation to BLOOD PRESSURE: Manual 23.27; Goldblatt kidney is HYPERTENSION, GOLDBLATT see HYPERTENSION, RENOVASCULAR; hypertension with kidney disease is probably HYPERTENSION, RENAL, not HYPERTENSION; venous hypertension: index under VENOUS PRESSURE (IM) & do not coordinate with HYPERTENSION; PREHYPERTENSION is also available"
+      },
+      "broaderDescriptor": "http://id.nlm.nih.gov/mesh/D014652",
+      "dateIntroduced": "1966-01-01",
+      "identifier": "D006973",
+      "lastUpdated": "2010-06-25",
+      "nlmClassificationNumber": "WG 340",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0010859",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T020937",
+      "seeAlso": [
+        "http://id.nlm.nih.gov/mesh/D014655",
+        "http://id.nlm.nih.gov/mesh/D000959"
+      ],
+      "treeNumber": "http://id.nlm.nih.gov/mesh/C14.907.489",
+      "label": {
+        "@language": "en",
+        "@value": "Hypertension"
+      },
+      "@context": {
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "seeAlso": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "nlmClassificationNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#nlmClassificationNumber"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0010859",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0010859",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T020937",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Persistently high systemic arterial BLOOD PRESSURE. Based on multiple readings (BLOOD PRESSURE DETERMINATION), hypertension is currently defined as when SYSTOLIC PRESSURE is consistently greater than 140 mm Hg or when DIASTOLIC PRESSURE is consistently 90 mm Hg or more."
+      },
+      "term": "http://id.nlm.nih.gov/mesh/T020938",
+      "label": {
+        "@language": "en",
+        "@value": "Hypertension"
+      },
+      "@context": {
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "term": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#term",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        }
+      }
+    }
+  },
+  {
+    "id": "D001794",
+    "name": "Blood Pressure",
+    "scope_note": "PRESSURE of the BLOOD on the ARTERIES and other BLOOD VESSELS.",
+    "uri": "http://id.nlm.nih.gov/mesh/D001794",
+    "broader": [
+      "http://id.nlm.nih.gov/mesh/D006439",
+      "http://id.nlm.nih.gov/mesh/D055986"
+    ],
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D001794",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000528",
+        "http://id.nlm.nih.gov/mesh/Q000235",
+        "http://id.nlm.nih.gov/mesh/Q000187",
+        "http://id.nlm.nih.gov/mesh/Q000502",
+        "http://id.nlm.nih.gov/mesh/Q000276"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "general; note specifics; pressure within a specific vessel: coordinate vessel / physiol (IM) + BLOOD PRESSURE (NIM); do not add SYSTOLE; DIASTOLE; or PULSE unless particularly discussed; with diseases coordinate IM with disease / physiopathol (IM), not / blood (IM); differentiate from HYPERTENSION & HYPOTENSION"
+      },
+      "broaderDescriptor": [
+        "http://id.nlm.nih.gov/mesh/D006439",
+        "http://id.nlm.nih.gov/mesh/D055986"
+      ],
+      "concept": [
+        "http://id.nlm.nih.gov/mesh/M0365970",
+        "http://id.nlm.nih.gov/mesh/M0365972",
+        "http://id.nlm.nih.gov/mesh/M0365971"
+      ],
+      "dateIntroduced": "1966-01-01",
+      "identifier": "D001794",
+      "lastUpdated": "2015-06-22",
+      "nlmClassificationNumber": "WG 108",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0002706",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T005214",
+      "seeAlso": [
+        "http://id.nlm.nih.gov/mesh/D007022",
+        "http://id.nlm.nih.gov/mesh/D006973"
+      ],
+      "treeNumber": [
+        "http://id.nlm.nih.gov/mesh/E01.370.600.875.249",
+        "http://id.nlm.nih.gov/mesh/G09.330.380.076"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Blood Pressure"
+      },
+      "@context": {
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "seeAlso": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "concept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#concept",
+          "@type": "@id"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "nlmClassificationNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#nlmClassificationNumber"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0002706",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0002706",
+      "narrowerConcept": [
+        "http://id.nlm.nih.gov/mesh/M0365970",
+        "http://id.nlm.nih.gov/mesh/M0365972",
+        "http://id.nlm.nih.gov/mesh/M0365971"
+      ],
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T005214",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "PRESSURE of the BLOOD on the ARTERIES and other BLOOD VESSELS."
+      },
+      "label": {
+        "@language": "en",
+        "@value": "Blood Pressure"
+      },
+      "@context": {
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "narrowerConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        }
+      }
+    }
+  },
+  {
+    "id": "D015444",
+    "name": "Exercise",
+    "scope_note": "Physical activity which is usually regular and done with the intention of improving or maintaining PHYSICAL FITNESS or HEALTH. Contrast with PHYSICAL EXERTION which is concerned largely with the physiologic and metabolic response to energy expenditure.",
+    "uri": "http://id.nlm.nih.gov/mesh/D015444",
+    "broader": [
+      "http://id.nlm.nih.gov/mesh/D009043",
+      "http://id.nlm.nih.gov/mesh/D006802"
+    ],
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D015444",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000009",
+        "http://id.nlm.nih.gov/mesh/Q000502",
+        "http://id.nlm.nih.gov/mesh/Q000592",
+        "http://id.nlm.nih.gov/mesh/Q000235",
+        "http://id.nlm.nih.gov/mesh/Q000523",
+        "http://id.nlm.nih.gov/mesh/Q000639",
+        "http://id.nlm.nih.gov/mesh/Q000276",
+        "http://id.nlm.nih.gov/mesh/Q000706",
+        "http://id.nlm.nih.gov/mesh/Q000145",
+        "http://id.nlm.nih.gov/mesh/Q000266"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "restrict to humans: for animals use PHYSICAL CONDITIONING, ANIMAL; EXERCISE THERAPY & EXERCISE TEST are also available; includes body building unless article specifies WEIGHT LIFTING; do not confuse with PHYSICAL EXERTION"
+      },
+      "broaderDescriptor": [
+        "http://id.nlm.nih.gov/mesh/D009043",
+        "http://id.nlm.nih.gov/mesh/D006802"
+      ],
+      "concept": [
+        "http://id.nlm.nih.gov/mesh/M0023801",
+        "http://id.nlm.nih.gov/mesh/M000767327",
+        "http://id.nlm.nih.gov/mesh/M000618271",
+        "http://id.nlm.nih.gov/mesh/M0023803",
+        "http://id.nlm.nih.gov/mesh/M000616122",
+        "http://id.nlm.nih.gov/mesh/M000768356"
+      ],
+      "dateIntroduced": "1989-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "89; was see under EXERTION & SPORTS 1963-74; EXERCISE, ISOMETRIC was see under EXERTION 1977-83, was see ISOMETRIC CONTRACTION 1984-88; EXERCISE, PHYSICAL was see EXERTION 1976-88"
+      },
+      "identifier": "D015444",
+      "lastUpdated": "2026-01-01",
+      "onlineNote": {
+        "@language": "en",
+        "@value": "search EXERTION & SPORTS 1966-74; use EXERTION to search EXERCISE, PHYSICAL 1976-88; use ISOMETRIC CONTRACTION to search EXERCISE, ISOMETRIC 1984-88"
+      },
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0023802",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T045599",
+      "previousIndexing": [
+        {
+          "@language": "en",
+          "@value": "Physical Fitness (1966-1988)"
+        },
+        {
+          "@language": "en",
+          "@value": "Exertion (1966-1988)"
+        }
+      ],
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "89; was see under EXERTION & SPORTS 1963-74; EXERCISE, ISOMETRIC was see under EXERTION 1977-83, was see ISOMETRIC CONTRACTION 1984-88; EXERCISE, PHYSICAL was see EXERTION 1976-88"
+      },
+      "seeAlso": [
+        "http://id.nlm.nih.gov/mesh/D026241",
+        "http://id.nlm.nih.gov/mesh/D005082",
+        "http://id.nlm.nih.gov/mesh/D010809",
+        "http://id.nlm.nih.gov/mesh/D005081",
+        "http://id.nlm.nih.gov/mesh/D013177"
+      ],
+      "treeNumber": [
+        "http://id.nlm.nih.gov/mesh/I03.350",
+        "http://id.nlm.nih.gov/mesh/G11.427.410.698.277"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Exercise"
+      },
+      "@context": {
+        "concept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#concept",
+          "@type": "@id"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "seeAlso": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+          "@type": "@id"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "onlineNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#onlineNote"
+        },
+        "previousIndexing": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0023802",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0023802",
+      "narrowerConcept": [
+        "http://id.nlm.nih.gov/mesh/M0023803",
+        "http://id.nlm.nih.gov/mesh/M000768356",
+        "http://id.nlm.nih.gov/mesh/M000767327",
+        "http://id.nlm.nih.gov/mesh/M0023801",
+        "http://id.nlm.nih.gov/mesh/M000616122"
+      ],
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T045599",
+      "relatedConcept": "http://id.nlm.nih.gov/mesh/M000618271",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Physical activity which is usually regular and done with the intention of improving or maintaining PHYSICAL FITNESS or HEALTH. Contrast with PHYSICAL EXERTION which is concerned largely with the physiologic and metabolic response to energy expenditure."
+      },
+      "term": "http://id.nlm.nih.gov/mesh/T045600",
+      "label": {
+        "@language": "en",
+        "@value": "Exercise"
+      },
+      "@context": {
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "narrowerConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+          "@type": "@id"
+        },
+        "term": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#term",
+          "@type": "@id"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "relatedConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#relatedConcept",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        }
+      }
+    }
+  },
+  {
+    "id": "D004039",
+    "name": "Diet, Sodium-Restricted",
+    "scope_note": "A diet which contains very little sodium chloride. It is prescribed by some for hypertension and for edematous states. (Dorland, 27th ed)",
+    "uri": "http://id.nlm.nih.gov/mesh/D004039",
+    "broader": [
+      "http://id.nlm.nih.gov/mesh/D004032",
+      "http://id.nlm.nih.gov/mesh/D004035"
+    ],
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D004039",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000706",
+        "http://id.nlm.nih.gov/mesh/Q000191",
+        "http://id.nlm.nih.gov/mesh/Q000592",
+        "http://id.nlm.nih.gov/mesh/Q000639",
+        "http://id.nlm.nih.gov/mesh/Q000523",
+        "http://id.nlm.nih.gov/mesh/Q000145",
+        "http://id.nlm.nih.gov/mesh/Q000379",
+        "http://id.nlm.nih.gov/mesh/Q000401",
+        "http://id.nlm.nih.gov/mesh/Q000451",
+        "http://id.nlm.nih.gov/mesh/Q000009",
+        "http://id.nlm.nih.gov/mesh/Q000662",
+        "http://id.nlm.nih.gov/mesh/Q000266",
+        "http://id.nlm.nih.gov/mesh/Q000208",
+        "http://id.nlm.nih.gov/mesh/Q000295"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "coord IM with specific dis /diet ther (IM)"
+      },
+      "broaderDescriptor": [
+        "http://id.nlm.nih.gov/mesh/D004032",
+        "http://id.nlm.nih.gov/mesh/D004035"
+      ],
+      "concept": "http://id.nlm.nih.gov/mesh/M0006332",
+      "dateIntroduced": "1980-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "80; was DIET, SALT-FREE 1963-79"
+      },
+      "identifier": "D004039",
+      "lastUpdated": "2015-06-29",
+      "onlineNote": {
+        "@language": "en",
+        "@value": "use DIET, SODIUM-RESTRICTED to search DIET, SALT-FREE 1966-79"
+      },
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0006333",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T012259",
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "80; was DIET, SALT-FREE 1963-79"
+      },
+      "treeNumber": [
+        "http://id.nlm.nih.gov/mesh/G07.203.650.240.290",
+        "http://id.nlm.nih.gov/mesh/E02.642.249.290"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Diet, Sodium-Restricted"
+      },
+      "@context": {
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "concept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#concept",
+          "@type": "@id"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "onlineNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#onlineNote"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0006333",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0006333",
+      "narrowerConcept": "http://id.nlm.nih.gov/mesh/M0006332",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T012259",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "A diet which contains very little sodium chloride. It is prescribed by some for hypertension and for edematous states. (Dorland, 27th ed)"
+      },
+      "term": [
+        "http://id.nlm.nih.gov/mesh/T012260",
+        "http://id.nlm.nih.gov/mesh/T012258"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Diet, Sodium-Restricted"
+      },
+      "@context": {
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "narrowerConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+          "@type": "@id"
+        },
+        "term": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#term",
+          "@type": "@id"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        }
+      }
+    }
+  },
+  {
+    "id": "D017673",
+    "name": "Sodium Chloride, Dietary",
+    "scope_note": "Sodium chloride used in foods.",
+    "uri": "http://id.nlm.nih.gov/mesh/D017673",
+    "broader": [
+      "http://id.nlm.nih.gov/mesh/D012965",
+      "http://id.nlm.nih.gov/mesh/D012982"
+    ],
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D017673",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000276",
+        "http://id.nlm.nih.gov/mesh/Q000266",
+        "http://id.nlm.nih.gov/mesh/Q000138",
+        "http://id.nlm.nih.gov/mesh/Q000145",
+        "http://id.nlm.nih.gov/mesh/Q000819",
+        "http://id.nlm.nih.gov/mesh/Q000652",
+        "http://id.nlm.nih.gov/mesh/Q000493",
+        "http://id.nlm.nih.gov/mesh/Q000506",
+        "http://id.nlm.nih.gov/mesh/Q000378",
+        "http://id.nlm.nih.gov/mesh/Q000032",
+        "http://id.nlm.nih.gov/mesh/Q000600",
+        "http://id.nlm.nih.gov/mesh/Q000592",
+        "http://id.nlm.nih.gov/mesh/Q000134",
+        "http://id.nlm.nih.gov/mesh/Q000633",
+        "http://id.nlm.nih.gov/mesh/Q000037",
+        "http://id.nlm.nih.gov/mesh/Q000009",
+        "http://id.nlm.nih.gov/mesh/Q000528",
+        "http://id.nlm.nih.gov/mesh/Q000302",
+        "http://id.nlm.nih.gov/mesh/Q000494",
+        "http://id.nlm.nih.gov/mesh/Q000008",
+        "http://id.nlm.nih.gov/mesh/Q000097",
+        "http://id.nlm.nih.gov/mesh/Q000627",
+        "http://id.nlm.nih.gov/mesh/Q000191"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "note entry term TABLE SALT; /adv eff: coord with disease /etiol, not /chem ind; /ther use: coord with disease /diet ther"
+      },
+      "broaderDescriptor": [
+        "http://id.nlm.nih.gov/mesh/D012965",
+        "http://id.nlm.nih.gov/mesh/D012982"
+      ],
+      "dateIntroduced": "1994-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "94"
+      },
+      "identifier": "D017673",
+      "lastUpdated": "2018-07-02",
+      "pharmacologicalAction": "http://id.nlm.nih.gov/mesh/D005421",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0026729",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T052876",
+      "previousIndexing": [
+        {
+          "@language": "en",
+          "@value": "Sodium, Dietary (1988-1993)"
+        },
+        {
+          "@language": "en",
+          "@value": "Sodium Chloride (1966-1993)"
+        }
+      ],
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "94"
+      },
+      "treeNumber": [
+        "http://id.nlm.nih.gov/mesh/D01.857.650.705",
+        "http://id.nlm.nih.gov/mesh/D01.857.875.705"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Sodium Chloride, Dietary"
+      },
+      "@context": {
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "previousIndexing": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "pharmacologicalAction": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#pharmacologicalAction",
+          "@type": "@id"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0026729",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0026729",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T052876",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Sodium chloride used in foods."
+      },
+      "term": [
+        "http://id.nlm.nih.gov/mesh/T052875",
+        "http://id.nlm.nih.gov/mesh/T052874"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Sodium Chloride, Dietary"
+      },
+      "@context": {
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "term": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#term",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        }
+      }
+    }
+  },
+  {
+    "id": "D008019",
+    "name": "Life Style",
+    "scope_note": "Typical way of life or manner of living characteristic of an individual or group. (From APA, Thesaurus of Psychological Index Terms, 8th ed)",
+    "uri": "http://id.nlm.nih.gov/mesh/D008019",
+    "broader": "http://id.nlm.nih.gov/mesh/D011593",
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D008019",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000266",
+        "http://id.nlm.nih.gov/mesh/Q000208"
+      ],
+      "broaderDescriptor": "http://id.nlm.nih.gov/mesh/D011593",
+      "concept": [
+        "http://id.nlm.nih.gov/mesh/M000768874",
+        "http://id.nlm.nih.gov/mesh/M000676897",
+        "http://id.nlm.nih.gov/mesh/M0012502",
+        "http://id.nlm.nih.gov/mesh/M000768873",
+        "http://id.nlm.nih.gov/mesh/M000768875"
+      ],
+      "dateIntroduced": "1972-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "72(70)"
+      },
+      "identifier": "D008019",
+      "lastUpdated": "2026-01-01",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0012501",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T023921",
+      "previousIndexing": {
+        "@language": "en",
+        "@value": "Personality Development (1968-1969)"
+      },
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "72"
+      },
+      "seeAlso": [
+        "http://id.nlm.nih.gov/mesh/D015438",
+        "http://id.nlm.nih.gov/mesh/D011788"
+      ],
+      "treeNumber": "http://id.nlm.nih.gov/mesh/F01.829.458",
+      "label": {
+        "@language": "en",
+        "@value": "Life Style"
+      },
+      "@context": {
+        "concept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#concept",
+          "@type": "@id"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "previousIndexing": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+        },
+        "seeAlso": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+          "@type": "@id"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0012501",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0012501",
+      "narrowerConcept": [
+        "http://id.nlm.nih.gov/mesh/M000768874",
+        "http://id.nlm.nih.gov/mesh/M000768873",
+        "http://id.nlm.nih.gov/mesh/M000768875"
+      ],
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T023921",
+      "relatedConcept": [
+        "http://id.nlm.nih.gov/mesh/M000676897",
+        "http://id.nlm.nih.gov/mesh/M0012502"
+      ],
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Typical way of life or manner of living characteristic of an individual or group. (From APA, Thesaurus of Psychological Index Terms, 8th ed)"
+      },
+      "term": "http://id.nlm.nih.gov/mesh/T023922",
+      "label": {
+        "@language": "en",
+        "@value": "Life Style"
+      },
+      "@context": {
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "relatedConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#relatedConcept",
+          "@type": "@id"
+        },
+        "narrowerConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+          "@type": "@id"
+        },
+        "term": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#term",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        }
+      }
+    }
+  },
+  {
+    "id": "D001835",
+    "name": "Body Weight",
+    "scope_note": "The mass or quantity of heaviness of an individual. It is expressed by units of pounds or kilograms.",
+    "uri": "http://id.nlm.nih.gov/mesh/D001835",
+    "broader": [
+      "http://id.nlm.nih.gov/mesh/D012816",
+      "http://id.nlm.nih.gov/mesh/D000067029",
+      "http://id.nlm.nih.gov/mesh/D049628"
+    ],
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D001835",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000187",
+        "http://id.nlm.nih.gov/mesh/Q000235",
+        "http://id.nlm.nih.gov/mesh/Q000502",
+        "http://id.nlm.nih.gov/mesh/Q000276",
+        "http://id.nlm.nih.gov/mesh/Q000208",
+        "http://id.nlm.nih.gov/mesh/Q000528"
+      ],
+      "broaderDescriptor": [
+        "http://id.nlm.nih.gov/mesh/D012816",
+        "http://id.nlm.nih.gov/mesh/D000067029",
+        "http://id.nlm.nih.gov/mesh/D049628"
+      ],
+      "dateIntroduced": "1966-01-01",
+      "identifier": "D001835",
+      "lastUpdated": "2022-07-12",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0002758",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T005291",
+      "seeAlso": "http://id.nlm.nih.gov/mesh/D009765",
+      "treeNumber": [
+        "http://id.nlm.nih.gov/mesh/E05.041.124.160.750",
+        "http://id.nlm.nih.gov/mesh/C23.888.144",
+        "http://id.nlm.nih.gov/mesh/G07.100.100.160.120",
+        "http://id.nlm.nih.gov/mesh/G07.100.175.313",
+        "http://id.nlm.nih.gov/mesh/G07.345.249.314.120",
+        "http://id.nlm.nih.gov/mesh/E01.370.600.115.450.375",
+        "http://id.nlm.nih.gov/mesh/E01.370.600.115.100.160.120"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Body Weight"
+      },
+      "@context": {
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "seeAlso": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0002758",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0002758",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T005291",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "The mass or quantity of heaviness of an individual. It is expressed by units of pounds or kilograms."
+      },
+      "label": {
+        "@language": "en",
+        "@value": "Body Weight"
+      },
+      "@context": {
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        }
+      }
+    }
+  },
+  {
+    "id": "D000067029",
+    "name": "Physical Appearance, Body",
+    "scope_note": "Externally visible physical characteristics of a body.",
+    "uri": "http://id.nlm.nih.gov/mesh/D000067029",
+    "broader": "http://id.nlm.nih.gov/mesh/D001824",
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D000067029",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000208",
+        "http://id.nlm.nih.gov/mesh/Q000187",
+        "http://id.nlm.nih.gov/mesh/Q000235",
+        "http://id.nlm.nih.gov/mesh/Q000502",
+        "http://id.nlm.nih.gov/mesh/Q000276",
+        "http://id.nlm.nih.gov/mesh/Q000528"
+      ],
+      "broaderDescriptor": "http://id.nlm.nih.gov/mesh/D001824",
+      "dateIntroduced": "2016-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "2016"
+      },
+      "identifier": "D000067029",
+      "lastUpdated": "2022-07-12",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M000597655",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T000866039",
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "2016"
+      },
+      "seeAlso": "http://id.nlm.nih.gov/mesh/D001828",
+      "treeNumber": [
+        "http://id.nlm.nih.gov/mesh/G07.100.175",
+        "http://id.nlm.nih.gov/mesh/E01.370.600.115.450"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Physical Appearance, Body"
+      },
+      "@context": {
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "seeAlso": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M000597655",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M000597655",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T000866039",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Externally visible physical characteristics of a body."
+      },
+      "term": [
+        "http://id.nlm.nih.gov/mesh/T000866043",
+        "http://id.nlm.nih.gov/mesh/T000866042",
+        "http://id.nlm.nih.gov/mesh/T000866040"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Physical Appearance, Body"
+      },
+      "@context": {
+        "term": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#term",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        }
+      }
+    }
+  },
+  {
+    "id": "D004032",
+    "name": "Diet",
+    "scope_note": "Regular course of eating and drinking adopted by a person or animal.",
+    "uri": "http://id.nlm.nih.gov/mesh/D004032",
+    "broader": "http://id.nlm.nih.gov/mesh/D009747",
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D004032",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000523",
+        "http://id.nlm.nih.gov/mesh/Q000592",
+        "http://id.nlm.nih.gov/mesh/Q000639",
+        "http://id.nlm.nih.gov/mesh/Q000379",
+        "http://id.nlm.nih.gov/mesh/Q000662",
+        "http://id.nlm.nih.gov/mesh/Q000451",
+        "http://id.nlm.nih.gov/mesh/Q000191",
+        "http://id.nlm.nih.gov/mesh/Q000266",
+        "http://id.nlm.nih.gov/mesh/Q000009",
+        "http://id.nlm.nih.gov/mesh/Q000208",
+        "http://id.nlm.nih.gov/mesh/Q000941",
+        "http://id.nlm.nih.gov/mesh/Q000401",
+        "http://id.nlm.nih.gov/mesh/Q000295",
+        "http://id.nlm.nih.gov/mesh/Q000706",
+        "http://id.nlm.nih.gov/mesh/Q000145"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "general or unspecified; prefer specific diets; DIET THERAPY and specifics are also available; /trends: do not confuse with DIET FADS; in veterinary journals consider also ANIMAL FEED; SILAGE; etc."
+      },
+      "broaderDescriptor": "http://id.nlm.nih.gov/mesh/D009747",
+      "dateIntroduced": "1966-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "2026 (1966); for DIETARY PATTERNS use DIETARY PATTERNS 2024-2025"
+      },
+      "identifier": "D004032",
+      "lastUpdated": "2026-01-01",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0006324",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T012248",
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "2026; for DIETARY PATTERNS see DIETARY PATTERNS 2024-2025"
+      },
+      "seeAlso": "http://id.nlm.nih.gov/mesh/D003296",
+      "treeNumber": "http://id.nlm.nih.gov/mesh/G07.203.650.240",
+      "label": {
+        "@language": "en",
+        "@value": "Diet"
+      },
+      "@context": {
+        "seeAlso": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0006324",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0006324",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T012248",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Regular course of eating and drinking adopted by a person or animal."
+      },
+      "term": [
+        "http://id.nlm.nih.gov/mesh/T001124635",
+        "http://id.nlm.nih.gov/mesh/T001123965",
+        "http://id.nlm.nih.gov/mesh/T001123555"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Diet"
+      },
+      "@context": {
+        "term": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#term",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        }
+      }
+    }
+  },
+  {
+    "id": "D004035",
+    "name": "Diet Therapy",
+    "scope_note": "Adjusting the quantity and quality of food intake to improve health status of an individual. This term does not include the methods of food intake (NUTRITIONAL SUPPORT).",
+    "uri": "http://id.nlm.nih.gov/mesh/D004035",
+    "broader": "http://id.nlm.nih.gov/mesh/D044623",
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D004035",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000401",
+        "http://id.nlm.nih.gov/mesh/Q000523",
+        "http://id.nlm.nih.gov/mesh/Q000145",
+        "http://id.nlm.nih.gov/mesh/Q000009",
+        "http://id.nlm.nih.gov/mesh/Q000191",
+        "http://id.nlm.nih.gov/mesh/Q000592",
+        "http://id.nlm.nih.gov/mesh/Q000639",
+        "http://id.nlm.nih.gov/mesh/Q000706",
+        "http://id.nlm.nih.gov/mesh/Q000941",
+        "http://id.nlm.nih.gov/mesh/Q000662",
+        "http://id.nlm.nih.gov/mesh/Q000266",
+        "http://id.nlm.nih.gov/mesh/Q000451",
+        "http://id.nlm.nih.gov/mesh/Q000379",
+        "http://id.nlm.nih.gov/mesh/Q000295"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "general only: prefer /diet ther with disease term"
+      },
+      "broaderDescriptor": "http://id.nlm.nih.gov/mesh/D044623",
+      "concept": [
+        "http://id.nlm.nih.gov/mesh/M000650417",
+        "http://id.nlm.nih.gov/mesh/M0008683",
+        "http://id.nlm.nih.gov/mesh/M000676781"
+      ],
+      "dateIntroduced": "1966-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "1966; for DIETARY MODIFICATION use FOOD HABITS 1992-2016"
+      },
+      "identifier": "D004035",
+      "lastUpdated": "2020-02-06",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0006328",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T012253",
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "1966; for DIETARY MODIFICATION see FOOD HABITS 1992-2016"
+      },
+      "treeNumber": "http://id.nlm.nih.gov/mesh/E02.642.249",
+      "label": {
+        "@language": "en",
+        "@value": "Diet Therapy"
+      },
+      "@context": {
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "concept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#concept",
+          "@type": "@id"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0006328",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0006328",
+      "narrowerConcept": [
+        "http://id.nlm.nih.gov/mesh/M000650417",
+        "http://id.nlm.nih.gov/mesh/M0008683"
+      ],
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T012253",
+      "relatedConcept": "http://id.nlm.nih.gov/mesh/M000676781",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Adjusting the quantity and quality of food intake to improve health status of an individual. This term does not include the methods of food intake (NUTRITIONAL SUPPORT)."
+      },
+      "term": "http://id.nlm.nih.gov/mesh/T012252",
+      "label": {
+        "@language": "en",
+        "@value": "Diet Therapy"
+      },
+      "@context": {
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "term": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#term",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "relatedConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#relatedConcept",
+          "@type": "@id"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "narrowerConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        }
+      }
+    }
+  },
+  {
+    "id": "D006439",
+    "name": "Hemodynamics",
+    "scope_note": "The movement and the forces involved in the movement of the blood through the CARDIOVASCULAR SYSTEM.",
+    "uri": "http://id.nlm.nih.gov/mesh/D006439",
+    "broader": "http://id.nlm.nih.gov/mesh/D002320",
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D006439",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000941",
+        "http://id.nlm.nih.gov/mesh/Q000528",
+        "http://id.nlm.nih.gov/mesh/Q000235",
+        "http://id.nlm.nih.gov/mesh/Q000187",
+        "http://id.nlm.nih.gov/mesh/Q000502",
+        "http://id.nlm.nih.gov/mesh/Q000276"
+      ],
+      "broaderDescriptor": "http://id.nlm.nih.gov/mesh/D002320",
+      "dateIntroduced": "1966-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "2008, 1966-2003 (1964)"
+      },
+      "identifier": "D006439",
+      "lastUpdated": "2016-06-23",
+      "nlmClassificationNumber": "WG 106",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0010106",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T686516",
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "2008, 1966-2003; see HEMODYNAMIC PROCESSES 2004-2007"
+      },
+      "treeNumber": "http://id.nlm.nih.gov/mesh/G09.330.380",
+      "label": {
+        "@language": "en",
+        "@value": "Hemodynamics"
+      },
+      "@context": {
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "nlmClassificationNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#nlmClassificationNumber"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0010106",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0010106",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T686516",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "The movement and the forces involved in the movement of the blood through the CARDIOVASCULAR SYSTEM."
+      },
+      "label": {
+        "@language": "en",
+        "@value": "Hemodynamics"
+      },
+      "@context": {
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        }
+      }
+    }
+  },
+  {
+    "id": "D006802",
+    "name": "Human Activities",
+    "scope_note": "Activities performed by humans.",
+    "uri": "http://id.nlm.nih.gov/mesh/D006802",
+    "broader": [],
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D006802",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000523",
+        "http://id.nlm.nih.gov/mesh/Q000145",
+        "http://id.nlm.nih.gov/mesh/Q000331",
+        "http://id.nlm.nih.gov/mesh/Q000191",
+        "http://id.nlm.nih.gov/mesh/Q000706",
+        "http://id.nlm.nih.gov/mesh/Q000592",
+        "http://id.nlm.nih.gov/mesh/Q000941",
+        "http://id.nlm.nih.gov/mesh/Q000639",
+        "http://id.nlm.nih.gov/mesh/Q000193",
+        "http://id.nlm.nih.gov/mesh/Q000293",
+        "http://id.nlm.nih.gov/mesh/Q000266"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "general or unspecified; prefer specifics"
+      },
+      "dateIntroduced": "1998-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "98; use explode 1975-97"
+      },
+      "identifier": "D006802",
+      "lastUpdated": "1999-01-01",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0010639",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T020553",
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "98"
+      },
+      "treeNumber": "http://id.nlm.nih.gov/mesh/I03",
+      "label": {
+        "@language": "en",
+        "@value": "Human Activities"
+      },
+      "@context": {
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0010639",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0010639",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T020553",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Activities performed by humans."
+      },
+      "label": {
+        "@language": "en",
+        "@value": "Human Activities"
+      },
+      "@context": {
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        }
+      }
+    }
+  },
+  {
+    "id": "D009043",
+    "name": "Motor Activity",
+    "scope_note": "Body movements of a human or an animal as a behavioral phenomenon.",
+    "uri": "http://id.nlm.nih.gov/mesh/D009043",
+    "broader": [
+      "http://id.nlm.nih.gov/mesh/D009068",
+      "http://id.nlm.nih.gov/mesh/D001519"
+    ],
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D009043",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000187",
+        "http://id.nlm.nih.gov/mesh/Q000941",
+        "http://id.nlm.nih.gov/mesh/Q000276",
+        "http://id.nlm.nih.gov/mesh/Q000528",
+        "http://id.nlm.nih.gov/mesh/Q000235",
+        "http://id.nlm.nih.gov/mesh/Q000502"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "differentiate from MOVEMENT; animal running in exercise wheel goes here or under PHYSICAL EXERTION"
+      },
+      "broaderDescriptor": [
+        "http://id.nlm.nih.gov/mesh/D009068",
+        "http://id.nlm.nih.gov/mesh/D001519"
+      ],
+      "dateIntroduced": "1968-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "68"
+      },
+      "identifier": "D009043",
+      "lastUpdated": "2016-07-01",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0014111",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T027019",
+      "previousIndexing": [
+        {
+          "@language": "en",
+          "@value": "Behavior (1966-1967)"
+        },
+        {
+          "@language": "en",
+          "@value": "Behavior, Animal (1966-1967)"
+        }
+      ],
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "68"
+      },
+      "seeAlso": [
+        "http://id.nlm.nih.gov/mesh/D006948",
+        "http://id.nlm.nih.gov/mesh/D011597"
+      ],
+      "treeNumber": [
+        "http://id.nlm.nih.gov/mesh/G11.427.410.698",
+        "http://id.nlm.nih.gov/mesh/F01.145.632"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Motor Activity"
+      },
+      "@context": {
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "seeAlso": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+          "@type": "@id"
+        },
+        "previousIndexing": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0014111",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0014111",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T027019",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Body movements of a human or an animal as a behavioral phenomenon."
+      },
+      "label": {
+        "@language": "en",
+        "@value": "Motor Activity"
+      },
+      "@context": {
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        }
+      }
+    }
+  },
+  {
+    "id": "D011593",
+    "name": "Psychology, Social",
+    "scope_note": "The branch of psychology concerned with the effects of group membership upon the behavior, attitudes, and beliefs of an individual.",
+    "uri": "http://id.nlm.nih.gov/mesh/D011593",
+    "broader": [
+      "http://id.nlm.nih.gov/mesh/D001520",
+      "http://id.nlm.nih.gov/mesh/D011584"
+    ],
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D011593",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000458",
+        "http://id.nlm.nih.gov/mesh/Q000145",
+        "http://id.nlm.nih.gov/mesh/Q000706",
+        "http://id.nlm.nih.gov/mesh/Q000592",
+        "http://id.nlm.nih.gov/mesh/Q000941",
+        "http://id.nlm.nih.gov/mesh/Q000331",
+        "http://id.nlm.nih.gov/mesh/Q000191",
+        "http://id.nlm.nih.gov/mesh/Q000266",
+        "http://id.nlm.nih.gov/mesh/Q000193",
+        "http://id.nlm.nih.gov/mesh/Q000639",
+        "http://id.nlm.nih.gov/mesh/Q000379",
+        "http://id.nlm.nih.gov/mesh/Q000295"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "use for the field and as an NIM coordinate"
+      },
+      "broaderDescriptor": [
+        "http://id.nlm.nih.gov/mesh/D001520",
+        "http://id.nlm.nih.gov/mesh/D011584"
+      ],
+      "concept": "http://id.nlm.nih.gov/mesh/M000640168",
+      "dateIntroduced": "1966-01-01",
+      "identifier": "D011593",
+      "lastUpdated": "2018-04-06",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0018021",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T034235",
+      "seeAlso": "http://id.nlm.nih.gov/mesh/D011822",
+      "treeNumber": [
+        "http://id.nlm.nih.gov/mesh/F04.096.628.829",
+        "http://id.nlm.nih.gov/mesh/F01.829"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Psychology, Social"
+      },
+      "@context": {
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "seeAlso": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+          "@type": "@id"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "concept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#concept",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0018021",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "broaderConcept": "http://id.nlm.nih.gov/mesh/M000640168",
+      "identifier": "M0018021",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T034235",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "The branch of psychology concerned with the effects of group membership upon the behavior, attitudes, and beliefs of an individual."
+      },
+      "term": "http://id.nlm.nih.gov/mesh/T034234",
+      "label": {
+        "@language": "en",
+        "@value": "Psychology, Social"
+      },
+      "@context": {
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "broaderConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderConcept",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "term": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#term",
+          "@type": "@id"
+        }
+      }
+    }
+  },
+  {
+    "id": "D012816",
+    "name": "Signs and Symptoms",
+    "scope_note": "Clinical manifestations that can be either objective when observed by a physician, or subjective when perceived by the patient.",
+    "uri": "http://id.nlm.nih.gov/mesh/D012816",
+    "broader": "http://id.nlm.nih.gov/mesh/D013568",
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D012816",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "annotation": {
+        "@language": "en",
+        "@value": "INDEXER: Do not use"
+      },
+      "broaderDescriptor": "http://id.nlm.nih.gov/mesh/D013568",
+      "dateIntroduced": "1998-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "1998"
+      },
+      "identifier": "D012816",
+      "lastUpdated": "2018-02-28",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0019845",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T037797",
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "1998"
+      },
+      "treeNumber": "http://id.nlm.nih.gov/mesh/C23.888",
+      "label": {
+        "@language": "en",
+        "@value": "Signs and Symptoms"
+      },
+      "@context": {
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0019845",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0019845",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T037797",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Clinical manifestations that can be either objective when observed by a physician, or subjective when perceived by the patient."
+      },
+      "label": {
+        "@language": "en",
+        "@value": "Signs and Symptoms"
+      },
+      "@context": {
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        }
+      }
+    }
+  },
+  {
+    "id": "D012965",
+    "name": "Sodium Chloride",
+    "scope_note": "A ubiquitous sodium salt that is commonly used to season food.",
+    "uri": "http://id.nlm.nih.gov/mesh/D012965",
+    "broader": [
+      "http://id.nlm.nih.gov/mesh/D002712",
+      "http://id.nlm.nih.gov/mesh/D017670"
+    ],
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D012965",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000819",
+        "http://id.nlm.nih.gov/mesh/Q000302",
+        "http://id.nlm.nih.gov/mesh/Q000378",
+        "http://id.nlm.nih.gov/mesh/Q000528",
+        "http://id.nlm.nih.gov/mesh/Q000600",
+        "http://id.nlm.nih.gov/mesh/Q000627",
+        "http://id.nlm.nih.gov/mesh/Q000134",
+        "http://id.nlm.nih.gov/mesh/Q000506",
+        "http://id.nlm.nih.gov/mesh/Q000032",
+        "http://id.nlm.nih.gov/mesh/Q000652",
+        "http://id.nlm.nih.gov/mesh/Q000138",
+        "http://id.nlm.nih.gov/mesh/Q000493",
+        "http://id.nlm.nih.gov/mesh/Q000097",
+        "http://id.nlm.nih.gov/mesh/Q000592",
+        "http://id.nlm.nih.gov/mesh/Q000494",
+        "http://id.nlm.nih.gov/mesh/Q000008",
+        "http://id.nlm.nih.gov/mesh/Q000266",
+        "http://id.nlm.nih.gov/mesh/Q000145",
+        "http://id.nlm.nih.gov/mesh/Q000009",
+        "http://id.nlm.nih.gov/mesh/Q000737",
+        "http://id.nlm.nih.gov/mesh/Q000633",
+        "http://id.nlm.nih.gov/mesh/Q000276",
+        "http://id.nlm.nih.gov/mesh/Q000191"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "for intake of table salt use SODIUM CHLORIDE, DIETARY"
+      },
+      "broaderDescriptor": [
+        "http://id.nlm.nih.gov/mesh/D002712",
+        "http://id.nlm.nih.gov/mesh/D017670"
+      ],
+      "concept": [
+        "http://id.nlm.nih.gov/mesh/M0020095",
+        "http://id.nlm.nih.gov/mesh/M0329727"
+      ],
+      "dateIntroduced": "1966-01-01",
+      "identifier": "D012965",
+      "lastUpdated": "2018-02-28",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0020094",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T038197",
+      "seeAlso": "http://id.nlm.nih.gov/mesh/D004039",
+      "treeNumber": [
+        "http://id.nlm.nih.gov/mesh/D01.210.450.150.875",
+        "http://id.nlm.nih.gov/mesh/D01.857.650"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Sodium Chloride"
+      },
+      "@context": {
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "concept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#concept",
+          "@type": "@id"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "seeAlso": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+          "@type": "@id"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0020094",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "casn1_label": {
+        "@language": "en",
+        "@value": "Sodium chloride (NaCl)"
+      },
+      "identifier": "M0020094",
+      "narrowerConcept": [
+        "http://id.nlm.nih.gov/mesh/M0329727",
+        "http://id.nlm.nih.gov/mesh/M0020095"
+      ],
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T038197",
+      "relatedRegistryNumber": [
+        "14784-90-8",
+        "7647-14-5",
+        "17112-21-9"
+      ],
+      "scopeNote": {
+        "@language": "en",
+        "@value": "A ubiquitous sodium salt that is commonly used to season food."
+      },
+      "label": {
+        "@language": "en",
+        "@value": "Sodium Chloride"
+      },
+      "@context": {
+        "relatedRegistryNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#relatedRegistryNumber"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "narrowerConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "casn1_label": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#casn1_label"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        }
+      }
+    }
+  },
+  {
+    "id": "D012982",
+    "name": "Sodium, Dietary",
+    "scope_note": "Sodium or sodium compounds used in foods or as a food. The most frequently used compounds are sodium chloride or sodium glutamate.",
+    "uri": "http://id.nlm.nih.gov/mesh/D012982",
+    "broader": "http://id.nlm.nih.gov/mesh/D017670",
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D012982",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000378",
+        "http://id.nlm.nih.gov/mesh/Q000009",
+        "http://id.nlm.nih.gov/mesh/Q000097",
+        "http://id.nlm.nih.gov/mesh/Q000600",
+        "http://id.nlm.nih.gov/mesh/Q000276",
+        "http://id.nlm.nih.gov/mesh/Q000266",
+        "http://id.nlm.nih.gov/mesh/Q000494",
+        "http://id.nlm.nih.gov/mesh/Q000506",
+        "http://id.nlm.nih.gov/mesh/Q000138",
+        "http://id.nlm.nih.gov/mesh/Q000008",
+        "http://id.nlm.nih.gov/mesh/Q000302",
+        "http://id.nlm.nih.gov/mesh/Q000592",
+        "http://id.nlm.nih.gov/mesh/Q000633",
+        "http://id.nlm.nih.gov/mesh/Q000037",
+        "http://id.nlm.nih.gov/mesh/Q000627",
+        "http://id.nlm.nih.gov/mesh/Q000652",
+        "http://id.nlm.nih.gov/mesh/Q000191",
+        "http://id.nlm.nih.gov/mesh/Q000134",
+        "http://id.nlm.nih.gov/mesh/Q000493",
+        "http://id.nlm.nih.gov/mesh/Q000145",
+        "http://id.nlm.nih.gov/mesh/Q000032",
+        "http://id.nlm.nih.gov/mesh/Q000528",
+        "http://id.nlm.nih.gov/mesh/Q000819"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "/adv eff: coord with disease /etiol, not /chem ind; /defic = SODIUM /defic but consider also HYPONATREMIA; for intake of table salt index under SODIUM CHLORIDE, DIETARY"
+      },
+      "broaderDescriptor": "http://id.nlm.nih.gov/mesh/D017670",
+      "dateIntroduced": "1988-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "88"
+      },
+      "identifier": "D012982",
+      "lastUpdated": "2018-07-02",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0020120",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T038262",
+      "previousIndexing": [
+        {
+          "@language": "en",
+          "@value": "Sodium Chloride (1966-1987)"
+        },
+        {
+          "@language": "en",
+          "@value": "Sodium Glutamate (1975-1987)"
+        },
+        {
+          "@language": "en",
+          "@value": "Diet, Sodium-Restricted (1966-1987)"
+        },
+        {
+          "@language": "en",
+          "@value": "Sodium (1966-1987)"
+        }
+      ],
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "88"
+      },
+      "treeNumber": "http://id.nlm.nih.gov/mesh/D01.857.875",
+      "label": {
+        "@language": "en",
+        "@value": "Sodium, Dietary"
+      },
+      "@context": {
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "previousIndexing": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0020120",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0020120",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T038262",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Sodium or sodium compounds used in foods or as a food. The most frequently used compounds are sodium chloride or sodium glutamate."
+      },
+      "term": "http://id.nlm.nih.gov/mesh/T038261",
+      "label": {
+        "@language": "en",
+        "@value": "Sodium, Dietary"
+      },
+      "@context": {
+        "term": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#term",
+          "@type": "@id"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        }
+      }
+    }
+  },
+  {
+    "id": "D014652",
+    "name": "Vascular Diseases",
+    "scope_note": "Pathological processes involving any of the BLOOD VESSELS in the cardiac or peripheral circulation. They include diseases of ARTERIES; VEINS; and rest of the vasculature system in the body.",
+    "uri": "http://id.nlm.nih.gov/mesh/D014652",
+    "broader": "http://id.nlm.nih.gov/mesh/D002318",
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D014652",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000145",
+        "http://id.nlm.nih.gov/mesh/Q000532",
+        "http://id.nlm.nih.gov/mesh/Q000208",
+        "http://id.nlm.nih.gov/mesh/Q000503",
+        "http://id.nlm.nih.gov/mesh/Q000473",
+        "http://id.nlm.nih.gov/mesh/Q000196",
+        "http://id.nlm.nih.gov/mesh/Q000266",
+        "http://id.nlm.nih.gov/mesh/Q000276",
+        "http://id.nlm.nih.gov/mesh/Q000139",
+        "http://id.nlm.nih.gov/mesh/Q000451",
+        "http://id.nlm.nih.gov/mesh/Q000517",
+        "http://id.nlm.nih.gov/mesh/Q000150",
+        "http://id.nlm.nih.gov/mesh/Q000097",
+        "http://id.nlm.nih.gov/mesh/Q000151",
+        "http://id.nlm.nih.gov/mesh/Q000191",
+        "http://id.nlm.nih.gov/mesh/Q000209",
+        "http://id.nlm.nih.gov/mesh/Q000821",
+        "http://id.nlm.nih.gov/mesh/Q000382",
+        "http://id.nlm.nih.gov/mesh/Q000523",
+        "http://id.nlm.nih.gov/mesh/Q000378",
+        "http://id.nlm.nih.gov/mesh/Q000175",
+        "http://id.nlm.nih.gov/mesh/Q000662",
+        "http://id.nlm.nih.gov/mesh/Q000534",
+        "http://id.nlm.nih.gov/mesh/Q000201",
+        "http://id.nlm.nih.gov/mesh/Q000601",
+        "http://id.nlm.nih.gov/mesh/Q000235",
+        "http://id.nlm.nih.gov/mesh/Q000628",
+        "http://id.nlm.nih.gov/mesh/Q000134",
+        "http://id.nlm.nih.gov/mesh/Q000178",
+        "http://id.nlm.nih.gov/mesh/Q000188",
+        "http://id.nlm.nih.gov/mesh/Q000401",
+        "http://id.nlm.nih.gov/mesh/Q000453",
+        "http://id.nlm.nih.gov/mesh/Q000469",
+        "http://id.nlm.nih.gov/mesh/Q000652",
+        "http://id.nlm.nih.gov/mesh/Q000000981"
+      ],
+      "annotation": {
+        "@language": "en",
+        "@value": "general, prefer specifics; inflammatory vascular disease = VASCULITIS; vascular compression syndromes: coordinate PERIPHERAL VASCULAR DISEASES (IM) with CONSTRICTION, PATHOLOGIC (NIM) + specific blood vessel if pertinent (IM)"
+      },
+      "broaderDescriptor": "http://id.nlm.nih.gov/mesh/D002318",
+      "dateIntroduced": "1966-01-01",
+      "identifier": "D014652",
+      "lastUpdated": "2018-02-28",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0022535",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T042863",
+      "treeNumber": "http://id.nlm.nih.gov/mesh/C14.907",
+      "label": {
+        "@language": "en",
+        "@value": "Vascular Diseases"
+      },
+      "@context": {
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "annotation": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#annotation"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0022535",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0022535",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T042863",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "Pathological processes involving any of the BLOOD VESSELS in the cardiac or peripheral circulation. They include diseases of ARTERIES; VEINS; and rest of the vasculature system in the body."
+      },
+      "label": {
+        "@language": "en",
+        "@value": "Vascular Diseases"
+      },
+      "@context": {
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        }
+      }
+    }
+  },
+  {
+    "id": "D049628",
+    "name": "Body Size",
+    "scope_note": "The physical measurements of a body.",
+    "uri": "http://id.nlm.nih.gov/mesh/D049628",
+    "broader": [
+      "http://id.nlm.nih.gov/mesh/D006128",
+      "http://id.nlm.nih.gov/mesh/D001837"
+    ],
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D049628",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000502",
+        "http://id.nlm.nih.gov/mesh/Q000208",
+        "http://id.nlm.nih.gov/mesh/Q000187",
+        "http://id.nlm.nih.gov/mesh/Q000528",
+        "http://id.nlm.nih.gov/mesh/Q000235",
+        "http://id.nlm.nih.gov/mesh/Q000276"
+      ],
+      "broaderDescriptor": [
+        "http://id.nlm.nih.gov/mesh/D006128",
+        "http://id.nlm.nih.gov/mesh/D001837"
+      ],
+      "dateIntroduced": "2005-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "2005; use BODY CONSTITUTION 1984-2004"
+      },
+      "identifier": "D049628",
+      "lastUpdated": "2016-01-15",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0002743",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T005273",
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "2005; see BODY CONSTITUTION 1984-2004"
+      },
+      "treeNumber": [
+        "http://id.nlm.nih.gov/mesh/E05.041.124.160",
+        "http://id.nlm.nih.gov/mesh/G07.345.249.314",
+        "http://id.nlm.nih.gov/mesh/G07.100.100.160",
+        "http://id.nlm.nih.gov/mesh/E01.370.600.115.100.160"
+      ],
+      "label": {
+        "@language": "en",
+        "@value": "Body Size"
+      },
+      "@context": {
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0002743",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0002743",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T005273",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "The physical measurements of a body."
+      },
+      "label": {
+        "@language": "en",
+        "@value": "Body Size"
+      },
+      "@context": {
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        }
+      }
+    }
+  },
+  {
+    "id": "D055986",
+    "name": "Vital Signs",
+    "scope_note": "The signs of life that may be monitored or measured, namely pulse rate, respiratory rate, body temperature, and blood pressure.",
+    "uri": "http://id.nlm.nih.gov/mesh/D055986",
+    "broader": "http://id.nlm.nih.gov/mesh/D010808",
+    "descriptor": {
+      "@id": "http://id.nlm.nih.gov/mesh/D055986",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "allowableQualifier": [
+        "http://id.nlm.nih.gov/mesh/Q000235",
+        "http://id.nlm.nih.gov/mesh/Q000502",
+        "http://id.nlm.nih.gov/mesh/Q000276",
+        "http://id.nlm.nih.gov/mesh/Q000187",
+        "http://id.nlm.nih.gov/mesh/Q000528"
+      ],
+      "broaderDescriptor": "http://id.nlm.nih.gov/mesh/D010808",
+      "dateIntroduced": "2010-01-01",
+      "historyNote": {
+        "@language": "en",
+        "@value": "2010"
+      },
+      "identifier": "D055986",
+      "lastUpdated": "2010-01-01",
+      "preferredConcept": "http://id.nlm.nih.gov/mesh/M0524651",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T725413",
+      "previousIndexing": [
+        {
+          "@language": "en",
+          "@value": "Heart Rate (1967-2009)"
+        },
+        {
+          "@language": "en",
+          "@value": "Body Temperature (1965-2009)"
+        },
+        {
+          "@language": "en",
+          "@value": "Respiration (1964-2009)"
+        },
+        {
+          "@language": "en",
+          "@value": "Blood Pressure (1953-2009)"
+        }
+      ],
+      "publicMeSHNote": {
+        "@language": "en",
+        "@value": "2010"
+      },
+      "treeNumber": "http://id.nlm.nih.gov/mesh/E01.370.600.875",
+      "label": {
+        "@language": "en",
+        "@value": "Vital Signs"
+      },
+      "@context": {
+        "allowableQualifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+          "@type": "@id"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "historyNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        },
+        "publicMeSHNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+        },
+        "previousIndexing": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "broaderDescriptor": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+          "@type": "@id"
+        },
+        "dateIntroduced": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "preferredConcept": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+          "@type": "@id"
+        },
+        "treeNumber": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+          "@type": "@id"
+        },
+        "lastUpdated": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+          "@type": "http://www.w3.org/2001/XMLSchema#date"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        }
+      }
+    },
+    "concept": {
+      "@id": "http://id.nlm.nih.gov/mesh/M0524651",
+      "@type": "http://id.nlm.nih.gov/mesh/vocab#Concept",
+      "http://id.nlm.nih.gov/mesh/vocab#active": true,
+      "identifier": "M0524651",
+      "preferredTerm": "http://id.nlm.nih.gov/mesh/T725413",
+      "scopeNote": {
+        "@language": "en",
+        "@value": "The signs of life that may be monitored or measured, namely pulse rate, respiratory rate, body temperature, and blood pressure."
+      },
+      "label": {
+        "@language": "en",
+        "@value": "Vital Signs"
+      },
+      "@context": {
+        "scopeNote": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+        },
+        "active": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#active",
+          "@type": "http://www.w3.org/2001/XMLSchema#boolean"
+        },
+        "label": {
+          "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        "preferredTerm": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+          "@type": "@id"
+        },
+        "identifier": {
+          "@id": "http://id.nlm.nih.gov/mesh/vocab#identifier"
+        }
+      }
+    }
+  }
+]

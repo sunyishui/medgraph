@@ -1,0 +1,65 @@
+{
+  "status": "completed_actual_multidoc_run",
+  "method": "MedGraphRAG small-scale adapted with MeSH",
+  "semantic_accuracy_verified": false,
+  "source_scope": "2 user-corpus paper excerpts + 2 distinct reference paper excerpts + actual MeSH RDF",
+  "adaptations": [
+    "MeSH instead of UMLS",
+    "Short excerpts not full papers",
+    "Bounded JSON output protocol; max5 extracted entities/max3 relations per chunk",
+    "For MeSH bottom matching no UMLS type equality",
+    "Reconstructed semantic and relationship prompts",
+    "In-memory/JSON graph, no paper-scale benchmark",
+    "Incorrect model reference alignment retained and explicitly flagged in debug mode",
+    "Small-context answer reads all selected nodes in two parts then synthesizes"
+  ],
+  "bottom_nodes": 20,
+  "bottom_edges": 13,
+  "graph_counts": {
+    "subgraphs": 5,
+    "nodes": 38,
+    "within_layer_edges": 23,
+    "reference_candidates": 161
+  },
+  "refinement_steps": 1,
+  "seconds": 223.92199999999866,
+  "neo4j_persistence": {
+    "status": "persisted_and_read_back",
+    "run_id": "multidoc_mesh_v1",
+    "node_counts": [
+      {
+        "layer": "middle",
+        "count": 10
+      },
+      {
+        "layer": "top",
+        "count": 8
+      },
+      {
+        "layer": "bottom",
+        "count": 20
+      }
+    ],
+    "edge_counts": [
+      {
+        "type": "DEFINITION",
+        "count": 140
+      },
+      {
+        "type": "RELATED_TO",
+        "count": 10
+      },
+      {
+        "type": "REFERENCE",
+        "count": 21
+      },
+      {
+        "type": "HAS_BROADER_TERM",
+        "count": 13
+      }
+    ],
+    "semantic_accuracy_verified": false,
+    "browser": "http://127.0.0.1:7475"
+  },
+  "tests_passed": 75
+}

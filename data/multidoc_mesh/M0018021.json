@@ -1,0 +1,46 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0018021",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "broaderConcept" : "http://id.nlm.nih.gov/mesh/M000640168",
+  "identifier" : "M0018021",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T034235",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "The branch of psychology concerned with the effects of group membership upon the behavior, attitudes, and beliefs of an individual."
+  },
+  "term" : "http://id.nlm.nih.gov/mesh/T034234",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Psychology, Social"
+  },
+  "@context" : {
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "broaderConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderConcept",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "term" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#term",
+      "@type" : "@id"
+    }
+  }
+}

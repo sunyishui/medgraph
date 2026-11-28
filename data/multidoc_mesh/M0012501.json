@@ -1,0 +1,51 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0012501",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0012501",
+  "narrowerConcept" : [ "http://id.nlm.nih.gov/mesh/M000768874", "http://id.nlm.nih.gov/mesh/M000768873", "http://id.nlm.nih.gov/mesh/M000768875" ],
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T023921",
+  "relatedConcept" : [ "http://id.nlm.nih.gov/mesh/M000676897", "http://id.nlm.nih.gov/mesh/M0012502" ],
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "Typical way of life or manner of living characteristic of an individual or group. (From APA, Thesaurus of Psychological Index Terms, 8th ed)"
+  },
+  "term" : "http://id.nlm.nih.gov/mesh/T023922",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Life Style"
+  },
+  "@context" : {
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "relatedConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#relatedConcept",
+      "@type" : "@id"
+    },
+    "narrowerConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+      "@type" : "@id"
+    },
+    "term" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#term",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    }
+  }
+}

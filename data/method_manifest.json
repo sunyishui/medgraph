@@ -1,0 +1,10 @@
+{
+  "top_documents": "data/user_documents.json",
+  "middle_documents": "data/open_papers/PMC6031728.json",
+  "bottom_graphs": "data/umls/prepared_bottom_graphs.json",
+  "question": "What source-supported information is relevant to the user document?",
+  "neighbour_mode": "hops",
+  "neighbour_limit": 16,
+  "directed": false,
+  "threshold": 0.6
+}

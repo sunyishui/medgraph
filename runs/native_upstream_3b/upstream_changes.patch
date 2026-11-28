@@ -1,0 +1,35 @@
+--- upstream/creat_graph_with_description.py
++++ working/creat_graph_with_description.py
+@@ -66,7 +66,7 @@
+         tuple_delimiter=tuple_delimiter,
+         record_delimiter=record_delimiter,
+         completion_delimiter=completion_delimiter,
+-        input_text=content[:3000]  # 限制输入长度
++        input_text=content  # caller enforces the model token budget
+     )
+     
+     # 调用 LLM
+@@ -89,11 +89,12 @@
+     
+     for record in records:
+         record = record.strip()
+-        if not record or completion_delimiter in record:
++        record = record.replace(completion_delimiter, '').strip()
++        if not record:
+             continue
+         
+         # 提取括号内的内容
+-        match = re.search(r'\((.*?)\)', record)
++        match = re.search(r'\((.*)\)', record, flags=re.DOTALL)
+         if not match:
+             continue
+         
+@@ -149,7 +150,7 @@
+         description = entity['description']
+         
+         # 生成 embedding
+-        embedding_text = f"{entity_name}: {description}" if description else entity_name
++        embedding_text = f"name: {entity_name}; type: {entity_type}; context: {description}"
+         embedding = get_embedding(embedding_text)
+         
+         # 创建节点的 Cypher 查询

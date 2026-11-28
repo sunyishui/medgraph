@@ -1,0 +1,85 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D004035",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000401", "http://id.nlm.nih.gov/mesh/Q000523", "http://id.nlm.nih.gov/mesh/Q000145", "http://id.nlm.nih.gov/mesh/Q000009", "http://id.nlm.nih.gov/mesh/Q000191", "http://id.nlm.nih.gov/mesh/Q000592", "http://id.nlm.nih.gov/mesh/Q000639", "http://id.nlm.nih.gov/mesh/Q000706", "http://id.nlm.nih.gov/mesh/Q000941", "http://id.nlm.nih.gov/mesh/Q000662", "http://id.nlm.nih.gov/mesh/Q000266", "http://id.nlm.nih.gov/mesh/Q000451", "http://id.nlm.nih.gov/mesh/Q000379", "http://id.nlm.nih.gov/mesh/Q000295" ],
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "general only: prefer /diet ther with disease term"
+  },
+  "broaderDescriptor" : "http://id.nlm.nih.gov/mesh/D044623",
+  "concept" : [ "http://id.nlm.nih.gov/mesh/M000650417", "http://id.nlm.nih.gov/mesh/M0008683", "http://id.nlm.nih.gov/mesh/M000676781" ],
+  "dateIntroduced" : "1966-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "1966; for DIETARY MODIFICATION use FOOD HABITS 1992-2016"
+  },
+  "identifier" : "D004035",
+  "lastUpdated" : "2020-02-06",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0006328",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T012253",
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "1966; for DIETARY MODIFICATION see FOOD HABITS 1992-2016"
+  },
+  "treeNumber" : "http://id.nlm.nih.gov/mesh/E02.642.249",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Diet Therapy"
+  },
+  "@context" : {
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "concept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#concept",
+      "@type" : "@id"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D008019",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000266", "http://id.nlm.nih.gov/mesh/Q000208" ],
+  "broaderDescriptor" : "http://id.nlm.nih.gov/mesh/D011593",
+  "concept" : [ "http://id.nlm.nih.gov/mesh/M000768874", "http://id.nlm.nih.gov/mesh/M000676897", "http://id.nlm.nih.gov/mesh/M0012502", "http://id.nlm.nih.gov/mesh/M000768873", "http://id.nlm.nih.gov/mesh/M000768875" ],
+  "dateIntroduced" : "1972-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "72(70)"
+  },
+  "identifier" : "D008019",
+  "lastUpdated" : "2026-01-01",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0012501",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T023921",
+  "previousIndexing" : {
+    "@language" : "en",
+    "@value" : "Personality Development (1968-1969)"
+  },
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "72"
+  },
+  "seeAlso" : [ "http://id.nlm.nih.gov/mesh/D015438", "http://id.nlm.nih.gov/mesh/D011788" ],
+  "treeNumber" : "http://id.nlm.nih.gov/mesh/F01.829.458",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Life Style"
+  },
+  "@context" : {
+    "concept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#concept",
+      "@type" : "@id"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "previousIndexing" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+    },
+    "seeAlso" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+      "@type" : "@id"
+    },
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    }
+  }
+}

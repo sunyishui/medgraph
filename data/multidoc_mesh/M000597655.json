@@ -1,0 +1,41 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M000597655",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M000597655",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T000866039",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "Externally visible physical characteristics of a body."
+  },
+  "term" : [ "http://id.nlm.nih.gov/mesh/T000866043", "http://id.nlm.nih.gov/mesh/T000866042", "http://id.nlm.nih.gov/mesh/T000866040" ],
+  "label" : {
+    "@language" : "en",
+    "@value" : "Physical Appearance, Body"
+  },
+  "@context" : {
+    "term" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#term",
+      "@type" : "@id"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    }
+  }
+}

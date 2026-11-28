@@ -1,0 +1,35 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"In hypertension management, lifestyle changes are recommended alongside pharmacological treatment.\", \"A randomized controlled intervention study compared DASH diet effects to a salt-free diet on blood pressure in primary hypertension patients (n=60).\", \"One group of 30 participants followed an individualized DASH diet for two months while the other group was given a salt-free diet, both groups had similar baseline characteristics.\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n    \"title\": \"Hypertension Management and Dietary Interventions\",\n    \"summary\": \"This study compared the effects of following either an individualized DASH (Dietary Approaches to Stop Hypertension) diet or a salt-free diet on blood pressure in patients with primary hypertension. The findings suggest that lifestyle changes, such a\" }",
+  "finish_reason": "stop",
+  "seconds": 6.687999999998283,
+  "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 110,
+    "total_tokens": 189,
+    "prompt_tokens_details": {
+      "cached_tokens": 68
+    }
+  }
+}

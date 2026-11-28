@@ -1,0 +1,148 @@
+{
+  "status": "failed_structural_checks",
+  "source_binding_model": "Qwen2.5-3B-Instruct Q4_K_M",
+  "source_document": {
+    "id": "PMC6031728",
+    "layer": "middle",
+    "doi": "10.4070/kcj.2017.0349",
+    "title": "The Effects of Diet Alone or in Combination with Exercise in Patients with Prehypertension and Hypertension: a Randomized Controlled Trial",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6031728/fullTextXML",
+    "license_text": [
+      "https://creativecommons.org/licenses/by-nc/4.0/ This is an Open Access article distributed under the terms of the Creative Commons Attribution Non-Commercial License ( https://creativecommons.org/licenses/by-nc/4.0 ) which permits unrestricted noncommercial use, distribution, and reproduction in any medium, provided the original work is properly cited."
+    ],
+    "scope": "One real open-access paper; abstract only for first pilot, not the full MedC-K corpus",
+    "text": "Supervised lifestyle interventions, including dietary and exercise programs, may be infeasible to implement in real-world settings. Therefore, this study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.\n\nEighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet education group (D group, n=30), or a DASH and home-based exercise group (D+Ex group, n=27). The intervention lasted for 8 weeks. The primary outcome was the difference in office systolic blood pressure (SBP) before and after the study period (Trial registry at ClinicalTrials.gov, NCT01637909 ).\n\nSeventy-two participants (87.8%) completed the trial. The degree of change in office SBP did not significantly differ among the intervention groups; however, the D+Ex group demonstrated a tendency toward decreased SBP. Upon analysis of 24-hour ambulatory BP measurements, daytime ambulatory SBP was significantly lower in the D+Ex group (134 mmHg; 95% confidence interval [CI], 131 to 137; p=0.011) than in the C group (139.5 mmHg; 95% CI, 130.9 to 137), and daytime ambulatory SBP was significantly decreased in the D+Ex group (−5.2 mmHg; 95% CI, −8.3 to −2.1; p=0.011) compared to the C group (0.4 mmHg, 95% CI, −2.5 to 3.3).\n\nIn conclusion, lifestyle modification emphasizing both diet and exercise was effective for lowering BP and should be favored over diet-only modifications.",
+    "paragraphs": [
+      "Supervised lifestyle interventions, including dietary and exercise programs, may be infeasible to implement in real-world settings. Therefore, this study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.",
+      "Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet education group (D group, n=30), or a DASH and home-based exercise group (D+Ex group, n=27). The intervention lasted for 8 weeks. The primary outcome was the difference in office systolic blood pressure (SBP) before and after the study period (Trial registry at ClinicalTrials.gov, NCT01637909 ).",
+      "Seventy-two participants (87.8%) completed the trial. The degree of change in office SBP did not significantly differ among the intervention groups; however, the D+Ex group demonstrated a tendency toward decreased SBP. Upon analysis of 24-hour ambulatory BP measurements, daytime ambulatory SBP was significantly lower in the D+Ex group (134 mmHg; 95% confidence interval [CI], 131 to 137; p=0.011) than in the C group (139.5 mmHg; 95% CI, 130.9 to 137), and daytime ambulatory SBP was significantly decreased in the D+Ex group (−5.2 mmHg; 95% CI, −8.3 to −2.1; p=0.011) compared to the C group (0.4 mmHg, 95% CI, −2.5 to 3.3).",
+      "In conclusion, lifestyle modification emphasizing both diet and exercise was effective for lowering BP and should be favored over diet-only modifications."
+    ],
+    "raw_sha256": "c1d703928a1dff3a24fc8d936e009382d4b20097ae7a5f856dad2af7945caa13"
+  },
+  "source_binding": {
+    "tree": "working",
+    "source": "creat_graph_with_description.py",
+    "functions": [
+      "clean_str",
+      "extract_entities_with_description"
+    ],
+    "sha256": "c696fa38e231cc825fbadc472da3e768fe62163c4f3bf56e12dc9d944f3c0e8e",
+    "loading": "Original function bodies; dependency injection avoids unrelated framework backend imports."
+  },
+  "entities": [
+    {
+      "entity_name": "SUPERVISED LIFESTYLE INTERVENTIONS",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "Supervised lifestyle interventions include dietary and exercise programs designed to manage blood pressure."
+    },
+    {
+      "entity_name": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET EDUCATION GROUP",
+      "entity_type": "RESEARCH ACTIVITY",
+      "description": "The DASH diet education is a research activity aimed at evaluating the effectiveness of a home-based lifestyle modification intervention on BP management."
+    },
+    {
+      "entity_name": "HOME-BASED EXERCISE GROUP",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "A home-based exercise program is included in the study as part of a comprehensive lifestyle modification intervention for blood pressure management."
+    },
+    {
+      "entity_name": "PREHYPERTENSION",
+      "entity_type": "DISEASE OR SYNDROME",
+      "description": "Prehypertension refers to elevated blood pressure levels that are not yet classified as hypertension, indicating a population at risk for developing more severe conditions."
+    },
+    {
+      "entity_name": "MILD HYPERTENSION",
+      "entity_type": "DISEASE OR SYNDROME",
+      "description": "Mild hypertension is characterized by higher-than-normal blood pressure readings but below the threshold for stage 1 hypertension, also representing a group of individuals in need of intervention."
+    },
+    {
+      "entity_name": "OFFICE SYSTOLIC BLOOD PRESSURE (SBP)",
+      "entity_type": "CLINICAL ATTRIBUTE",
+      "description": "Systolic blood pressure measured during office visits serves as an important clinical attribute to assess BP management effectiveness."
+    },
+    {
+      "entity_name": "D+EX GROUP",
+      "entity_type": "POPULATION GROUP",
+      "description": "The D+Ex group consists of 27 participants who received both dietary and exercise interventions, representing a specific population studied in the research."
+    },
+    {
+      "entity_name": "C GROUP",
+      "entity_type": "POPULATION GROUP",
+      "description": "The C group includes 28 participants receiving only advice as part of their intervention, serving as a comparison to evaluate the effectiveness of diet-only versus combined lifestyle modifications."
+    },
+    {
+      "entity_name": "DAYTIME AMBULATORY SBP",
+      "entity_type": "PHYSIOLOGIC FUNCTION",
+      "description": "Ambulatory blood pressure measurements capture BP levels throughout the day and night, providing more comprehensive information on blood pressure management outcomes compared to office measurements."
+    },
+    {
+      "entity_name": "C GROUP",
+      "entity_type": "CLINICAL ATTRIBUTE",
+      "description": "The C group's office systolic blood pressure is compared to that of the D+Ex group to assess the impact of diet-only versus combined lifestyle modifications."
+    },
+    {
+      "entity_name": "TRIAL REGISTRY AT CLINICALTRIALS.GOV (NCT01637909)",
+      "entity_type": "RESEARCH ACTIVITY",
+      "description": "The trial is registered and tracked through a clinical trials database to ensure transparency in the research process."
+    },
+    {
+      "entity_name": "D+EX GROUP",
+      "entity_type": "RESEARCH ACTIVITY",
+      "description": "The D+Ex group represents a specific research activity aimed at assessing the combined effect of diet and exercise on BP management."
+    },
+    {
+      "entity_name": "C GROUP",
+      "entity_type": "RESEARCH ACTIVITY",
+      "description": "The C group serves as a control to compare against the D+Ex group's effectiveness in BP management."
+    }
+  ],
+  "relationships": [
+    {
+      "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+      "tgt": "D+EX GROUP",
+      "description": "The D+Ex group is part of a supervised lifestyle intervention that includes both dietary and exercise components.",
+      "strength": "8"
+    },
+    {
+      "src": "D+EX GROUP",
+      "tgt": "DAYTIME AMBULATORY SBP",
+      "description": "Ambulatory blood pressure measurements show significant decreases in the D+Ex group, indicating their effectiveness in BP management.",
+      "strength": "9"
+    },
+    {
+      "src": "D+EX GROUP",
+      "tgt": "DAYTIME AMBULATORY SBP",
+      "description": "Ambulatory measurements reveal a significant decrease in daytime ambulatory SBP for the D+Ex group, suggesting their effectiveness over C group's only advice intervention.",
+      "strength": "8"
+    },
+    {
+      "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+      "tgt": "CLINICAL ATTRIBUTE",
+      "description": "Systolic blood pressure measurements are used as primary outcome indicators for evaluating BP management effectiveness.",
+      "strength": "8"
+    },
+    {
+      "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+      "tgt": "DAYTIME AMBULATORY SBP",
+      "description": "Ambulatory measurements show significant decreases in both groups, but more pronounced for the D+Ex group.",
+      "strength": "7"
+    },
+    {
+      "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+      "tgt": "DAYTIME AMBULATORY SBP",
+      "description": "Ambulatory measurements reveal significant decreases for both groups, indicating potential benefits of lifestyle modifications.",
+      "strength": "8"
+    }
+  ],
+  "invalid_endpoints": [
+    {
+      "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+      "tgt": "CLINICAL ATTRIBUTE",
+      "description": "Systolic blood pressure measurements are used as primary outcome indicators for evaluating BP management effectiveness.",
+      "strength": "8"
+    }
+  ],
+  "real_model_calls": 1,
+  "scope": "Native upstream prompt control, not a complete three-layer reproduction"
+}

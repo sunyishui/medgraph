@@ -1,0 +1,88 @@
+{
+  "scope": "Original function bodies selected by AST; real tiktoken; synthetic response and stubbed database. Not scientific reproduction or live graph construction.",
+  "commit": "d8040c7485ffbc74ef3cce07492beabb68ae150b",
+  "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
+  "tokenizer": "tiktoken 0.8.0",
+  "upstream_modified": false,
+  "checks": [
+    {
+      "name": "summary_chunk_text_preservation",
+      "observation": [
+        "P a t i e n t   h a s   n o   f e v e r .   B l o o d   p r e s s u r e   i s   1 2 0 / 8 0",
+        "  m m H g ."
+      ],
+      "expectation": "Patient has no fever. Blood pressure is 120/80 mmHg.",
+      "upstream_issue_reproduced": true
+    },
+    {
+      "name": "candidate_decoder_fix",
+      "observation": [
+        "Patient has no fever. Blood pressure is 120/80",
+        " mmHg."
+      ],
+      "expectation": "Concatenation preserves input",
+      "upstream_issue_reproduced": false
+    },
+    {
+      "name": "extractor_input_tail",
+      "observation": false,
+      "expectation": "All input evidence retained or explicit chunking",
+      "upstream_issue_reproduced": true
+    },
+    {
+      "name": "last_relationship_record",
+      "observation": {
+        "entities": 2,
+        "relationships": 0
+      },
+      "expectation": {
+        "entities": 2,
+        "relationships": 1
+      },
+      "upstream_issue_reproduced": true
+    },
+    {
+      "name": "candidate_terminal_marker_fix",
+      "observation": {
+        "entities": 2,
+        "relationships": 1
+      },
+      "expectation": "2 entities and 1 relationship",
+      "upstream_issue_reproduced": false
+    },
+    {
+      "name": "summary_selection_coverage",
+      "observation": [
+        "The two summaries for comparison are: \n Summary 1: first graph summary\n Summary 2: first query summary"
+      ],
+      "expectation": "Account for every summary segment",
+      "upstream_issue_reproduced": true
+    },
+    {
+      "name": "reference_edge_direction",
+      "observation": {
+        "cypher": "MERGE (m)-[:REFERENCE]->(n)",
+        "parameters": {
+          "gid1": "bottom-id",
+          "gid2": "middle-id"
+        }
+      },
+      "expectation": "middle-id -> bottom-id",
+      "upstream_issue_reproduced": false
+    }
+  ],
+  "source_sha256": {
+    "summerize.py": "799afa8000ba05aeeac0579259c3928ca047218799164bcbbd6fc62f6cf5a459",
+    "retrieve.py": "d6a42f398a4e3e9a24d01e3611df1bf87762c266256895d6e55275c43879c7e1",
+    "utils.py": "ce13e39ca2982ad4f2fa49a9c1bb8477c0651da39c2bab047f313fd61cc8176f",
+    "creat_graph_with_description.py": "70b106882c4265dd635f902272a70abf858b2fbfe1e91b59ed8bf814ab719b81",
+    "three_layer_import.py": "228918adf7a2c48c165a02f710cb324181f71356663d9d07ec183f3c8b484bba",
+    "run.py": "4a79260aea7009da45e62c4882fe369cf5ebc8c958c50e459eb1beaa8a5a08ad"
+  },
+  "blockers": [
+    "No configured LLM/embedding service",
+    "No running Neo4j",
+    "No licensed original three-layer corpus"
+  ],
+  "candidate_fixes": "Only executed in-memory for decoder and terminal marker; upstream untouched."
+}

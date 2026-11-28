@@ -1,0 +1,233 @@
+{
+  "node_counts": {
+    "middle": 10,
+    "top": 8,
+    "bottom": 20
+  },
+  "edge_counts": {
+    "WITHIN_LAYER": 10,
+    "HAS_BROADER_TERM": 13,
+    "REFERENCE": 21,
+    "DEFINITION": 140
+  },
+  "source_documents": {
+    "top": [
+      "PMC11181626",
+      "PMC6031728"
+    ],
+    "middle": [
+      "PMC11902993",
+      "PMC12008643"
+    ]
+  },
+  "missing_endpoints": 0,
+  "actual_three_layer_path_count": 306,
+  "example_paths": [
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Hypertension",
+        "source_id": "http://id.nlm.nih.gov/mesh/D006973",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Blood Pressure",
+        "source_id": "http://id.nlm.nih.gov/mesh/D001794",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Exercise",
+        "source_id": "http://id.nlm.nih.gov/mesh/D015444",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Diet, Sodium-Restricted",
+        "source_id": "http://id.nlm.nih.gov/mesh/D004039",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Sodium Chloride, Dietary",
+        "source_id": "http://id.nlm.nih.gov/mesh/D017673",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Life Style",
+        "source_id": "http://id.nlm.nih.gov/mesh/D008019",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Physical Appearance, Body",
+        "source_id": "http://id.nlm.nih.gov/mesh/D000067029",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Diet",
+        "source_id": "http://id.nlm.nih.gov/mesh/D004032",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Diet Therapy",
+        "source_id": "http://id.nlm.nih.gov/mesh/D004035",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Hemodynamics",
+        "source_id": "http://id.nlm.nih.gov/mesh/D006439",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Human Activities",
+        "source_id": "http://id.nlm.nih.gov/mesh/D006802",
+        "layer": "bottom"
+      }
+    ],
+    [
+      {
+        "name": "DIETARY APPROACHES TO STOP HYPERTENSION",
+        "source_id": "PMC6031728",
+        "layer": "top"
+      },
+      {
+        "name": "LIFESTYLE CHANGES",
+        "source_id": "PMC11902993",
+        "layer": "middle"
+      },
+      {
+        "name": "Motor Activity",
+        "source_id": "http://id.nlm.nih.gov/mesh/D009043",
+        "layer": "bottom"
+      }
+    ]
+  ],
+  "semantic_accuracy_verified": false,
+  "method": "Actual LLM-built user/reference graphs with public MeSH terminology graph"
+}

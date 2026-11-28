@@ -1,0 +1,89 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D055986",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000235", "http://id.nlm.nih.gov/mesh/Q000502", "http://id.nlm.nih.gov/mesh/Q000276", "http://id.nlm.nih.gov/mesh/Q000187", "http://id.nlm.nih.gov/mesh/Q000528" ],
+  "broaderDescriptor" : "http://id.nlm.nih.gov/mesh/D010808",
+  "dateIntroduced" : "2010-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "2010"
+  },
+  "identifier" : "D055986",
+  "lastUpdated" : "2010-01-01",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0524651",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T725413",
+  "previousIndexing" : [ {
+    "@language" : "en",
+    "@value" : "Heart Rate (1967-2009)"
+  }, {
+    "@language" : "en",
+    "@value" : "Body Temperature (1965-2009)"
+  }, {
+    "@language" : "en",
+    "@value" : "Respiration (1964-2009)"
+  }, {
+    "@language" : "en",
+    "@value" : "Blood Pressure (1953-2009)"
+  } ],
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "2010"
+  },
+  "treeNumber" : "http://id.nlm.nih.gov/mesh/E01.370.600.875",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Vital Signs"
+  },
+  "@context" : {
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "previousIndexing" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    }
+  }
+}

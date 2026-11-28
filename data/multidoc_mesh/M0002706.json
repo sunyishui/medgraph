@@ -1,0 +1,41 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0002706",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0002706",
+  "narrowerConcept" : [ "http://id.nlm.nih.gov/mesh/M0365970", "http://id.nlm.nih.gov/mesh/M0365972", "http://id.nlm.nih.gov/mesh/M0365971" ],
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T005214",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "PRESSURE of the BLOOD on the ARTERIES and other BLOOD VESSELS."
+  },
+  "label" : {
+    "@language" : "en",
+    "@value" : "Blood Pressure"
+  },
+  "@context" : {
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "narrowerConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    }
+  }
+}

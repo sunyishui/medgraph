@@ -1,0 +1,36 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"Time-restricted eating has shown benefits for improving metabolic diseases and cardiometabolic health.\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n  \"title\": \"Advantages of Time-Restricted Eating\",\n  \"summary\": \"Research indicates that time-restricted eating can lead to improvements in conditions such as metabolic diseases and cardiometabolic health.\"\n}",
+  "finish_reason": "stop",
+  "seconds": 3.686999999998079,
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 48,
+    "total_tokens": 93,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    }
+  },
+  "actual_model": "qwen2.5-3b-instruct-q4_k_m.gguf"
+}

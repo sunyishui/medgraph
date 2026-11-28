@@ -1,0 +1,35 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"Supervised lifestyle interventions including dietary and exercise programs may be infeasible to implement in real-world settings.\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n  \"title\": \"Challenges of Implementing Lifestyle Interventions\",\n  \"summary\": \"The proposition highlights the difficulties encountered when attempting to apply supervised lifestyle intervention strategies, such as diet and exercise plans, within practical environments. These challenges suggest that traditional methods may not p\"\n}",
+  "finish_reason": "stop",
+  "seconds": 4.828000000001339,
+  "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 52,
+    "total_tokens": 111,
+    "prompt_tokens_details": {
+      "cached_tokens": 26
+    }
+  }
+}

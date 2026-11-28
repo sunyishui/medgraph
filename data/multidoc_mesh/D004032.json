@@ -1,0 +1,85 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D004032",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000523", "http://id.nlm.nih.gov/mesh/Q000592", "http://id.nlm.nih.gov/mesh/Q000639", "http://id.nlm.nih.gov/mesh/Q000379", "http://id.nlm.nih.gov/mesh/Q000662", "http://id.nlm.nih.gov/mesh/Q000451", "http://id.nlm.nih.gov/mesh/Q000191", "http://id.nlm.nih.gov/mesh/Q000266", "http://id.nlm.nih.gov/mesh/Q000009", "http://id.nlm.nih.gov/mesh/Q000208", "http://id.nlm.nih.gov/mesh/Q000941", "http://id.nlm.nih.gov/mesh/Q000401", "http://id.nlm.nih.gov/mesh/Q000295", "http://id.nlm.nih.gov/mesh/Q000706", "http://id.nlm.nih.gov/mesh/Q000145" ],
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "general or unspecified; prefer specific diets; DIET THERAPY and specifics are also available; /trends: do not confuse with DIET FADS; in veterinary journals consider also ANIMAL FEED; SILAGE; etc."
+  },
+  "broaderDescriptor" : "http://id.nlm.nih.gov/mesh/D009747",
+  "dateIntroduced" : "1966-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "2026 (1966); for DIETARY PATTERNS use DIETARY PATTERNS 2024-2025"
+  },
+  "identifier" : "D004032",
+  "lastUpdated" : "2026-01-01",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0006324",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T012248",
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "2026; for DIETARY PATTERNS see DIETARY PATTERNS 2024-2025"
+  },
+  "seeAlso" : "http://id.nlm.nih.gov/mesh/D003296",
+  "treeNumber" : "http://id.nlm.nih.gov/mesh/G07.203.650.240",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Diet"
+  },
+  "@context" : {
+    "seeAlso" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+      "@type" : "@id"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    }
+  }
+}

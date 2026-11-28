@@ -1,0 +1,36 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"Time-restricted eating has shown benefits for improving metabolic diseases and cardiometabolic health.\", \"The effect of time-restricted eating in regulating blood pressure in primary hypertension remains unclear.\", \"A randomized controlled trial was conducted with 74 stage 1 primary hypertensive patients without high-risk, randomly assigned to two groups: DASH group (n = 37) or DASH + TRE group (n = 37).\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n    \"title\": \"Time-restricted Eating and Hypertension\",\n    \"summary\": \"This study explores the effects of time-restricted eating on primary hypertension. Participants were divided into two groups: one followed a DASH diet alone, while the other group combined this with time-restricted eating (TRE). The findings suggest,\"}",
+  "finish_reason": "stop",
+  "seconds": 6.203000000001339,
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 118,
+    "total_tokens": 193,
+    "prompt_tokens_details": {
+      "cached_tokens": 60
+    }
+  },
+  "actual_model": "qwen2.5-3b-instruct-q4_k_m.gguf"
+}

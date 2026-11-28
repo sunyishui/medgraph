@@ -1,0 +1,35 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"In hypertension management, lifestyle changes are recommended alongside pharmacological treatment.\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n  \"title\": \"Lifestyle Changes in Hypertension Management\",\n  \"summary\": \"For individuals managing hypertension, a combination of lifestyle modifications and medication is often advised by healthcare professionals.\"\n}",
+  "finish_reason": "stop",
+  "seconds": 3.0940000000009604,
+  "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 44,
+    "total_tokens": 85,
+    "prompt_tokens_details": {
+      "cached_tokens": 43
+    }
+  }
+}

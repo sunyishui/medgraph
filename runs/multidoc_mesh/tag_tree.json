@@ -1,0 +1,65 @@
+{
+  "nodes": {
+    "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645": {
+      "id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+      "tags": {
+        "Symptoms": "Not stated",
+        "Patient History": "Prehypertension or mild hypertension",
+        "Body Functions": "Blood pressure management through lifestyle interventions and dietary approaches like DASH",
+        "Medication": "Not stated"
+      },
+      "children": [],
+      "level": 0,
+      "graph_id": "top:258d8d77-19df-5bde-9800-7ea8b5398645"
+    },
+    "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d": {
+      "id": "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "tags": {
+        "Symptoms": "None specified",
+        "Patient History": "Primary Hypertension (Stage 1)",
+        "Body Functions": "Cardiometabolic health, Metabolic diseases",
+        "Medication": "Not stated"
+      },
+      "children": [],
+      "level": 0,
+      "graph_id": "top:acb3617a-c113-50e2-928d-bf327a56cc3d"
+    },
+    "level1:group0": {
+      "id": "level1:group0",
+      "tags": {
+        "Symptoms": "Not stated",
+        "Patient History": "Prehypertension or mild hypertension",
+        "Body Functions": "Blood pressure management through lifestyle interventions and dietary approaches like DASH",
+        "Medication": "Not stated"
+      },
+      "children": [
+        "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+        "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d"
+      ],
+      "level": 1,
+      "graph_id": null
+    }
+  },
+  "roots": [
+    "level1:group0"
+  ],
+  "clustering_events": [
+    {
+      "level": 1,
+      "pair_count": 1,
+      "top_fraction": 0.2,
+      "cutoff": 0.6768700894446863,
+      "ties": "included",
+      "merges": [
+        {
+          "parent": "level1:group0",
+          "children": [
+            "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+            "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d"
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation": "complete-link on current-level summaries; top20% order-statistic cutoff, ties included; forest retained when max_levels reached"
+}

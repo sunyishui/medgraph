@@ -1,0 +1,42 @@
+{
+  "kind": "synthetic parser fixture, not LLM extraction",
+  "input": "Aspirin treats pain.",
+  "raw_model_response_fixture": "(\"entity\"<|>ASPIRIN<|>MEDICATION<|>A medication mentioned in the source)##(\"entity\"<|>PAIN<|>SYMPTOM<|>A symptom mentioned in the source)##(\"relationship\"<|>ASPIRIN<|>PAIN<|>Aspirin treats pain<|>8)<|COMPLETE|>",
+  "upstream_output": {
+    "entities": [
+      {
+        "entity_name": "ASPIRIN",
+        "entity_type": "MEDICATION",
+        "description": "A medication mentioned in the source"
+      },
+      {
+        "entity_name": "PAIN",
+        "entity_type": "SYMPTOM",
+        "description": "A symptom mentioned in the source"
+      }
+    ],
+    "relationships": []
+  },
+  "candidate_parser_output": {
+    "entities": [
+      {
+        "entity_name": "ASPIRIN",
+        "entity_type": "MEDICATION",
+        "description": "A medication mentioned in the source"
+      },
+      {
+        "entity_name": "PAIN",
+        "entity_type": "SYMPTOM",
+        "description": "A symptom mentioned in the source"
+      }
+    ],
+    "relationships": [
+      {
+        "src": "ASPIRIN",
+        "tgt": "PAIN",
+        "description": "Aspirin treats pain",
+        "strength": "8"
+      }
+    ]
+  }
+}

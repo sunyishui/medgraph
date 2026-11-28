@@ -1,0 +1,95 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D009043",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000187", "http://id.nlm.nih.gov/mesh/Q000941", "http://id.nlm.nih.gov/mesh/Q000276", "http://id.nlm.nih.gov/mesh/Q000528", "http://id.nlm.nih.gov/mesh/Q000235", "http://id.nlm.nih.gov/mesh/Q000502" ],
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "differentiate from MOVEMENT; animal running in exercise wheel goes here or under PHYSICAL EXERTION"
+  },
+  "broaderDescriptor" : [ "http://id.nlm.nih.gov/mesh/D009068", "http://id.nlm.nih.gov/mesh/D001519" ],
+  "dateIntroduced" : "1968-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "68"
+  },
+  "identifier" : "D009043",
+  "lastUpdated" : "2016-07-01",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0014111",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T027019",
+  "previousIndexing" : [ {
+    "@language" : "en",
+    "@value" : "Behavior (1966-1967)"
+  }, {
+    "@language" : "en",
+    "@value" : "Behavior, Animal (1966-1967)"
+  } ],
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "68"
+  },
+  "seeAlso" : [ "http://id.nlm.nih.gov/mesh/D006948", "http://id.nlm.nih.gov/mesh/D011597" ],
+  "treeNumber" : [ "http://id.nlm.nih.gov/mesh/G11.427.410.698", "http://id.nlm.nih.gov/mesh/F01.145.632" ],
+  "label" : {
+    "@language" : "en",
+    "@value" : "Motor Activity"
+  },
+  "@context" : {
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "seeAlso" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+      "@type" : "@id"
+    },
+    "previousIndexing" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    }
+  }
+}

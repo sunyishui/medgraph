@@ -1,0 +1,107 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D015444",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000009", "http://id.nlm.nih.gov/mesh/Q000502", "http://id.nlm.nih.gov/mesh/Q000592", "http://id.nlm.nih.gov/mesh/Q000235", "http://id.nlm.nih.gov/mesh/Q000523", "http://id.nlm.nih.gov/mesh/Q000639", "http://id.nlm.nih.gov/mesh/Q000276", "http://id.nlm.nih.gov/mesh/Q000706", "http://id.nlm.nih.gov/mesh/Q000145", "http://id.nlm.nih.gov/mesh/Q000266" ],
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "restrict to humans: for animals use PHYSICAL CONDITIONING, ANIMAL; EXERCISE THERAPY & EXERCISE TEST are also available; includes body building unless article specifies WEIGHT LIFTING; do not confuse with PHYSICAL EXERTION"
+  },
+  "broaderDescriptor" : [ "http://id.nlm.nih.gov/mesh/D009043", "http://id.nlm.nih.gov/mesh/D006802" ],
+  "concept" : [ "http://id.nlm.nih.gov/mesh/M0023801", "http://id.nlm.nih.gov/mesh/M000767327", "http://id.nlm.nih.gov/mesh/M000618271", "http://id.nlm.nih.gov/mesh/M0023803", "http://id.nlm.nih.gov/mesh/M000616122", "http://id.nlm.nih.gov/mesh/M000768356" ],
+  "dateIntroduced" : "1989-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "89; was see under EXERTION & SPORTS 1963-74; EXERCISE, ISOMETRIC was see under EXERTION 1977-83, was see ISOMETRIC CONTRACTION 1984-88; EXERCISE, PHYSICAL was see EXERTION 1976-88"
+  },
+  "identifier" : "D015444",
+  "lastUpdated" : "2026-01-01",
+  "onlineNote" : {
+    "@language" : "en",
+    "@value" : "search EXERTION & SPORTS 1966-74; use EXERTION to search EXERCISE, PHYSICAL 1976-88; use ISOMETRIC CONTRACTION to search EXERCISE, ISOMETRIC 1984-88"
+  },
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0023802",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T045599",
+  "previousIndexing" : [ {
+    "@language" : "en",
+    "@value" : "Physical Fitness (1966-1988)"
+  }, {
+    "@language" : "en",
+    "@value" : "Exertion (1966-1988)"
+  } ],
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "89; was see under EXERTION & SPORTS 1963-74; EXERCISE, ISOMETRIC was see under EXERTION 1977-83, was see ISOMETRIC CONTRACTION 1984-88; EXERCISE, PHYSICAL was see EXERTION 1976-88"
+  },
+  "seeAlso" : [ "http://id.nlm.nih.gov/mesh/D026241", "http://id.nlm.nih.gov/mesh/D005082", "http://id.nlm.nih.gov/mesh/D010809", "http://id.nlm.nih.gov/mesh/D005081", "http://id.nlm.nih.gov/mesh/D013177" ],
+  "treeNumber" : [ "http://id.nlm.nih.gov/mesh/I03.350", "http://id.nlm.nih.gov/mesh/G11.427.410.698.277" ],
+  "label" : {
+    "@language" : "en",
+    "@value" : "Exercise"
+  },
+  "@context" : {
+    "concept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#concept",
+      "@type" : "@id"
+    },
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "seeAlso" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+      "@type" : "@id"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "onlineNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#onlineNote"
+    },
+    "previousIndexing" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    }
+  }
+}

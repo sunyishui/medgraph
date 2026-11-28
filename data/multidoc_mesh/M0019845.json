@@ -1,0 +1,36 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0019845",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0019845",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T037797",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "Clinical manifestations that can be either objective when observed by a physician, or subjective when perceived by the patient."
+  },
+  "label" : {
+    "@language" : "en",
+    "@value" : "Signs and Symptoms"
+  },
+  "@context" : {
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    }
+  }
+}

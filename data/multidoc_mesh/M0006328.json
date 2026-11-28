@@ -1,0 +1,51 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0006328",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0006328",
+  "narrowerConcept" : [ "http://id.nlm.nih.gov/mesh/M000650417", "http://id.nlm.nih.gov/mesh/M0008683" ],
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T012253",
+  "relatedConcept" : "http://id.nlm.nih.gov/mesh/M000676781",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "Adjusting the quantity and quality of food intake to improve health status of an individual. This term does not include the methods of food intake (NUTRITIONAL SUPPORT)."
+  },
+  "term" : "http://id.nlm.nih.gov/mesh/T012252",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Diet Therapy"
+  },
+  "@context" : {
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "term" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#term",
+      "@type" : "@id"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "relatedConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#relatedConcept",
+      "@type" : "@id"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "narrowerConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+      "@type" : "@id"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    }
+  }
+}

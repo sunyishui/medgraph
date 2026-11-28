@@ -1,0 +1,52 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0020094",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "casn1_label" : {
+    "@language" : "en",
+    "@value" : "Sodium chloride (NaCl)"
+  },
+  "identifier" : "M0020094",
+  "narrowerConcept" : [ "http://id.nlm.nih.gov/mesh/M0329727", "http://id.nlm.nih.gov/mesh/M0020095" ],
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T038197",
+  "relatedRegistryNumber" : [ "14784-90-8", "7647-14-5", "17112-21-9" ],
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "A ubiquitous sodium salt that is commonly used to season food."
+  },
+  "label" : {
+    "@language" : "en",
+    "@value" : "Sodium Chloride"
+  },
+  "@context" : {
+    "relatedRegistryNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#relatedRegistryNumber"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "narrowerConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+      "@type" : "@id"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "casn1_label" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#casn1_label"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    }
+  }
+}
