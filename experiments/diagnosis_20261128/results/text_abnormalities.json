@@ -1,0 +1,152 @@
+{
+  "replacement_or_control_characters": [],
+  "at_limit_count": 16,
+  "at_limit_fields": [
+    {
+      "event_index": 2,
+      "path": "output.summary",
+      "length": 250,
+      "schema_maxLength": 250,
+      "at_limit": true,
+      "text": "This JSON entry discusses the importance of lifestyle changes, including dietary modifications, alongside pharmacological treatments for managing hypertension. A study involving a randomized controlled intervention compared the effects of the DASH (D",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 3,
+      "path": "output.summary",
+      "length": 250,
+      "schema_maxLength": 250,
+      "at_limit": true,
+      "text": "This study compared the effects of following either an individualized DASH (Dietary Approaches to Stop Hypertension) diet or a salt-free diet on blood pressure in patients with primary hypertension. The findings suggest that lifestyle changes, such a",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 4,
+      "path": "output.summary",
+      "length": 250,
+      "schema_maxLength": 250,
+      "at_limit": true,
+      "text": "This study compared the effects of a DASH diet and a salt-free diet on primary hypertension. The findings suggest that following an individualized DASH diet may be more effective at lowering blood pressure in hypertensive patients, as it resulted in ",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 6,
+      "path": "output.entities[2].description",
+      "length": 160,
+      "schema_maxLength": 160,
+      "at_limit": true,
+      "text": "Hypertension refers to a medical condition characterized by persistently high blood pressure and requires management through various approaches including diet,藥",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 6,
+      "path": "output.entities[3].description",
+      "length": 160,
+      "schema_maxLength": 160,
+      "at_limit": true,
+      "text": "The DASH (Dietary Approaches to Stop Hypertension) diet is a dietary pattern recommended for hypertension management that emphasizes fruits, vegetables, and low",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 8,
+      "path": "output.propositions[2]",
+      "length": 240,
+      "schema_maxLength": 240,
+      "at_limit": true,
+      "text": "This study aims to evaluate how reducing sodium intake alone or combined with the DASH diet impacts a 10-year ASCVD risk score in adults with elevated blood pressure (average systolic BP of 120-159 mm Hg and average diastolic BP of 80-95 mm",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 11,
+      "path": "output.summary",
+      "length": 250,
+      "schema_maxLength": 250,
+      "at_limit": true,
+      "text": "This study investigates the effects of reducing dietary sodium intake, either alone or in conjunction with a DASH diet, on a 10-year ASCVD risk score. The research targets adults who have elevated blood pressure (average systolic BP between 120-159mm",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 12,
+      "path": "output.summary",
+      "length": 250,
+      "schema_maxLength": 250,
+      "at_limit": true,
+      "text": "This study evaluates how reducing sodium intake alone or combined with the Dietary Approaches to Stop Hypertension (DASH) diet impacts a 10-year estimated ASCVD risk score. Participants are adults with elevated blood pressure, averaging systolic BP 1",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 14,
+      "path": "output.entities[3].entity_name",
+      "length": 70,
+      "schema_maxLength": 70,
+      "at_limit": true,
+      "text": "Adults with elevated blood pressure (average systolic BP of 120-159 mm",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 14,
+      "path": "output.relationships[1].description",
+      "length": 160,
+      "schema_maxLength": 160,
+      "at_limit": true,
+      "text": "Reducing dietary sodium intake aims to impact the ASCVD risk score in adults with elevated blood pressure, showing a preventive procedure's potential effect on ",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 14,
+      "path": "output.relationships[2].src",
+      "length": 70,
+      "schema_maxLength": 70,
+      "at_limit": true,
+      "text": "Adults with elevated blood pressure (average systolic BP of 120-159 mm",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 16,
+      "path": "output.propositions[2]",
+      "length": 240,
+      "schema_maxLength": 240,
+      "at_limit": true,
+      "text": "Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to groups: an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet educatn",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 17,
+      "path": "output.summary",
+      "length": 250,
+      "schema_maxLength": 250,
+      "at_limit": true,
+      "text": "The proposition highlights the difficulties encountered when attempting to apply supervised lifestyle intervention strategies, such as diet and exercise plans, within practical environments. These challenges suggest that traditional methods may not p",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 19,
+      "path": "output.summary",
+      "length": 250,
+      "schema_maxLength": 250,
+      "at_limit": true,
+      "text": "This study aimed at assessing the effectiveness of a home-based lifestyle modification intervention, specifically focusing on dietary and exercise programs. The research involved eighty-five patients aged over 20 years diagnosed with prehypertension,",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 25,
+      "path": "output.summary",
+      "length": 250,
+      "schema_maxLength": 250,
+      "at_limit": true,
+      "text": "This proposition delves into the effects of a dietary pattern that restricts meal times to specific periods. It highlights benefits such as improved metabolic diseases and cardiometabolic health, while also noting uncertainties in its regulation of a",
+      "finish_reason": "stop"
+    },
+    {
+      "event_index": 26,
+      "path": "output.summary",
+      "length": 250,
+      "schema_maxLength": 250,
+      "at_limit": true,
+      "text": "This study explores the effects of time-restricted eating on primary hypertension. Participants were divided into two groups: one followed a DASH diet alone, while the other group combined this with time-restricted eating (TRE). The findings suggest,",
+      "finish_reason": "stop"
+    }
+  ],
+  "display_only_truncation": "render_multidoc_graph.py uses label.slice(0,30)+'…'; full node name stays in JSON and tooltip",
+  "causality_warning": "At character limit suggests schema pressure but does not by itself prove a grammatical error was caused by the cap"
+}

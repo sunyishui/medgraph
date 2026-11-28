@@ -1,0 +1,88 @@
+[
+  {
+    "chunk": {
+      "id": "acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "document_id": "PMC11181626",
+      "propositions": [
+        "Time-restricted eating has shown benefits for improving metabolic diseases and cardiometabolic health.",
+        "The effect of time-restricted eating in regulating blood pressure in primary hypertension remains unclear.",
+        "A randomized controlled trial was conducted with 74 stage 1 primary hypertensive patients without high-risk, randomly assigned to two groups: DASH group (n = 37) or DASH + TRE group (n = 37)."
+      ],
+      "text": "Time-restricted eating has shown benefits for improving metabolic diseases and cardiometabolic health.\nThe effect of time-restricted eating in regulating blood pressure in primary hypertension remains unclear.\nA randomized controlled trial was conducted with 74 stage 1 primary hypertensive patients without high-risk, randomly assigned to two groups: DASH group (n = 37) or DASH + TRE group (n = 37).",
+      "source_paragraphs": [
+        {
+          "index": 0,
+          "start": 0,
+          "end": 502,
+          "text": "Time-restricted eating (TRE), a popular form of intermittent fasting, has shown benefits for improving metabolic diseases and cardiometabolic health. However, the effect of TRE in the regulation of blood pressure in primary hypertension remains unclear. A 6-week randomized controlled trial was conducted, in which a total of 74 stage 1 primary hypertensive patients without high-risk were randomly assigned to Dietary Approaches to Stop Hypertension (DASH) group (n = 37) or DASH + TRE group (n = 37)."
+        }
+      ],
+      "metadata": {
+        "title": "Time-restricted Eating and Hypertension",
+        "summary": "This study explores the effects of time-restricted eating on primary hypertension. Participants were divided into two groups: one followed a DASH diet alone, while the other group combined this with time-restricted eating (TRE). The findings suggest,"
+      },
+      "tokens": 81
+    },
+    "extraction": {
+      "entities": [
+        {
+          "entity_name": "TIME-RESTRICTED EATING",
+          "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+          "description": "A dietary intervention aimed at improving metabolic diseases and cardiometabolic health."
+        },
+        {
+          "entity_name": "METABOLIC DISEASES",
+          "entity_type": "DISEASE OR SYNDROME",
+          "description": "Group of disorders characterized by abnormalities in metabolism, including insulin resistance and dyslipidemia."
+        },
+        {
+          "entity_name": "CARDIOMETABOLIC HEALTH",
+          "entity_type": "CLINICAL ATTRIBUTE",
+          "description": "Composite measure encompassing cardiovascular disease risk factors such as blood pressure, cholesterol levels, and glucose tolerance."
+        },
+        {
+          "entity_name": "PRIMARY HYPERTENSION",
+          "entity_type": "DISEASE OR SYNDROME",
+          "description": "High blood pressure that does not have a secondary cause like kidney disease or hormonal disorders."
+        },
+        {
+          "entity_name": "STAGE 1 PRIMARY HYPERTENSIVE PATIENTS",
+          "entity_type": "POPULATION GROUP",
+          "description": "Individuals with high blood pressure but without significant risk factors for cardiovascular events."
+        }
+      ],
+      "relationships": [
+        {
+          "src": "TIME-RESTRICTED EATING",
+          "tgt": "METABOLIC DISEASES",
+          "description": "Time-restricted eating is associated with potential benefits in metabolic disorders, as mentioned in the text.",
+          "strength": "8"
+        },
+        {
+          "src": "TIME-RESTRICTED EATING",
+          "tgt": "CARDIOMETABOLIC HEALTH",
+          "description": "The intervention may contribute to overall cardiometabolic health improvement based on its effects on metabolic diseases.",
+          "strength": "7"
+        },
+        {
+          "src": "PRIMARY HYPERTENSION",
+          "tgt": "STAGE 1 PRIMARY HYPERTENSIVE PATIENTS",
+          "description": "These are the specific patient group studied in a randomized controlled trial involving time-restricted eating interventions.",
+          "strength": "6"
+        }
+      ],
+      "review_status": "unreviewed",
+      "source_binding": {
+        "tree": "working",
+        "source": "creat_graph_with_description.py",
+        "functions": [
+          "clean_str",
+          "extract_entities_with_description"
+        ],
+        "sha256": "c696fa38e231cc825fbadc472da3e768fe62163c4f3bf56e12dc9d944f3c0e8e",
+        "loading": "Original function bodies; dependency injection avoids unrelated framework backend imports."
+      },
+      "adapter": "Actual upstream task/parser; bounded JSON-to-tuple protocol; max5 entities/max3 relations"
+    }
+  }
+]

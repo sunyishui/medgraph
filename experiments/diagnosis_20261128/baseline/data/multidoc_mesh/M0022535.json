@@ -1,0 +1,36 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0022535",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0022535",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T042863",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "Pathological processes involving any of the BLOOD VESSELS in the cardiac or peripheral circulation. They include diseases of ARTERIES; VEINS; and rest of the vasculature system in the body."
+  },
+  "label" : {
+    "@language" : "en",
+    "@value" : "Vascular Diseases"
+  },
+  "@context" : {
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    }
+  }
+}

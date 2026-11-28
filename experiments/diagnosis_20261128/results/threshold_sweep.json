@@ -1,0 +1,114 @@
+[
+  {
+    "source_layer": "top",
+    "threshold": 0.5,
+    "retained_links": 21,
+    "literal_equal_type_links": 21,
+    "candidate_pairs": 80
+  },
+  {
+    "source_layer": "middle",
+    "threshold": 0.5,
+    "retained_links": 193,
+    "literal_equal_type_links": 0,
+    "candidate_pairs": 200
+  },
+  {
+    "source_layer": "top",
+    "threshold": 0.6,
+    "retained_links": 21,
+    "literal_equal_type_links": 21,
+    "candidate_pairs": 80
+  },
+  {
+    "source_layer": "middle",
+    "threshold": 0.6,
+    "retained_links": 140,
+    "literal_equal_type_links": 0,
+    "candidate_pairs": 200
+  },
+  {
+    "source_layer": "top",
+    "threshold": 0.65,
+    "retained_links": 21,
+    "literal_equal_type_links": 21,
+    "candidate_pairs": 80
+  },
+  {
+    "source_layer": "middle",
+    "threshold": 0.65,
+    "retained_links": 89,
+    "literal_equal_type_links": 0,
+    "candidate_pairs": 200
+  },
+  {
+    "source_layer": "top",
+    "threshold": 0.7,
+    "retained_links": 21,
+    "literal_equal_type_links": 21,
+    "candidate_pairs": 80
+  },
+  {
+    "source_layer": "middle",
+    "threshold": 0.7,
+    "retained_links": 49,
+    "literal_equal_type_links": 0,
+    "candidate_pairs": 200
+  },
+  {
+    "source_layer": "top",
+    "threshold": 0.75,
+    "retained_links": 16,
+    "literal_equal_type_links": 16,
+    "candidate_pairs": 80
+  },
+  {
+    "source_layer": "middle",
+    "threshold": 0.75,
+    "retained_links": 20,
+    "literal_equal_type_links": 0,
+    "candidate_pairs": 200
+  },
+  {
+    "source_layer": "top",
+    "threshold": 0.8,
+    "retained_links": 13,
+    "literal_equal_type_links": 13,
+    "candidate_pairs": 80
+  },
+  {
+    "source_layer": "middle",
+    "threshold": 0.8,
+    "retained_links": 5,
+    "literal_equal_type_links": 0,
+    "candidate_pairs": 200
+  },
+  {
+    "source_layer": "top",
+    "threshold": 0.85,
+    "retained_links": 5,
+    "literal_equal_type_links": 5,
+    "candidate_pairs": 80
+  },
+  {
+    "source_layer": "middle",
+    "threshold": 0.85,
+    "retained_links": 1,
+    "literal_equal_type_links": 0,
+    "candidate_pairs": 200
+  },
+  {
+    "source_layer": "top",
+    "threshold": 0.9,
+    "retained_links": 2,
+    "literal_equal_type_links": 2,
+    "candidate_pairs": 80
+  },
+  {
+    "source_layer": "middle",
+    "threshold": 0.9,
+    "retained_links": 0,
+    "literal_equal_type_links": 0,
+    "candidate_pairs": 200
+  }
+]

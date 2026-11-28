@@ -1,0 +1,1395 @@
+{
+  "created": "2026-11-28T15:49:17.142760+00:00",
+  "source": "D:\\ChatGPT\\Projects\\医疗\\MedGraphRAG复现",
+  "files": {
+    "repro/bounded_local_backend.py": {
+      "sha256": "cf78e7cc67b82220a89c2e10925402592a32671980fbb466eff04d9679416fb1",
+      "bytes": 9956
+    },
+    "repro/cross_layer.py": {
+      "sha256": "24914c4aa90a1914947cd13f7b0ee62a1b3e0efaede945aaad0b3d0cc29615d0",
+      "bytes": 2165
+    },
+    "repro/document_chunking.py": {
+      "sha256": "e3f3daa479b6a7a84e74e4ca0f7465d1d606915df1fbeac3229dc9e368326062",
+      "bytes": 4076
+    },
+    "repro/entity_retrieval.py": {
+      "sha256": "31db99818eb8ab9858e87da833ae9e7e9cd1474700e1daa2a52d8fb6d8804cb8",
+      "bytes": 1651
+    },
+    "repro/evidence.py": {
+      "sha256": "3a235d7f5e9948a6928a5328fca60fe5fe456eb943277f67c76ec6f522522af5",
+      "bytes": 902
+    },
+    "repro/graph_assembly.py": {
+      "sha256": "ef9aee2b4dbb8ecb2dadca62e2e63e44c8ab72900bf9704fca514deda85ae929",
+      "bytes": 3794
+    },
+    "repro/local_backend.py": {
+      "sha256": "994e96193e07e4a3994cb89e571e803e616ca1d23818842aec20db7cf9682eec",
+      "bytes": 4822
+    },
+    "repro/mesh_graph.py": {
+      "sha256": "cff8cd2a3d15deb7abc7f019696a55084581c1fd5c085537129c91c36b140e8d",
+      "bytes": 1794
+    },
+    "repro/method_pipeline.py": {
+      "sha256": "ca544fd4aac0ce60ecbc08fe065f782baab733c29f234fc8763ba029e49cd292",
+      "bytes": 6491
+    },
+    "repro/prepare_working.py": {
+      "sha256": "072c0a47e21b4ccf7eb614d310ffce229719fd76c0c8d0e12e675c610f27613a",
+      "bytes": 1654
+    },
+    "repro/quality.py": {
+      "sha256": "a1368d88f4e5912953c222886e232c8523197d5982cc0656094c37ae3a3f3f7d",
+      "bytes": 913
+    },
+    "repro/reference_relations.py": {
+      "sha256": "9d17d232f3b4ed5213a95f731650c7f93f0a2a9ec715e9bca3f367fa9aea14fd",
+      "bytes": 6397
+    },
+    "repro/retrieval_pipeline.py": {
+      "sha256": "9ade19ed6ae4a8f400074ff2bea668781bd7156b60aaa1ba05e910067c798034",
+      "bytes": 3449
+    },
+    "repro/tag_tree.py": {
+      "sha256": "b4e32b80fbbc905cfdcecde049c64d17bbe9eb33a19c2b7e4a4750fc9f1bd612",
+      "bytes": 5228
+    },
+    "repro/umls_graph.py": {
+      "sha256": "7de81cf7dfc3dc99135345f55704f887c16b80868c994c482bd2809d4b018dea",
+      "bytes": 2735
+    },
+    "repro/umls_subset.py": {
+      "sha256": "628259a79a79408e5eee8895db60a4842677c67fe7095fcdf160748bc21ec871",
+      "bytes": 3412
+    },
+    "repro/upstream_loader.py": {
+      "sha256": "48d7ccef610997e8610bf2e765c77b3297e1d63e50dfa1d2584a47bd98c78e1b",
+      "bytes": 1048
+    },
+    "repro/upstream_prompt_catalog.py": {
+      "sha256": "ed19bb8ff1f5448b43eb6762c745cb45ba695df68418362ae35d863ba9449419",
+      "bytes": 1093
+    },
+    "repro/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "working/creat_graph_with_description.py": {
+      "sha256": "c696fa38e231cc825fbadc472da3e768fe62163c4f3bf56e12dc9d944f3c0e8e",
+      "bytes": 10751
+    },
+    "upstream/.gitignore": {
+      "sha256": "0c0831dd02e70e18f05858b24935888d339349633e731a68dedce22cc5ed385a",
+      "bytes": 238
+    },
+    "upstream/agentic_chunker.py": {
+      "sha256": "8f8bc72c1d10f22ae12a2fef8d4eea10470362c956dc8417759de9d24387e1ce",
+      "bytes": 16378
+    },
+    "upstream/cleangraph.py": {
+      "sha256": "e733b95312fcf3dac5c6da74e7012162580b43c36ea3357fa106e01fdb2c0eaa",
+      "bytes": 581
+    },
+    "upstream/creat_graph.py": {
+      "sha256": "e760fa73cb2ca0d66bd34a6de5594fd50413312f66b316d40b3aa5fb50c8062f",
+      "bytes": 1133
+    },
+    "upstream/creat_graph_with_description.py": {
+      "sha256": "70b106882c4265dd635f902272a70abf858b2fbfe1e91b59ed8bf814ab719b81",
+      "bytes": 10685
+    },
+    "upstream/dataloader.py": {
+      "sha256": "afcc196d8ec9dc54925e32b8c30518c128022ababe5fc7585a55392ec9502633",
+      "bytes": 350
+    },
+    "upstream/data_chunk.py": {
+      "sha256": "441f8304ea8df2f6f9c3442dd549f8c45f738e550f93831ed29fed37817db716",
+      "bytes": 1666
+    },
+    "upstream/Dockerfile": {
+      "sha256": "35ff01f0fb5653ebfaa3ae80cbb156c5c2963a40a1b211e14d5a08be8f15f977",
+      "bytes": 922
+    },
+    "upstream/git_push.sh": {
+      "sha256": "b0837af34e0fc05a10d4cd94f8a8e1cf422c7ac87eea70d7389535bf7e7ffd7e",
+      "bytes": 58
+    },
+    "upstream/LICENSE": {
+      "sha256": "008b50efb3d6e5cbd10c123635d8ec05e546858e63e0752e5be46ab62d54d177",
+      "bytes": 1086
+    },
+    "upstream/medgraphrag.yml": {
+      "sha256": "447e74ee39e14e5c8a0c240ed019f5e299de6929ec20d65d9d5fd7bf37c947ee",
+      "bytes": 11013
+    },
+    "upstream/medgraphrag_gpu.yml": {
+      "sha256": "85e992bca50ff147ecb14295602d72fcb5d0cb745267571a6bcade4a0d5dba11",
+      "bytes": 11009
+    },
+    "upstream/MedicalBook.xlsx": {
+      "sha256": "f3f61fa2e1fa04a32ab947597c4cf33ab7da50b584963f9f2f0dcb00215f00d9",
+      "bytes": 1084192
+    },
+    "upstream/README.md": {
+      "sha256": "9735b16c00d6ca7c7148d98e543d3a0bd7fd774bf29fd5188774b53424ba0d86",
+      "bytes": 4288
+    },
+    "upstream/retrieve.py": {
+      "sha256": "d6a42f398a4e3e9a24d01e3611df1bf87762c266256895d6e55275c43879c7e1",
+      "bytes": 1276
+    },
+    "upstream/run.py": {
+      "sha256": "4a79260aea7009da45e62c4882fe369cf5ebc8c958c50e459eb1beaa8a5a08ad",
+      "bytes": 2852
+    },
+    "upstream/split_medr.py": {
+      "sha256": "dea418044324f62ef12d62e3a2b9ee55340b59c44eefef29105a3109d0fcac72",
+      "bytes": 325
+    },
+    "upstream/summerize.py": {
+      "sha256": "799afa8000ba05aeeac0579259c3928ca047218799164bcbbd6fc62f6cf5a459",
+      "bytes": 3104
+    },
+    "upstream/three_layer_import.py": {
+      "sha256": "228918adf7a2c48c165a02f710cb324181f71356663d9d07ec183f3c8b484bba",
+      "bytes": 9485
+    },
+    "upstream/utils.py": {
+      "sha256": "ce13e39ca2982ad4f2fa49a9c1bb8477c0651da39c2bab047f313fd61cc8176f",
+      "bytes": 8927
+    },
+    "upstream/camel/generators.py": {
+      "sha256": "ff553324e73fc303dc14bf5706db9ae6a8af1f1873ade42faef8afb2a0367e72",
+      "bytes": 10719
+    },
+    "upstream/camel/human.py": {
+      "sha256": "143afeedb4e7cdfefa221e2462d4b25be5fbde5a3240cba8ce30497c4c81313b",
+      "bytes": 5106
+    },
+    "upstream/camel/__init__.py": {
+      "sha256": "762748f358989971dcc766240b8f47a83d211fde2dcf4b6a0fdae006a55097bf",
+      "bytes": 800
+    },
+    "upstream/nanotest/milvus_lite.db": {
+      "sha256": "75dd972dbe42a3c8bb8d9ba933e5d6ccf5084637894992537ffe14735005dc2c",
+      "bytes": 77824
+    },
+    "upstream/nano_graphrag/base.py": {
+      "sha256": "61c4f3719a2c6c55802d08ceba79366c52aa3806f897d8d64e2d60464fb9961b",
+      "bytes": 4519
+    },
+    "upstream/nano_graphrag/graphrag.py": {
+      "sha256": "20e259cc91355e3b44092a53ccbdd7c8739ebe62c1099ad6c6e7ff94e04b5d55",
+      "bytes": 9637
+    },
+    "upstream/nano_graphrag/prompt.py": {
+      "sha256": "be4c591512b5e394b58316b4dbf935ef46fbeadd1ef384f2fbb366bfe54ff175",
+      "bytes": 36982
+    },
+    "upstream/nano_graphrag/_llm.py": {
+      "sha256": "6947b5427f33fd7287b49a2da943ab68ad1256791c54e8bfef5e2ae5c138f929",
+      "bytes": 2380
+    },
+    "upstream/nano_graphrag/_op.py": {
+      "sha256": "890a3e716f803a2db5380e0b255bf2d66026f5919382714dbc7051434047680a",
+      "bytes": 30506
+    },
+    "upstream/nano_graphrag/_storage.py": {
+      "sha256": "cf71f153a8b660a56c39c68d855a14a64be077faa755b5a2f8bdf3430f040018",
+      "bytes": 12568
+    },
+    "upstream/nano_graphrag/_utils.py": {
+      "sha256": "da554ab974062c5d646e60c5eee5207453406f0a3b695d4e01af9af48e729c8c",
+      "bytes": 4420
+    },
+    "upstream/nano_graphrag/__init__.py": {
+      "sha256": "c03f61376286006474042731b559728453c59e9485f0602814589305bdd88c21",
+      "bytes": 181
+    },
+    "upstream/camel/agents/base.py": {
+      "sha256": "8be5de36a10c9f4d39960d1a1ef6ee7364fca9f18678b3431dceed2e1abf4134",
+      "bytes": 1159
+    },
+    "upstream/camel/agents/chat_agent.py": {
+      "sha256": "9867cdf7a15cc09ce83e5932e1602a31da40c6c4f0ca5ff4b08112e02aee19c9",
+      "bytes": 37202
+    },
+    "upstream/camel/agents/critic_agent.py": {
+      "sha256": "245cc7cca9dd2d4c01b2574c1864cd194d233125f00731b937b710a0be6d2f44",
+      "bytes": 7740
+    },
+    "upstream/camel/agents/deductive_reasoner_agent.py": {
+      "sha256": "e9c7558c51e39be7350b08a0353fb3b84711222b0f8ad33c327a99570442dedc",
+      "bytes": 13773
+    },
+    "upstream/camel/agents/embodied_agent.py": {
+      "sha256": "25b14b899478b467b05c886c35ad8fb61f7646b6f1df1589363662cf1688d203",
+      "bytes": 7743
+    },
+    "upstream/camel/agents/knowledge_graph_agent.py": {
+      "sha256": "3429f4152959b27091976457ae884473bb13fd3b88d497087e727527cd8a49e4",
+      "bytes": 9272
+    },
+    "upstream/camel/agents/role_assignment_agent.py": {
+      "sha256": "ed921a2de254c4af8ea17626c3e86556fff145f6705cf4f5c8a8adcb77db33b6",
+      "bytes": 5235
+    },
+    "upstream/camel/agents/search_agent.py": {
+      "sha256": "8d957140a032b266b1a66008f9f6f75e084cc7253d78daf4d0061c4f4134784d",
+      "bytes": 4755
+    },
+    "upstream/camel/agents/task_agent.py": {
+      "sha256": "32df850f8acf510ec2b7c11bd1b006515e9864b877a87b5183072bca451881e0",
+      "bytes": 15070
+    },
+    "upstream/camel/agents/__init__.py": {
+      "sha256": "3f3a5d1f489321e55adc03161143542dbebbcad2f6eaa08880a0683291ac064a",
+      "bytes": 1595
+    },
+    "upstream/camel/configs/anthropic_config.py": {
+      "sha256": "8cacd6b913fcfa9b987185e8b3f2d4cea5a698735b99dbe143e3111145c2b966",
+      "bytes": 3366
+    },
+    "upstream/camel/configs/base_config.py": {
+      "sha256": "7e747a5c75dd0ff09176c3739dd378d28b11366b9e64a34e20fd260fc5f5aa75",
+      "bytes": 2553
+    },
+    "upstream/camel/configs/gemini_config.py": {
+      "sha256": "0507e9f657b8589937f9cccc4ad5de43128a828abd25bdd52234089db95e767c",
+      "bytes": 7061
+    },
+    "upstream/camel/configs/groq_config.py": {
+      "sha256": "52e3e51e6de6ce89c2aa7c928b763eb88571463feaaa8a22667a156b5e16ea24",
+      "bytes": 5860
+    },
+    "upstream/camel/configs/litellm_config.py": {
+      "sha256": "92128c138f6fbb944f3cc34979c44252634a3eb52d0e6a90373f01a9d7b6e72c",
+      "bytes": 4789
+    },
+    "upstream/camel/configs/mistral_config.py": {
+      "sha256": "58369ac288b66ebd415ca70fc0fec97c1536c670425ffcdab4e085c885365a08",
+      "bytes": 3542
+    },
+    "upstream/camel/configs/ollama_config.py": {
+      "sha256": "9bd50cc3461dd2b44b03d32f95c1d26fada6264f43c93e721f6e73f9b45b420c",
+      "bytes": 4440
+    },
+    "upstream/camel/configs/openai_config.py": {
+      "sha256": "e826cb620b4df418b4db7ad95f78aa39eb9e769a56ff49bbd21db0b8c204b799",
+      "bytes": 7462
+    },
+    "upstream/camel/configs/vllm_config.py": {
+      "sha256": "b306f9452a8a12ed58ddf3151b789b2360bc6d604599119c4fb3434b3ec23461",
+      "bytes": 5618
+    },
+    "upstream/camel/configs/zhipuai_config.py": {
+      "sha256": "eede57755784d12780c67fe01fb00fc58992e732e77b3c6258e031bbd7469331",
+      "bytes": 3672
+    },
+    "upstream/camel/configs/__init__.py": {
+      "sha256": "4c6133c6ab70306a2b169f2d530fb47c3b65e72c2a27949d91a46c4183fa8956",
+      "bytes": 1813
+    },
+    "upstream/camel/embeddings/base.py": {
+      "sha256": "936173e397df7de15775bb6496d2ca36645f944b22c15c9ef08a3aa0cad36998",
+      "bytes": 2263
+    },
+    "upstream/camel/embeddings/mistral_embedding.py": {
+      "sha256": "62d3827acb38b4e22d4ffa7683e2a09586bb2dfcd6643418bedbd559d1aaac72",
+      "bytes": 3308
+    },
+    "upstream/camel/embeddings/openai_embedding.py": {
+      "sha256": "fd6bc8069c2969c247641ed4f9ddf581715eac85535951bfd11f192c149eac92",
+      "bytes": 3424
+    },
+    "upstream/camel/embeddings/sentence_transformers_embeddings.py": {
+      "sha256": "814eff1f507f91565a7984b25a76e72d0a023cd77f31b50be50cca486c7408ab",
+      "bytes": 2810
+    },
+    "upstream/camel/embeddings/vlm_embedding.py": {
+      "sha256": "9505e7e2acec72d960fff28319f929c40f8f06dcf42b0279827547f476369272",
+      "bytes": 5582
+    },
+    "upstream/camel/embeddings/__init__.py": {
+      "sha256": "beac30d1410011191fcd2151d534d6bbacb6a3c050cce346721ca969032053bd",
+      "bytes": 1132
+    },
+    "upstream/camel/interpreters/base.py": {
+      "sha256": "6e76260122f99cd31d0cfe91fcb913658f363bb2957d4ccc83d915724d57495a",
+      "bytes": 1953
+    },
+    "upstream/camel/interpreters/docker_interpreter.py": {
+      "sha256": "90f50632f7dba6c4a1422e380a674e45f8a4c4af870e8525c546e76b80dbd0d3",
+      "bytes": 8676
+    },
+    "upstream/camel/interpreters/internal_python_interpreter.py": {
+      "sha256": "69490e498380f6ea8037f98eb6f6cdafd08abff7cc5e997b84f65369a1acdef7",
+      "bytes": 22382
+    },
+    "upstream/camel/interpreters/interpreter_error.py": {
+      "sha256": "97485b0f13ba335abd09b474b452aa868baced5ab2831342232eb9d9e4af5637",
+      "bytes": 905
+    },
+    "upstream/camel/interpreters/ipython_interpreter.py": {
+      "sha256": "25e2b484705b81f95de689866dcc8219d916c1fe1ce9c6732f76ed1c1eccceb8",
+      "bytes": 6117
+    },
+    "upstream/camel/interpreters/subprocess_interpreter.py": {
+      "sha256": "9a9f96b65199feffae82a8b44fca2c24a9704abf10865e5080bb01c703e5aec5",
+      "bytes": 7025
+    },
+    "upstream/camel/interpreters/__init__.py": {
+      "sha256": "9f48bb67d48e097d3466fa12d061f7b73f5c3eb6786ae1a1a262e68686ad2581",
+      "bytes": 1234
+    },
+    "upstream/camel/loaders/base_io.py": {
+      "sha256": "3030b674d6041af1630bed1c61cb52a48b2f12b29811b5e9ab9cbcaee39cdbd7",
+      "bytes": 8749
+    },
+    "upstream/camel/loaders/firecrawl_reader.py": {
+      "sha256": "cac665ec61daf87eebe86bd5f3beb2f6719d66a7acca2cafdb3856444ba151ec",
+      "bytes": 7386
+    },
+    "upstream/camel/loaders/jina_url_reader.py": {
+      "sha256": "07dc56f27121ee41217aaa0a9d8b71729c3cf16e403b445ee6743ac001666c4a",
+      "bytes": 3719
+    },
+    "upstream/camel/loaders/unstructured_io.py": {
+      "sha256": "b705c4a8ce014bce4252865854c6fae523d6657e8a30c5a3fb6e0f3e03831b1e",
+      "bytes": 26060
+    },
+    "upstream/camel/loaders/__init__.py": {
+      "sha256": "8b1635485e969a43344221b96e4ca1f472c045f213ea44ff99b2bbb6274a9c1e",
+      "bytes": 1003
+    },
+    "upstream/camel/memories/agent_memories.py": {
+      "sha256": "4622bc1abcb257d3dcf097beeeec8f231fbc1d1f79477632f247bf1052d3f6e1",
+      "bytes": 6250
+    },
+    "upstream/camel/memories/base.py": {
+      "sha256": "aab67aac137df96ea4abdcc547e07906254b976025f075ac8de813dc4e62b6a0",
+      "bytes": 5143
+    },
+    "upstream/camel/memories/records.py": {
+      "sha256": "bf7ff82be407426801066269c261add40c4d426d46c2eec89a304b4647606a6c",
+      "bytes": 3781
+    },
+    "upstream/camel/memories/__init__.py": {
+      "sha256": "6de9b42ecf4a6150b46f3a6cb596c53dbbd71e02cbb1451cbc0ab18babf308dd",
+      "bytes": 1402
+    },
+    "upstream/camel/messages/base.py": {
+      "sha256": "d6358c69fbc468cc3a9757a5c22e87a97fc81c67331e3c24462dbd2fbd3c3a42",
+      "bytes": 14118
+    },
+    "upstream/camel/messages/func_message.py": {
+      "sha256": "1fc74f58448046e62724367ed9c5864bacea259b5ceb09278cfd7aac1c9b119a",
+      "bytes": 3950
+    },
+    "upstream/camel/messages/__init__.py": {
+      "sha256": "1d9b424dde1dd4155960bff86340b7f3203c643df8766488b719527e179c443b",
+      "bytes": 1506
+    },
+    "upstream/camel/models/anthropic_model.py": {
+      "sha256": "5f615c33fcd64c6296cb8ff8decbb445c6ca9fe2b539abe3ca1c476a6324496a",
+      "bytes": 5912
+    },
+    "upstream/camel/models/azure_openai_model.py": {
+      "sha256": "11e050c52a24502d10796e8e944ff748e094578f37bf95b815788681dcff0c21",
+      "bytes": 6230
+    },
+    "upstream/camel/models/base_model.py": {
+      "sha256": "31c8477748ae4c7d963f7b2cacf503a6467fe3e82c3abb6079d4aee8b2092099",
+      "bytes": 4516
+    },
+    "upstream/camel/models/gemini_model.py": {
+      "sha256": "8de014e396d8b95dfc3c53dd5bd7c0decc3eaf3dece317806c399fab4bb596bc",
+      "bytes": 7915
+    },
+    "upstream/camel/models/groq_model.py": {
+      "sha256": "be09f328e617cb73e2f5ac05acce0f6dc740e411ac4b52a01e9db4d26ba22660",
+      "bytes": 4821
+    },
+    "upstream/camel/models/litellm_model.py": {
+      "sha256": "899d6d175d337bce64422908901281c5cc19f13b7750edb546e3892d419e3028",
+      "bytes": 5909
+    },
+    "upstream/camel/models/mistral_model.py": {
+      "sha256": "c88cd9137837f9df3e27b8df697cd7b1adbbe9b1ae3ca151631868a062591d57",
+      "bytes": 6138
+    },
+    "upstream/camel/models/model_factory.py": {
+      "sha256": "fcf7c2e952145c9abb02a3c54ed47d98b153d1f951cfd7d61c00d7940fdc9417",
+      "bytes": 5476
+    },
+    "upstream/camel/models/nemotron_model.py": {
+      "sha256": "7028766463505f932f2630ccb9e1230b401167b87eaa552902c4d68e2e5db46e",
+      "bytes": 2761
+    },
+    "upstream/camel/models/ollama_model.py": {
+      "sha256": "8b88273e296cf138ab8fae2aa121844b8e9c115bf80de339d3d8d64777dcd3b7",
+      "bytes": 5001
+    },
+    "upstream/camel/models/openai_audio_models.py": {
+      "sha256": "ee80c63d8a6c753d633a73ade67ed5ba4edab3bd4273c7d33ae7686eaaf88aa2",
+      "bytes": 10301
+    },
+    "upstream/camel/models/openai_model.py": {
+      "sha256": "c3b6fd31782d4f1c312ca70f65962f10109239b9a3604a82a28ef2d191a5f80e",
+      "bytes": 4736
+    },
+    "upstream/camel/models/open_source_model.py": {
+      "sha256": "768f7546719cb4a03e0a7bbeca43bbf6a938e10a41bb503d9f1102777395cb5a",
+      "bytes": 6533
+    },
+    "upstream/camel/models/stub_model.py": {
+      "sha256": "78eaf9c03b8837f3a8ca66c228cea038fdc1fd18a89852171405d57ee0e78bc3",
+      "bytes": 3793
+    },
+    "upstream/camel/models/vllm_model.py": {
+      "sha256": "811f958f6844e2d5ba334f5b832826657a170497be77a399749e4083e1a35462",
+      "bytes": 5143
+    },
+    "upstream/camel/models/zhipuai_model.py": {
+      "sha256": "da88c18778ffa0ad2b3dbed0e204cfba6d271691ef21842dca02f8f24b6dc831",
+      "bytes": 5077
+    },
+    "upstream/camel/models/__init__.py": {
+      "sha256": "37c48f7117d2b1e6b7d977583be15f533fba140ef9e577edff67948aac95c47a",
+      "bytes": 1748
+    },
+    "upstream/camel/prompts/ai_society.py": {
+      "sha256": "2076d6ac0d1c566f47b85eb47abc1600279e9b55b5c806e446562b4bda755481",
+      "bytes": 6434
+    },
+    "upstream/camel/prompts/base.py": {
+      "sha256": "19e37365cc4637afd160600780f3cc3a94bd27de678d98c79a3980fc7d30c344",
+      "bytes": 8699
+    },
+    "upstream/camel/prompts/code.py": {
+      "sha256": "58c05c4b74ee4d146e0263def3fc1f7780f4f049f47eda91fd8ee5f5899cd82e",
+      "bytes": 5984
+    },
+    "upstream/camel/prompts/evaluation.py": {
+      "sha256": "ddc5b2ca4a8c5346c28e4e38bcab6c644e656dfdee90fbe1c8b0717d158b4f67",
+      "bytes": 1639
+    },
+    "upstream/camel/prompts/generate_text_embedding_data.py": {
+      "sha256": "f43a39ce712db044e66695a3af25629890ad2db93d38000205432c848b6d9e26",
+      "bytes": 4325
+    },
+    "upstream/camel/prompts/image_craft.py": {
+      "sha256": "0dda2c85b335f94f297bb7b5e5d336f936e62abe439484afd80d42315a2e2382",
+      "bytes": 1404
+    },
+    "upstream/camel/prompts/misalignment.py": {
+      "sha256": "e9fa176bbb7092ea7f9f579bde18f277abe986f44c1a92f76490ad8c38751bf1",
+      "bytes": 4628
+    },
+    "upstream/camel/prompts/multi_condition_image_craft.py": {
+      "sha256": "e0fcb7a1c793e5cc26b92add4df0e6f670e29ea698faa5a2d1c2b596989ad2b2",
+      "bytes": 1435
+    },
+    "upstream/camel/prompts/object_recognition.py": {
+      "sha256": "41cb38d3cfbe32b66a3cd199a2f92d7eca0ab092a53d6211ce5c6c0400c1324e",
+      "bytes": 1457
+    },
+    "upstream/camel/prompts/prompt_templates.py": {
+      "sha256": "07face2063519850d91c169db15bb8016d348b3c1aa28a70ffc0821071174e63",
+      "bytes": 4257
+    },
+    "upstream/camel/prompts/role_description_prompt_template.py": {
+      "sha256": "03f595815ae322b744a2675e965c463842af42bc33a9d9611378fa550b317ca7",
+      "bytes": 2603
+    },
+    "upstream/camel/prompts/solution_extraction.py": {
+      "sha256": "ffc0163354eb827de6f4bd86f7fbaa4bdb65a52ec5353554eb2919ced967b468",
+      "bytes": 2157
+    },
+    "upstream/camel/prompts/task_prompt_template.py": {
+      "sha256": "039087867db1025c7d5b1953caf82e29543f6f701701a3a8783517635127fa09",
+      "bytes": 3474
+    },
+    "upstream/camel/prompts/translation.py": {
+      "sha256": "b24e9f066ddc64c994f055e5dd8474bb3e31c1a6d92335756545c883a2e701b6",
+      "bytes": 1948
+    },
+    "upstream/camel/prompts/video_description_prompt.py": {
+      "sha256": "8cb584a1bbf86fe630cb7500f032fba6dfe424541a7b9ff2c6f19a584ed1d2f7",
+      "bytes": 1328
+    },
+    "upstream/camel/prompts/__init__.py": {
+      "sha256": "4378fd1182042462a112b46d54b2d2c538f476118ee4b378f6c7acb1bb68acd5",
+      "bytes": 2379
+    },
+    "upstream/camel/responses/agent_responses.py": {
+      "sha256": "66da13a328f9cb7f0b8b4a633be6c6e3efe30cf86b1bd66a2f8b002a8d8620d6",
+      "bytes": 1817
+    },
+    "upstream/camel/responses/__init__.py": {
+      "sha256": "5de3a7a739f9a5285226d1ab27c1145d43ef6d6618e536dcd81efaf29b08779a",
+      "bytes": 813
+    },
+    "upstream/camel/retrievers/auto_retriever.py": {
+      "sha256": "1df173594466d225069ae07f55f88b4c45c17a2ae6108a79baee4e3088902c7a",
+      "bytes": 13898
+    },
+    "upstream/camel/retrievers/base.py": {
+      "sha256": "37b3adc32fedb34adb2f747174d3ef26b7fc7e01ad9c828835595923dfe1a4de",
+      "bytes": 2717
+    },
+    "upstream/camel/retrievers/bm25_retriever.py": {
+      "sha256": "487616024a2860e0d9c2cafbb6d07f59bd7202c9efa244c9746210fd743e82e1",
+      "bytes": 5203
+    },
+    "upstream/camel/retrievers/cohere_rerank_retriever.py": {
+      "sha256": "2119ba8412ea58ee2cfd3d847c260e537f228481e44e36f521eb933c3754b1fd",
+      "bytes": 4207
+    },
+    "upstream/camel/retrievers/vector_retriever.py": {
+      "sha256": "5ba6f3ea1f50ea8a6b6c432f559bce09b31771d2047623f09f6238aeb4c9cb35",
+      "bytes": 7505
+    },
+    "upstream/camel/retrievers/__init__.py": {
+      "sha256": "c08df9c54bd3b5f7a14ec5445a6847e27677e8c202b4e7571b857b04c50f3e75",
+      "bytes": 1085
+    },
+    "upstream/camel/societies/babyagi_playing.py": {
+      "sha256": "2665983722504074b215539ea36a4e2acc8142b0c64eacc13dc8d8a24d6d6558",
+      "bytes": 12147
+    },
+    "upstream/camel/societies/role_playing.py": {
+      "sha256": "ff09a408aa5032595fa3967557bc70169509031d9265776c948bfed6ebad66bd",
+      "bytes": 22779
+    },
+    "upstream/camel/societies/__init__.py": {
+      "sha256": "f4d4c2f6c6bcc83f012507409df8827cbca6005e0aa79d7a088b7cad6a51ef99",
+      "bytes": 852
+    },
+    "upstream/camel/storages/__init__.py": {
+      "sha256": "53f8c48ccaf63d8c13e40cb8c41e522976a00415c22b9b96aaebd5ad2d50fbca",
+      "bytes": 1594
+    },
+    "upstream/camel/tasks/task.py": {
+      "sha256": "ef95d9aecb15f8d31c3b4cdbc18d5862b798ac1821064c6b1fdb02e625da4af6",
+      "bytes": 13022
+    },
+    "upstream/camel/tasks/task_prompt.py": {
+      "sha256": "9e2a4c6434134b70ec3e07e5d9e3ae140345233d2c6065f53bd0fb1d2de6a579",
+      "bytes": 2158
+    },
+    "upstream/camel/tasks/__init__.py": {
+      "sha256": "e98a23bcc9208d80b03eaa25d8207488386a9f6e2ff3557ac6b4021114012c7f",
+      "bytes": 934
+    },
+    "upstream/camel/terminators/base.py": {
+      "sha256": "853020565c7241474f1c34116525b005bedef795aee6e12ff7d8ce1a43b0a200",
+      "bytes": 1439
+    },
+    "upstream/camel/terminators/response_terminator.py": {
+      "sha256": "68af1ad75adaeab8844a13285054a7d5d828fb66074db33fa19dc595e215cdd3",
+      "bytes": 5078
+    },
+    "upstream/camel/terminators/token_limit_terminator.py": {
+      "sha256": "19c063817a3188c4e010004815977a1b46024f769a6806922acaab333f23947a",
+      "bytes": 2144
+    },
+    "upstream/camel/terminators/__init__.py": {
+      "sha256": "d39c07ec7a29a26fadaa1a9249f218b22251fbef5711b471177514e4f0ff5cee",
+      "bytes": 1020
+    },
+    "upstream/camel/toolkits/base.py": {
+      "sha256": "2c7bd49c26bda8576f881efd686693a20873323aad6d2696fc7dbd4f91d5c4fe",
+      "bytes": 1010
+    },
+    "upstream/camel/toolkits/code_execution.py": {
+      "sha256": "5dc0b3dbde0afcd4ec5a845ad94e25aedaf51799e7e1695cf5b8f940e544cf9f",
+      "bytes": 2494
+    },
+    "upstream/camel/toolkits/dalle_toolkit.py": {
+      "sha256": "4078706069cb168bd807a5e1a29c2658f0d0cafc267df0d2888a0ed4bca75167",
+      "bytes": 5407
+    },
+    "upstream/camel/toolkits/github_toolkit.py": {
+      "sha256": "f580248c99e245b0afbbfad0070b646ba6b5bd792e733ea8a356347e9ebb3bea",
+      "bytes": 11299
+    },
+    "upstream/camel/toolkits/google_maps_toolkit.py": {
+      "sha256": "7be177e70859a1d3918607851f04eaaac286a587b7ff4f9cf07d89f5c6b5e8f7",
+      "bytes": 14711
+    },
+    "upstream/camel/toolkits/math_toolkit.py": {
+      "sha256": "aff16587bcfe8cb1542435036fcb81731a4024fb5631182786e63220fc14c247",
+      "bytes": 2600
+    },
+    "upstream/camel/toolkits/openai_function.py": {
+      "sha256": "49253bf269cb185c9089760c3b1b1ffa36c5b963250184e2d4b6a931a3f47cd1",
+      "bytes": 15156
+    },
+    "upstream/camel/toolkits/open_api_toolkit.py": {
+      "sha256": "cfd99782e9fc6f0a79806371e531620a5a8317faf8dcfd5ee7d9e5136822b288",
+      "bytes": 23950
+    },
+    "upstream/camel/toolkits/retrieval_toolkit.py": {
+      "sha256": "8c773bd8946fb156157220af318c259f2c539a3ff617825d76a62e8dc148c452",
+      "bytes": 3097
+    },
+    "upstream/camel/toolkits/search_toolkit.py": {
+      "sha256": "1971fb62b988d67ddedce5f6c16ec4e2313e0289490090b30f8bbc31cc67a488",
+      "bytes": 13258
+    },
+    "upstream/camel/toolkits/slack_toolkit.py": {
+      "sha256": "67e4865a6220a0d4ad02c704645b4d0ea1128696768b49a23899169fa332b7c4",
+      "bytes": 11147
+    },
+    "upstream/camel/toolkits/twitter_toolkit.py": {
+      "sha256": "a142d4b2f2d8b817123540f234b3adf3cecada541db7b435a6d952c7c4b606dd",
+      "bytes": 20332
+    },
+    "upstream/camel/toolkits/weather_toolkit.py": {
+      "sha256": "ad29b6e9cfa1aeb6125dfcb28f1cbda0d6280ff1eb5beff1b2cb8b9cf2b50eab",
+      "bytes": 7227
+    },
+    "upstream/camel/toolkits/__init__.py": {
+      "sha256": "2e0e36bf51450dc3dab04c21efb46a78580e64c868d6e446967dbd15de231bff",
+      "bytes": 2184
+    },
+    "upstream/camel/types/enums.py": {
+      "sha256": "1328dff7dc529a12b589a22d4673b451a4e74a13eae58ce75e16abf25e8a0e4c",
+      "bytes": 16566
+    },
+    "upstream/camel/types/openai_types.py": {
+      "sha256": "fc27fe3c08e17030b2daa4d4b34a4e3e747524371ba7be785b6ba9195656dad0",
+      "bytes": 2089
+    },
+    "upstream/camel/types/__init__.py": {
+      "sha256": "cff125ca893441243d6e74d436c3f94aca665086d8fbf23cbf8287a2dba1c13e",
+      "bytes": 2044
+    },
+    "upstream/camel/utils/async_func.py": {
+      "sha256": "c5498625d4efaca21001a7554f44ffcc9dc5427e759af0827513b13c88de1191",
+      "bytes": 1620
+    },
+    "upstream/camel/utils/commons.py": {
+      "sha256": "8c1363e636257d5582d41abb3d6a0cd26fcf6b9f1f995518e580e0c0131da840",
+      "bytes": 16144
+    },
+    "upstream/camel/utils/constants.py": {
+      "sha256": "e782f78086027531fb438779a88c69da150f7127c7433e3b42d9c77575a7e2e8",
+      "bytes": 1234
+    },
+    "upstream/camel/utils/token_counting.py": {
+      "sha256": "0814711d59c7c0d99a113e9ebfa7e127ed8833f4a76764bd03ba9ba4d07037e8",
+      "bytes": 21439
+    },
+    "upstream/camel/utils/__init__.py": {
+      "sha256": "3be33dfbc12e37483f27a6d7fa2022ef2d4852ae971eae05bbb74b57d49ab392",
+      "bytes": 2334
+    },
+    "upstream/camel/workforce/base.py": {
+      "sha256": "93650f56ada34200c02c579715e7d5a06d6cbb044976d862ab2e33c59aff460d",
+      "bytes": 1772
+    },
+    "upstream/camel/workforce/manager_node.py": {
+      "sha256": "1ece50df02a4a24364a218ffc6460507cfd7c80cf3f2791db2ee616a4f4df1db",
+      "bytes": 11828
+    },
+    "upstream/camel/workforce/role_playing_node.py": {
+      "sha256": "3e62ddde61c70fad141a78e11cff011e31a1aba43a5aaf93f1936f9efc64a060",
+      "bytes": 7176
+    },
+    "upstream/camel/workforce/single_agent_node.py": {
+      "sha256": "2bb65b1fded965ec79020d381dbd031c7bd78d14f3a0694efbf625ee4d33e75c",
+      "bytes": 3005
+    },
+    "upstream/camel/workforce/task_channel.py": {
+      "sha256": "781871b3cd4db4e52632b35b23342ceb386ceae387beb1723a3cd5679dd54412",
+      "bytes": 6925
+    },
+    "upstream/camel/workforce/utils.py": {
+      "sha256": "23e60d0f2a0c0f38d15bfe794a113931a195ce5516c189ade3d605d0c57d2ba0",
+      "bytes": 3623
+    },
+    "upstream/camel/workforce/worker_node.py": {
+      "sha256": "19e1f4495818b6a4427e6ecb0e9c36e15bcc343bbe54b311003a898c2bd64dbe",
+      "bytes": 3993
+    },
+    "upstream/camel/workforce/workforce.py": {
+      "sha256": "2d17e06c61f1c9a42f62c44d92bd7267dc41a7d62765049dab40acbfedadc4ca",
+      "bytes": 1822
+    },
+    "upstream/camel/workforce/workforce_prompt.py": {
+      "sha256": "7fc770d2e042709af6a13f37a752392e5e1d06dd2aaa545fe231ad9c4049a7ec",
+      "bytes": 4790
+    },
+    "upstream/camel/workforce/__init__.py": {
+      "sha256": "f506fcdb04618732b2f9fb9bc712d60e7df9668e57dcca3e6e42f8d042e8daa5",
+      "bytes": 901
+    },
+    "upstream/camel/agents/tool_agents/base.py": {
+      "sha256": "b36113698939b40be0b5590ce3d70494576e3f0d90e043d5492be274f19c3155",
+      "bytes": 1438
+    },
+    "upstream/camel/agents/tool_agents/hugging_face_tool_agent.py": {
+      "sha256": "bd7279fc03ff5f247fb2bdaaf8e85a0e2c82ba98031c0c36c3d6900b8fb0efb3",
+      "bytes": 8929
+    },
+    "upstream/camel/agents/tool_agents/__init__.py": {
+      "sha256": "a8bae138d0fd072512d42bb77451dcdbabb6f50e6ab8507ba103b9c856a1ac84",
+      "bytes": 882
+    },
+    "upstream/camel/memories/blocks/chat_history_block.py": {
+      "sha256": "73f8677e8ab32fdc5113ccae6eebf98dd29f9730ef4c21944a3ba7df6f6bd545",
+      "bytes": 4840
+    },
+    "upstream/camel/memories/blocks/vectordb_block.py": {
+      "sha256": "0f493038af211df0080414c7528e66ee6c0bf587eac8d63a15b3cf117286406b",
+      "bytes": 3988
+    },
+    "upstream/camel/memories/blocks/__init__.py": {
+      "sha256": "6ea61223ce3f677a859530e0dfe001099ba8fa3e03a8e40f210c36df63d9a07b",
+      "bytes": 881
+    },
+    "upstream/camel/memories/context_creators/score_based.py": {
+      "sha256": "88574ff1e603ce6389977219c5e7c8f6c76938c3a37f8eacc0f1cf7e319d7dbf",
+      "bytes": 5527
+    },
+    "upstream/camel/memories/context_creators/__init__.py": {
+      "sha256": "464f208655ea131014197a24b68b7d7578d8a7bac5add5db8a68ee290e5075c9",
+      "bytes": 825
+    },
+    "upstream/camel/storages/graph_storages/base.py": {
+      "sha256": "7be4563375b78e08090b97dedce5935fbf0089762002105c13e8fd275a2d4854",
+      "bytes": 2941
+    },
+    "upstream/camel/storages/graph_storages/graph_element.py": {
+      "sha256": "5dd502af9a41a59f3a580404dca46d5c88d8bd58792b14cfc686dad4066c752c",
+      "bytes": 2658
+    },
+    "upstream/camel/storages/graph_storages/neo4j_graph.py": {
+      "sha256": "83adc757dec6301cb880767742a5342144adae6db5664ad1acb0310c18a4543d",
+      "bytes": 22835
+    },
+    "upstream/camel/storages/graph_storages/__init__.py": {
+      "sha256": "2cd781787856857295c5987babd4a4b16dd99cf0990de8fa50a2ff0b444b54ab",
+      "bytes": 920
+    },
+    "upstream/camel/storages/key_value_storages/base.py": {
+      "sha256": "3a54e1dcfc7de62f2544db1a56d9739bac8190c4a60f0e0dfab9229bc9d01dcb",
+      "bytes": 2239
+    },
+    "upstream/camel/storages/key_value_storages/in_memory.py": {
+      "sha256": "46101ad56b75d717c990c852f3c1884e7b408f72fd5b9f64bd460f6ff92b2e74",
+      "bytes": 2005
+    },
+    "upstream/camel/storages/key_value_storages/json.py": {
+      "sha256": "69aa5520c09ec7c2965b33db4ce56dd0bcbbb194734c95c107059bd71c206ab8",
+      "bytes": 3563
+    },
+    "upstream/camel/storages/key_value_storages/redis.py": {
+      "sha256": "cfcb7b48ed2fb3ce9961ad28b964bb835541781afc393b77588cf47cd45eda3b",
+      "bytes": 5875
+    },
+    "upstream/camel/storages/key_value_storages/__init__.py": {
+      "sha256": "8e8cb475d149c26241206daf6f24616f9370c2395f62d24010e1a9f1178c75a9",
+      "bytes": 993
+    },
+    "upstream/camel/storages/vectordb_storages/base.py": {
+      "sha256": "8bc8ebc78cd8f68f8ae658478852017f3a309ddde89d05c2b3b2cfce7a5fda87",
+      "bytes": 6895
+    },
+    "upstream/camel/storages/vectordb_storages/milvus.py": {
+      "sha256": "2760a6ba5d816b0d3e4fbde5ca79249b36299a4cc48908b8002a45f018593a7e",
+      "bytes": 13884
+    },
+    "upstream/camel/storages/vectordb_storages/qdrant.py": {
+      "sha256": "e967b789062e5b6ff0b44c2b287ae817abb0b00920bc6c8291986378771cc8ca",
+      "bytes": 13807
+    },
+    "upstream/camel/storages/vectordb_storages/__init__.py": {
+      "sha256": "ea8d30cc432d96cf485a17901989ec52fae18740c45a9709b5fdd39522d01ec4",
+      "bytes": 1109
+    },
+    "upstream/camel/toolkits/open_api_specs/security_config.py": {
+      "sha256": "99cb7bb56fa79a5db4b845f58b561d43825f52f462506c51df167c0815653483",
+      "bytes": 925
+    },
+    "upstream/camel/toolkits/open_api_specs/biztoc/ai-plugin.json": {
+      "sha256": "30528b7f43fac10f4f8880f47653da036e0bb25c5de7d1803f774283fc4d0f6e",
+      "bytes": 899
+    },
+    "upstream/camel/toolkits/open_api_specs/biztoc/openapi.yaml": {
+      "sha256": "01fda45e1ddef91590ab6a850b51978e0f135977dcf42709b57f52a0e46c4a9c",
+      "bytes": 631
+    },
+    "upstream/camel/toolkits/open_api_specs/biztoc/__init__.py": {
+      "sha256": "a4ad838f6b74f79df5dd92931b615443b15f97c47686f408f6c56ef5b65062d9",
+      "bytes": 721
+    },
+    "upstream/camel/toolkits/open_api_specs/coursera/openapi.yaml": {
+      "sha256": "419aa5e9b72868fb26697592f9f181532f92328dd0c2ec749dee2e81ca09e187",
+      "bytes": 2063
+    },
+    "upstream/camel/toolkits/open_api_specs/coursera/__init__.py": {
+      "sha256": "a4ad838f6b74f79df5dd92931b615443b15f97c47686f408f6c56ef5b65062d9",
+      "bytes": 721
+    },
+    "upstream/camel/toolkits/open_api_specs/create_qr_code/openapi.yaml": {
+      "sha256": "a45bbefaa34dcea214cee259964ab51788ec9961d31949344b092dd5bed5037d",
+      "bytes": 1202
+    },
+    "upstream/camel/toolkits/open_api_specs/create_qr_code/__init__.py": {
+      "sha256": "a4ad838f6b74f79df5dd92931b615443b15f97c47686f408f6c56ef5b65062d9",
+      "bytes": 721
+    },
+    "upstream/camel/toolkits/open_api_specs/klarna/openapi.yaml": {
+      "sha256": "9481eabb60ff87912cf8b807bb369b3336919d083244c4890dd7febe3d661267",
+      "bytes": 2974
+    },
+    "upstream/camel/toolkits/open_api_specs/klarna/__init__.py": {
+      "sha256": "a4ad838f6b74f79df5dd92931b615443b15f97c47686f408f6c56ef5b65062d9",
+      "bytes": 721
+    },
+    "upstream/camel/toolkits/open_api_specs/nasa_apod/openapi.yaml": {
+      "sha256": "42e55335efac2c6096d492eb48bbf9bdbe9166a08b63d3ff6cac34c329f765c4",
+      "bytes": 2116
+    },
+    "upstream/camel/toolkits/open_api_specs/nasa_apod/__init__.py": {
+      "sha256": "a4ad838f6b74f79df5dd92931b615443b15f97c47686f408f6c56ef5b65062d9",
+      "bytes": 721
+    },
+    "upstream/camel/toolkits/open_api_specs/outschool/ai-plugin.json": {
+      "sha256": "290860c402338c4a5d8d734a6176414dc325b40a8aa5e03c726527316c21feab",
+      "bytes": 1122
+    },
+    "upstream/camel/toolkits/open_api_specs/outschool/openapi.yaml": {
+      "sha256": "b7d80776dd3d090f103159f3101c647201fd786ef6d08b2757007fe90c73482e",
+      "bytes": 8700
+    },
+    "upstream/camel/toolkits/open_api_specs/outschool/__init__.py": {
+      "sha256": "a4ad838f6b74f79df5dd92931b615443b15f97c47686f408f6c56ef5b65062d9",
+      "bytes": 721
+    },
+    "upstream/camel/toolkits/open_api_specs/speak/openapi.yaml": {
+      "sha256": "31b6741d393d87a46967db90f1a6fbc3c289dad71eeca8fc1866bb0649c2b500",
+      "bytes": 6708
+    },
+    "upstream/camel/toolkits/open_api_specs/speak/__init__.py": {
+      "sha256": "a4ad838f6b74f79df5dd92931b615443b15f97c47686f408f6c56ef5b65062d9",
+      "bytes": 721
+    },
+    "upstream/camel/toolkits/open_api_specs/web_scraper/ai-plugin.json": {
+      "sha256": "2f78bdc09cd047b24ac6c117210a29b596521589fdd5a9ba7b2d422c231cb0fe",
+      "bytes": 1061
+    },
+    "upstream/camel/toolkits/open_api_specs/web_scraper/openapi.yaml": {
+      "sha256": "3f55b2b8d6f95be2ab36d6b50446d7410bf57097b69e71ddae291b9a95da953b",
+      "bytes": 2262
+    },
+    "upstream/camel/toolkits/open_api_specs/web_scraper/__init__.py": {
+      "sha256": "a4ad838f6b74f79df5dd92931b615443b15f97c47686f408f6c56ef5b65062d9",
+      "bytes": 721
+    },
+    "upstream/camel/toolkits/open_api_specs/outschool/paths/get_classes.py": {
+      "sha256": "215d437c76cae9b8b0d819f4e50a279219a48c2e9db43211923d4d6aa88ec554",
+      "bytes": 1151
+    },
+    "upstream/camel/toolkits/open_api_specs/outschool/paths/search_teachers.py": {
+      "sha256": "0035764ce71a4bf2c0ca5ac68c87f0557790b8d0cb53b4481be80100d2d44f2f",
+      "bytes": 1154
+    },
+    "upstream/camel/toolkits/open_api_specs/outschool/paths/__init__.py": {
+      "sha256": "e341c206b67b38733f685e5a814ef272e6844ca4e0d5c816dca0034c60225e34",
+      "bytes": 794
+    },
+    "upstream/camel/toolkits/open_api_specs/web_scraper/paths/scraper.py": {
+      "sha256": "84ef3e6511de9169220846209b59a0812efe49f32b7e419fae074cf94bfd7636",
+      "bytes": 1152
+    },
+    "upstream/camel/toolkits/open_api_specs/web_scraper/paths/__init__.py": {
+      "sha256": "a4ad838f6b74f79df5dd92931b615443b15f97c47686f408f6c56ef5b65062d9",
+      "bytes": 721
+    },
+    "data/multidoc_mesh/D000067029.json": {
+      "sha256": "8c5361726822656b1b5712d930112c1b4e9a004c9d2851ee09d10512b7300f77",
+      "bytes": 2639
+    },
+    "data/multidoc_mesh/D001794.json": {
+      "sha256": "9e91a38ecb31e64945c85cf9d9f27dde7c07eb125f0ee09d46d30726ba67b882",
+      "bytes": 3196
+    },
+    "data/multidoc_mesh/D001835.json": {
+      "sha256": "a66d0ca886d0e2965722df141668f23b32aabb67cba32a5030fa63234e090734",
+      "bytes": 2624
+    },
+    "data/multidoc_mesh/D004032.json": {
+      "sha256": "cf4100d8c7ed792a6cba60595a7100c71b1187c6ca980defdcb1af2a17f59fe6",
+      "bytes": 3362
+    },
+    "data/multidoc_mesh/D004035.json": {
+      "sha256": "19867886028419877e076070d565e211b99f270f274cfe1e85d8c496fd9e3a6f",
+      "bytes": 3259
+    },
+    "data/multidoc_mesh/D004039.json": {
+      "sha256": "8e850d8b120aaa24c98555174f23c2c4552948c282e2c74421d2df6ff33d2c22",
+      "bytes": 3442
+    },
+    "data/multidoc_mesh/D006439.json": {
+      "sha256": "8a125f2f1468ad8a0e5dc8888331376c2cad6533c3c35c445601e33b1593dc4e",
+      "bytes": 2624
+    },
+    "data/multidoc_mesh/D006802.json": {
+      "sha256": "59021e2d8aca2b4b1fc10e42cada8406585284f37e191be4f5564d2ab3b4699f",
+      "bytes": 2614
+    },
+    "data/multidoc_mesh/D006973.json": {
+      "sha256": "d7eb1f46890289bb2e598168c7d054f4da588d3f19869441017de5f680d5adf0",
+      "bytes": 4059
+    },
+    "data/multidoc_mesh/D008019.json": {
+      "sha256": "76353da4a477d6f87660ab0c0a86014b7df19a77e02b4da084755fe61e607b6a",
+      "bytes": 2982
+    },
+    "data/multidoc_mesh/D009043.json": {
+      "sha256": "685daaf2de010d40e4248b2f0d967b3b6c6db342543a3b44afc48611cb29a548",
+      "bytes": 3218
+    },
+    "data/multidoc_mesh/D011593.json": {
+      "sha256": "ca902d96e5373fc1cc9023a5d863b0beb9f1428d920f074a4113f3c8c06d8512",
+      "bytes": 2908
+    },
+    "data/multidoc_mesh/D012816.json": {
+      "sha256": "a38bcd4dd4ffdacc6476dba08286786790c0e7167edc61f38f93c5d39206c6e6",
+      "bytes": 2195
+    },
+    "data/multidoc_mesh/D012965.json": {
+      "sha256": "5a12509887128a739e74329bd7b6e8488f3bef074fc8dd8b0febbc556e196814",
+      "bytes": 3383
+    },
+    "data/multidoc_mesh/D012982.json": {
+      "sha256": "294eb63fc8fd0101960bc2843daf9fbf1d72eb428719a6e2fb6b8979438e25f1",
+      "bytes": 3802
+    },
+    "data/multidoc_mesh/D014652.json": {
+      "sha256": "d73521909f6501317e4083c3148e070b5b937a5531787e141f643c67b70dc763",
+      "bytes": 3558
+    },
+    "data/multidoc_mesh/D015444.json": {
+      "sha256": "d4964644bce260514e9e4f4b95daf8f96f8c51722aab9570659ed40c6cfebce6",
+      "bytes": 4622
+    },
+    "data/multidoc_mesh/D017673.json": {
+      "sha256": "f79dd6086cbda78a8aae4f0d7c46bbd13e2eaa8063991a3933c6c0e65cebf53a",
+      "bytes": 3906
+    },
+    "data/multidoc_mesh/D049628.json": {
+      "sha256": "3639d5562eb66964c7801a77852b51b57a27a0f44dcdcfab6d41db4d480ab09a",
+      "bytes": 2663
+    },
+    "data/multidoc_mesh/D055986.json": {
+      "sha256": "ae9cbd0b982069a6f6addfb8e05d9e507178f966b47fbb359ff0f83d68957b44",
+      "bytes": 2791
+    },
+    "data/multidoc_mesh/lookup_blood_pressure.json": {
+      "sha256": "1d997e89e35db8c0ad801327d11d110c7f15480819e1c3341c9e37d824fe959a",
+      "bytes": 76
+    },
+    "data/multidoc_mesh/lookup_body_weight.json": {
+      "sha256": "f9207f9486772c69ba5aa7ccee6adeaec9da307c0c84b3cb6b2b0f6a01b4cc79",
+      "bytes": 73
+    },
+    "data/multidoc_mesh/lookup_diet__sodium_restricted.json": {
+      "sha256": "599ca85846fc20906439633d22e55a92630e5d4d1aad70f5140d850e62d0700c",
+      "bytes": 85
+    },
+    "data/multidoc_mesh/lookup_exercise.json": {
+      "sha256": "a029189be6960b84735584ace0ceb89e01ec28a7460c0cdc776d19380f429271",
+      "bytes": 70
+    },
+    "data/multidoc_mesh/lookup_hypertension.json": {
+      "sha256": "aa8bcf4bce3162ac3fead3981c06c5b63ecf4fb4fd9e0320c87b588cd66249b8",
+      "bytes": 74
+    },
+    "data/multidoc_mesh/lookup_life_style.json": {
+      "sha256": "0705fb5103b146d97441512091db039b3f653c0e1517357797a278ad5a32b051",
+      "bytes": 72
+    },
+    "data/multidoc_mesh/lookup_sodium_chloride__dietary.json": {
+      "sha256": "15bf0e8dad03966b91cfa7073c5d524a62c5186178ca15237cc65ba0035d71a7",
+      "bytes": 86
+    },
+    "data/multidoc_mesh/M0002706.json": {
+      "sha256": "b7ff6292d5022f256474e2228491e6c10b79e6d1e27a5c9cc6d7c476cea196a8",
+      "bytes": 1251
+    },
+    "data/multidoc_mesh/M0002743.json": {
+      "sha256": "07f4142a182a78fc6fd099e797af2794614150c68e7aebf6cbb9941beb9b6ca6",
+      "bytes": 956
+    },
+    "data/multidoc_mesh/M0002758.json": {
+      "sha256": "8cdd1b96694a6633c0700ec0d817465efeb1ae7ea2d52b21a3712e6e4db27b6a",
+      "bytes": 1022
+    },
+    "data/multidoc_mesh/M000597655.json": {
+      "sha256": "67ee48cdae1654369518a1ee6aaa60af16b6a0d70f312ea095a7752953f41dec",
+      "bytes": 1234
+    },
+    "data/multidoc_mesh/M0006324.json": {
+      "sha256": "9e8523e1e9666436dbbf27982e948ac18ea6fedad83fa8dd114646c4e98696f0",
+      "bytes": 1220
+    },
+    "data/multidoc_mesh/M0006328.json": {
+      "sha256": "c0123d809a1d7f75a5b9d30a82c6b16296c22111efa760d64905b41f814fa0e8",
+      "bytes": 1648
+    },
+    "data/multidoc_mesh/M0006333.json": {
+      "sha256": "b4d9efb784c57586da12a3ae79bf921bc93ec099f68dee8b8e6821f876cccaba",
+      "bytes": 1443
+    },
+    "data/multidoc_mesh/M0010106.json": {
+      "sha256": "0992a7eb0dcfc5fc16206056c2f6f567ad8f5e17481fb12f930ef0093d8ce7fc",
+      "bytes": 1023
+    },
+    "data/multidoc_mesh/M0010639.json": {
+      "sha256": "2306b9a6e9a51cb1e494efa84cd15af1d4136e5b5bbb33cdf4cdb11baf8e2f11",
+      "bytes": 958
+    },
+    "data/multidoc_mesh/M0010859.json": {
+      "sha256": "006b2bac641b6246fa900580147909f469f96be23a40f8b03101f9440cad43b5",
+      "bytes": 1341
+    },
+    "data/multidoc_mesh/M0012501.json": {
+      "sha256": "7fcb045e4d63c40881f6cdb2ff7f56442baa976074710fc4c1b05ee2c376d7f9",
+      "bytes": 1703
+    },
+    "data/multidoc_mesh/M0014111.json": {
+      "sha256": "3118c832adf96356e4109288d47c983e24b1f2da400e486c9342ae4af8224de9",
+      "bytes": 991
+    },
+    "data/multidoc_mesh/M0018021.json": {
+      "sha256": "5f57f14c21c92a0ce78fc45ab7c05010557dd23d368718bf7aa65637333cddbd",
+      "bytes": 1389
+    },
+    "data/multidoc_mesh/M0019845.json": {
+      "sha256": "f24d488ecfffcdd8b8477baabe8673659c46f5e7b2bd35da16ba58280f8ac405",
+      "bytes": 1056
+    },
+    "data/multidoc_mesh/M0020094.json": {
+      "sha256": "a3ef9768c3d1405f2f25ef62634b33519a06529f86c7e2e08a2a156d3f10edaa",
+      "bytes": 1575
+    },
+    "data/multidoc_mesh/M0020120.json": {
+      "sha256": "5d912e626590a6a101449ad129363026609a50df10c157a8d10fc01bf4fc6bb2",
+      "bytes": 1204
+    },
+    "data/multidoc_mesh/M0022535.json": {
+      "sha256": "3e1d8ddaa22b2e9b0aee172f09fc628c227cb710e80507f3f16321ca58dce3f6",
+      "bytes": 1117
+    },
+    "data/multidoc_mesh/M0023802.json": {
+      "sha256": "088a3380dcf680ab8903a4036ba606f4a5ff3a47e3b79c18e26d8795c9deabd9",
+      "bytes": 1848
+    },
+    "data/multidoc_mesh/M0026729.json": {
+      "sha256": "31e8f71740117bb8b41869f9f7593762f29297b127e2854b62c69ea61323de6b",
+      "bytes": 1155
+    },
+    "data/multidoc_mesh/M0524651.json": {
+      "sha256": "2ad373df90cdb73e3a59557796f3a801b0e9444b7db2f56021ca5fdaca207f31",
+      "bytes": 1049
+    },
+    "data/multidoc_mesh/mesh_hypertension.json": {
+      "sha256": "d7eb1f46890289bb2e598168c7d054f4da588d3f19869441017de5f680d5adf0",
+      "bytes": 4059
+    },
+    "data/multidoc_mesh/mesh_lookup.json": {
+      "sha256": "1d997e89e35db8c0ad801327d11d110c7f15480819e1c3341c9e37d824fe959a",
+      "bytes": 76
+    },
+    "data/multidoc_mesh/mesh_terms.json": {
+      "sha256": "7979a16badc07deda2228cb5ba06c63cf50cb01838fd52d41064683424c33a52",
+      "bytes": 110245
+    },
+    "data/multidoc_mesh/middle_documents.json": {
+      "sha256": "10d4ad1816cd1ed29053d04fa581e825989f0163c85e0fdd65079b51738d8257",
+      "bytes": 24766
+    },
+    "data/multidoc_mesh/papers_search.json": {
+      "sha256": "f2e67599685fbd64a50e77590fe01b2a859ffe0190ea2cd6baa501eceb5fd6ce",
+      "bytes": 68592
+    },
+    "data/multidoc_mesh/PMC11181626.json": {
+      "sha256": "7da879169bf2e1240481ece0a68ca054bd1412c67ff84cd931ff0f7004ff9260",
+      "bytes": 4142
+    },
+    "data/multidoc_mesh/PMC11181626.xml": {
+      "sha256": "e8222afc3d2a9d3d6e2a0a07a4d88de849d3129d7422d3d76508a075e141eb0b",
+      "bytes": 136325
+    },
+    "data/multidoc_mesh/PMC11902993.json": {
+      "sha256": "ee3d09976a83627761f849e40585021c850e31d938b8a66faf63e38e173d6ae1",
+      "bytes": 10812
+    },
+    "data/multidoc_mesh/PMC12008643.json": {
+      "sha256": "3e239425ecb7511ef2b3d7d7aea3cdc682cbacd68e9954a867f20f0f498cf00b",
+      "bytes": 12831
+    },
+    "data/multidoc_mesh/PMC6031728.json": {
+      "sha256": "7958bc5c3763676c9277d3154669cf797bd0d3a310f93649d4029ded7c594ad0",
+      "bytes": 3092
+    },
+    "data/multidoc_mesh/PMC6031728.xml": {
+      "sha256": "c1d703928a1dff3a24fc8d936e009382d4b20097ae7a5f856dad2af7945caa13",
+      "bytes": 148111
+    },
+    "data/multidoc_mesh/top_documents.json": {
+      "sha256": "8e9886e4fb94d7fa9bb97813c9958dcb35134f32a87d3c9a47dac7348a0d7c40",
+      "bytes": 7295
+    },
+    "runs/multidoc_mesh/answer.txt": {
+      "sha256": "0eecea3ca8d3e6301bf5ce0de182dd41b8761d2d98082a1efb70ceba897f056c",
+      "bytes": 852
+    },
+    "runs/multidoc_mesh/answer_result.json": {
+      "sha256": "fd4700d6c254676c684f7e51ee403f254320fc028f4e79306283ee84a5936a95",
+      "bytes": 205868
+    },
+    "runs/multidoc_mesh/assembled_graphs.json": {
+      "sha256": "9b5be21bbe678f75003d557749df4222524fbbb0c77e7a2144ca35faa1e3aa21",
+      "bytes": 1397640
+    },
+    "runs/multidoc_mesh/events.json": {
+      "sha256": "59b42be0e69acbe5d12131a0860d9fd7f6934aac6fba156391fc0edd2125aef1",
+      "bytes": 2066684
+    },
+    "runs/multidoc_mesh/graph_audit.json": {
+      "sha256": "f30842f7ffe1cff594842c5dfd2fa04e4148d7fd5bfa51990853e19e23340ce9",
+      "bytes": 5582
+    },
+    "runs/multidoc_mesh/graph_ui_check.js": {
+      "sha256": "22537cdb2523ddd4a9bc7ce34554c4b6fdc9d8dba694da996983103b40ca8198",
+      "bytes": 138794
+    },
+    "runs/multidoc_mesh/mesh_bottom_graph.json": {
+      "sha256": "945b0b8103bd238083376752db3633f6be36fb077a84f2d8f3f6c21fc74fb923",
+      "bytes": 361304
+    },
+    "runs/multidoc_mesh/neo4j_readback.json": {
+      "sha256": "3012784e58e3e946967a9f298a6e2d5110c002ccf5c6b8239a57220370927031",
+      "bytes": 639
+    },
+    "runs/multidoc_mesh/PMC11181626_extraction.json": {
+      "sha256": "08aa645c26d2ac0f29575a116f5ed9b6ed230ee1d2bd914c9a2d1679113547af",
+      "bytes": 4915
+    },
+    "runs/multidoc_mesh/PMC11902993_extraction.json": {
+      "sha256": "572f7cf48aaed1fa0d29be3c6721b7914243bbb25abdbfeb44fd9f6426665796",
+      "bytes": 5447
+    },
+    "runs/multidoc_mesh/PMC12008643_extraction.json": {
+      "sha256": "9b0c83b5a45be0857d1cb69631fd7e9decd656b45d01164818be9ebac52250a2",
+      "bytes": 5694
+    },
+    "runs/multidoc_mesh/PMC6031728_extraction.json": {
+      "sha256": "cefdbccfd9d2c8297255e50806508ae258897e5cb9f91c1a380042bb369a402a",
+      "bytes": 4488
+    },
+    "runs/multidoc_mesh/preparation_events.json": {
+      "sha256": "fdbdddb1a40a93286c6c7b69f2d1d8b80c4d8e31be0539f813faa585a212c8f0",
+      "bytes": 93025
+    },
+    "runs/multidoc_mesh/prepared_documents.json": {
+      "sha256": "eac59b32224c477fc24cb3cfd26585bfe5d5ffeb46a42ea85d2943aa384f1c9a",
+      "bytes": 33631
+    },
+    "runs/multidoc_mesh/result.json": {
+      "sha256": "d68031df4bcac0edb52a7a736b70421ecaa4f2b2579d59f71f2f188b7708687e",
+      "bytes": 215221
+    },
+    "runs/multidoc_mesh/sources.json": {
+      "sha256": "29d63ac89ad65a12920d46a80d59b640f8334be7ac099a9c67dc8ddd3f794d92",
+      "bytes": 35785
+    },
+    "runs/multidoc_mesh/status.json": {
+      "sha256": "df2b066c9cfbf8cd84ac6ea2d313d603103aafeca536d9c8ff8d48da5de5baf3",
+      "bytes": 1772
+    },
+    "runs/multidoc_mesh/tag_tree.json": {
+      "sha256": "5b2c2454f1022dbee412c22ceac8dc0f1a60313a74be606a482e2682418c9b41",
+      "bytes": 2167
+    },
+    "runs/multidoc_mesh/traceback.txt": {
+      "sha256": "c8481a658b533c3f556fef586f4d68f4d5496337fa71cfda2a321b1fb1ccdc67",
+      "bytes": 779
+    },
+    "runs/multidoc_mesh/verification.json": {
+      "sha256": "fb7594515ed28120452f68ec94f3ce77920deaf22a615d000cc486091bcd8bca",
+      "bytes": 832
+    },
+    "runs/multidoc_mesh/view_graph.json": {
+      "sha256": "bb4832db8c93680ad6a783580d1ead69caaeb46d1f4ff73e9944ae3c5219b618",
+      "bytes": 125395
+    },
+    "runs/multidoc_mesh/三层知识图谱.html": {
+      "sha256": "f08654c879385b9fc53e9f84cf156ccc1c4934bd36dfcc04c678017066657319",
+      "bytes": 141950
+    },
+    "runs/multidoc_mesh/三层知识图谱_预览.png": {
+      "sha256": "855d9bcda2ed82ec08a53df841b2ade2844e524d3e7aeb6f6542b8e6ad8bebdc",
+      "bytes": 444013
+    },
+    "runs/multidoc_mesh/运行说明.md": {
+      "sha256": "7e22eb132cd97ac191e04b981679f9892efc5825b074a61dbb2661b2011c02b3",
+      "bytes": 2593
+    },
+    "runs/multidoc_mesh/model_cache/00d645e7120fd938840c28fb6f22c4d8634334a6f5d0bc1993da4d5c83d58c8d.json": {
+      "sha256": "ac2f034942f59fba14a3cf1af3f8d3b2eaa77c4878fd829f5bca85174641a9a4",
+      "bytes": 1568
+    },
+    "runs/multidoc_mesh/model_cache/052401a9135e075b826a12dae5a9e399fa5e9ce6a97de792b741f9ac7fe06013.json": {
+      "sha256": "8144cd5e16ec2d1bb95c4db5a2ac5e785ecd08664103dc35dd5fb36ad33ec14f",
+      "bytes": 1663
+    },
+    "runs/multidoc_mesh/model_cache/0a165f4f8a8696df97d6ebe78bd439f6b44b1c9ca7157dff47eb60a047c4b897.json": {
+      "sha256": "c5654c1e5ebc30478eb51ac79b63c338bcd3476cb509921923a5fca1b14291e9",
+      "bytes": 14790
+    },
+    "runs/multidoc_mesh/model_cache/208e8cfe331299c29eca96bebc58804aac7d7fe477a5942aadbd02316bccfe64.json": {
+      "sha256": "9a47352347ab4da41201624e44f08dc1b44a13436c25c0c6847c6ffadbbacba4",
+      "bytes": 1554
+    },
+    "runs/multidoc_mesh/model_cache/221ffe8c02d964b7493b3ba599c01e44267d3c9e1ec5967bce717ff1b945e9ac.json": {
+      "sha256": "cf102dbe587a867930dcc64b4ecb439ef7283eb3ee03773a2847ef5b90aab814",
+      "bytes": 2598
+    },
+    "runs/multidoc_mesh/model_cache/28ec00811320b1947d03e64eba167a5d53420e8643cbbc7187140bd3d3938db8.json": {
+      "sha256": "4670b01cc481cc09b84cd730a110f0dce139b4c8f248bac6b934ed0b799dea85",
+      "bytes": 1348
+    },
+    "runs/multidoc_mesh/model_cache/31dc3395d1eb9fb79341d590c72fb8393bccd4881b4534b00303e10fa26acb5a.json": {
+      "sha256": "2240269fc2a77d0217eea1e774d4bbcc33cc75634e20c8faef1cd0e4b133d654",
+      "bytes": 1549
+    },
+    "runs/multidoc_mesh/model_cache/3463ba8aeb02ff40822a1d3edce0750986b53f92661166c897d1fe966f535a68.json": {
+      "sha256": "bf127b7690df8b0c043e8d3f773e626a7e9ba08f7dc2d73325bbd91667b0ac41",
+      "bytes": 15104
+    },
+    "runs/multidoc_mesh/model_cache/4db47652cf46b113356af13fc1784ba00b494b162af60f0ffe1c99a49b1827fe.json": {
+      "sha256": "232d1b28af553f0ea8bc0c315e0d2f4786c364077fdb5490fa449ca4d23b7874",
+      "bytes": 14417
+    },
+    "runs/multidoc_mesh/model_cache/5344a8be8b1005c4e03be0f232aa5d12572533cc49639b3f0c43f9a3f497a8b1.json": {
+      "sha256": "036f36f71188485f7ff5bc13cfd4e5392cb6b764f7d20c594b50741be259f096",
+      "bytes": 3220
+    },
+    "runs/multidoc_mesh/model_cache/5ee0ff9c5227145c0d144efb69a21daa81642720cfdd9bfe803d6c6e1e840624.json": {
+      "sha256": "7e303199a4737e313611f525b8dfd4552366b7e6e575275ae24f838afb00e693",
+      "bytes": 2477
+    },
+    "runs/multidoc_mesh/model_cache/67878f659401fb4d363dcfec7735f671a0b6685da578e746917fe7a3bfed04c9.json": {
+      "sha256": "6e23a341437d7ca2272dd6017319a6d67e0353a852b4b535b03b85bb8fb0f8cd",
+      "bytes": 1689
+    },
+    "runs/multidoc_mesh/model_cache/691702e834a33691b5dfbf5cea3dfca6b66da005969993acaa3e8d5aa03775e9.json": {
+      "sha256": "afd8665554c43956f385f011508c418eac3444838fc75603b1b0c29aec514a49",
+      "bytes": 1143
+    },
+    "runs/multidoc_mesh/model_cache/69844aae5b677da9d63ec76e44ba17891056d9003fee07a7aebdc4eefe29fac7.json": {
+      "sha256": "0a85ff26d1bbdaff91e8a0d0300212cd643514148fbbecdf1329350b1d73d929",
+      "bytes": 1235
+    },
+    "runs/multidoc_mesh/model_cache/9b66f5bc178988d1abbfa1d0029b1e4b393902ba821e3bc0335ad3386c582235.json": {
+      "sha256": "f033f5d782eb518ae216190646bff545c85e247aac09a4d2c72f875457bbf9b5",
+      "bytes": 1127
+    },
+    "runs/multidoc_mesh/model_cache/a0bb38c71558afb5c1822d5b27d1a777752ecb59daab099728f6113fb42f118b.json": {
+      "sha256": "43d6426d98d6cf49c0400dd108bf9b40acda365ea11e6eefc408f6a0045fc543",
+      "bytes": 2087
+    },
+    "runs/multidoc_mesh/model_cache/a56c67cb1edc6348bee5307bcc5b9629fc200da1d95e6ec0f6e346a9729aca68.json": {
+      "sha256": "b4b6d0996a9308468ed99c0080ed3e695bb5a58ed52e2819475dd70beb5f5b29",
+      "bytes": 1538
+    },
+    "runs/multidoc_mesh/model_cache/a9aeb4100180b43062c20f7d01d6bc6d839e83bfcbd6fc9d32fdf009d316334a.json": {
+      "sha256": "1c94b59a004c3f7f121f6fe706abf84eb001bf372dfa9b5ca871bbcc0d967ed8",
+      "bytes": 14328
+    },
+    "runs/multidoc_mesh/model_cache/b5f40dad31d1fed9dd38381f66f524bddddc69366baf8558702151db62b0271f.json": {
+      "sha256": "509e950f0e9b1b21ccc644b5c93475444b59a0f8bafc88398558af28a3ee6b1e",
+      "bytes": 2018
+    },
+    "runs/multidoc_mesh/model_cache/b9e356f8ff19f285f9f2e1008bafd60e246b076d2eca24906cde85657096d9b9.json": {
+      "sha256": "5b22e6db86c1f1125bfaa413ff5a7b5d94b8eb093d9d6cf2f80bd2f676b19f53",
+      "bytes": 10047
+    },
+    "runs/multidoc_mesh/model_cache/c492e58448c46f32f95d8d0f56099fd089198e59ef92f5167f604475566f8b6e.json": {
+      "sha256": "74398795f6469ad7dbac69e5e7436d4fcbc4e31f104326186cd702676746cff4",
+      "bytes": 1343
+    },
+    "runs/multidoc_mesh/model_cache/c6b25bf622d156da82fe5f24efaaec7ae8b8423963900af282199e0f55aa9af3.json": {
+      "sha256": "192b73aa76de7ca14b3cc9c8548e9bd41a8a61889a4b3cf987b8f75b48634342",
+      "bytes": 1226
+    },
+    "runs/multidoc_mesh/model_cache/c951144cc3bef1a755a4f8a4d041d6fe99b5f6a5ee144e53f2056e592b39ed10.json": {
+      "sha256": "00aaabcfe93734c4fda9a43cb7e9045b7175ddcdf9c368e27cf92b3055782294",
+      "bytes": 15244
+    },
+    "runs/multidoc_mesh/model_cache/c95eb4521875dcbfcf4ded03b630a15b7854013e7fd812135cd25980fa8a79e8.json": {
+      "sha256": "43298129b92211ec54e28a5cb6675ac3e3af911b98cf54721df38232cde2e01c",
+      "bytes": 1896
+    },
+    "runs/multidoc_mesh/model_cache/cb12b0ea1b296e02886df4693e140f393885c5cc2ab4df6633513e83d0573501.json": {
+      "sha256": "8cc578c8f5feb4740cc745c44bc3cb50b6e00487ca64714e972ba7cc9aff8230",
+      "bytes": 14866
+    },
+    "runs/multidoc_mesh/model_cache/ce682ee0dce7c15ae8a7c6b2c4c245275881c5face95b1b3a56577bf9937a2fe.json": {
+      "sha256": "541ab39b052acb260db21149b05fea881b13ec5a6fe097d686e085dc3cd39183",
+      "bytes": 1344
+    },
+    "runs/multidoc_mesh/model_cache/cf213f2b490d154f3019e5d89e1eb3e1987a6decc0fab59ed257d5843f2c2757.json": {
+      "sha256": "56e8ae0b82f76a0716c077f7f8997d3863ac07fa4779c589f23d7620cf6a5c6a",
+      "bytes": 11239
+    },
+    "runs/multidoc_mesh/model_cache/e6aa5bc96ed0a0227509d4ff2a9fe1af98d68663f171f4f249ee9a8d35c55bc3.json": {
+      "sha256": "8ac8d2932b637efeaf2c8739500eb04f1abc7812e2dd1ee362dfaa3b30430dbb",
+      "bytes": 1139
+    },
+    "runs/multidoc_mesh/model_cache/e9c5cc61a3236c9f41478264ded6046f027d3e540839dd598ed6b100548d5b5a.json": {
+      "sha256": "0316b049c9c9cdb4c2c56de9cc3093aa6fb80c3ba4c1e005d8fe64473a1746d7",
+      "bytes": 1079
+    },
+    "runs/multidoc_mesh/model_cache/eb4788a31376fccadefde21be5f7b5ef73d9ffd1974f65c57175ff8b45e0ff5a.json": {
+      "sha256": "17cf2ef55efd09e9acae47a6e618a515a8a372b14a95e99ac2b87275616e5c70",
+      "bytes": 1861
+    },
+    "runs/multidoc_mesh/model_cache/ec1bd974ff20009afb532519d2a1f3b7f5c828a30db5b7750234a1cd4797146c.json": {
+      "sha256": "a603603650dece1b3eb252bfe4b3b376226ea2adb5cbe3446aad561f420b04b9",
+      "bytes": 2063
+    },
+    "runs/multidoc_mesh/model_cache/f0fda3217b6ecb2642422937394e6daf5d674d67e5b41b9eef1081cb13591188.json": {
+      "sha256": "23cad3c47968eddb19eac147d787e5252029ee62e628834106df2538f2558b84",
+      "bytes": 2320
+    },
+    "runs/multidoc_mesh/model_cache/fbf0cb467b6228039c596a29b23e7180deecfc77ddc0bf2777bb379745a79aa6.json": {
+      "sha256": "471f76f1855f388bd24111af52fb93509c4cef0e06db72eac92eed5affaf7090",
+      "bytes": 1637
+    },
+    "scripts/run_multidoc_mesh.py": {
+      "sha256": "d92c522de0ea357daa4ef840eb98e84ce50da0d15d78716cad1288e36f9e60f0",
+      "bytes": 4044
+    },
+    "scripts/fetch_multidoc_mesh.py": {
+      "sha256": "c6e38f88e23bc317f0e4a0f1750580d3f7a3fca12d38b02a734097a4b0749c7d",
+      "bytes": 5598
+    },
+    "README.md": {
+      "sha256": "1650d167fe894ebc02486b76233cb6817c5f475e91f97b1aa67c1a63d3125f6a",
+      "bytes": 2677
+    }
+  },
+  "secrets_copied": false
+}

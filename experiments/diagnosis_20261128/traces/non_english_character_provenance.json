@@ -1,0 +1,33 @@
+[
+  {
+    "event_index": 6,
+    "raw_entity": {
+      "entity_name": "hypertension",
+      "entity_type": "Disease or Syndrome",
+      "description": "Hypertension refers to a medical condition characterized by persistently high blood pressure and requires management through various approaches including diet,藥"
+    },
+    "field": "description",
+    "chars": 160,
+    "codepoints": [
+      "0x85e5"
+    ],
+    "input_contains_same_char": false,
+    "final_nodes": [
+      {
+        "id": "[\"middle:f67afcca-da93-50c1-a287-bdd0e9d98618\",\"HYPERTENSION\"]",
+        "name": "HYPERTENSION",
+        "type": "DISEASE OR SYNDROME",
+        "types": [
+          "DISEASE OR SYNDROME"
+        ],
+        "context": "Hypertension refers to a medical condition characterized by persistently high blood pressure and requires management through various approaches including diet,藥",
+        "source_id": "PMC11902993",
+        "chunk_id": "f67afcca-da93-50c1-a287-bdd0e9d98618",
+        "local_id": "HYPERTENSION",
+        "graph_id": "middle:f67afcca-da93-50c1-a287-bdd0e9d98618",
+        "layer": "middle"
+      }
+    ],
+    "origin": "Present in raw LLM JSON before tuple parsing"
+  }
+]

@@ -1,0 +1,80 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D001794",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000528", "http://id.nlm.nih.gov/mesh/Q000235", "http://id.nlm.nih.gov/mesh/Q000187", "http://id.nlm.nih.gov/mesh/Q000502", "http://id.nlm.nih.gov/mesh/Q000276" ],
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "general; note specifics; pressure within a specific vessel: coordinate vessel / physiol (IM) + BLOOD PRESSURE (NIM); do not add SYSTOLE; DIASTOLE; or PULSE unless particularly discussed; with diseases coordinate IM with disease / physiopathol (IM), not / blood (IM); differentiate from HYPERTENSION & HYPOTENSION"
+  },
+  "broaderDescriptor" : [ "http://id.nlm.nih.gov/mesh/D006439", "http://id.nlm.nih.gov/mesh/D055986" ],
+  "concept" : [ "http://id.nlm.nih.gov/mesh/M0365970", "http://id.nlm.nih.gov/mesh/M0365972", "http://id.nlm.nih.gov/mesh/M0365971" ],
+  "dateIntroduced" : "1966-01-01",
+  "identifier" : "D001794",
+  "lastUpdated" : "2015-06-22",
+  "nlmClassificationNumber" : "WG 108",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0002706",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T005214",
+  "seeAlso" : [ "http://id.nlm.nih.gov/mesh/D007022", "http://id.nlm.nih.gov/mesh/D006973" ],
+  "treeNumber" : [ "http://id.nlm.nih.gov/mesh/E01.370.600.875.249", "http://id.nlm.nih.gov/mesh/G09.330.380.076" ],
+  "label" : {
+    "@language" : "en",
+    "@value" : "Blood Pressure"
+  },
+  "@context" : {
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "seeAlso" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "concept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#concept",
+      "@type" : "@id"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "nlmClassificationNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#nlmClassificationNumber"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    }
+  }
+}

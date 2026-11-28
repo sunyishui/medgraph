@@ -1,0 +1,34 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"In hypertension management, lifestyle changes are recommended alongside pharmacological treatment.\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "propositions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "minItems": 1,
+        "maxItems": 4
+      }
+    },
+    "required": [
+      "propositions"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n  \"propositions\": [\n    \"{\\\"title\\\": \\\"Lifestyle Changes in Hypertension Management\\\", \\\"summary\\\": \\\"Recommendations include diet modification (e.g., DASH diet), regular physical activity, weight loss if overweight or obese, and stress reduction techniques.\\\"}\"\n  ]\n}",
+  "finish_reason": "stop",
+  "seconds": 5.265999999999622,
+  "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 44,
+    "total_tokens": 104,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    }
+  }
+}

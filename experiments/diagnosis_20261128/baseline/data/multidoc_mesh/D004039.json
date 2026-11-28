@@ -1,0 +1,92 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D004039",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000706", "http://id.nlm.nih.gov/mesh/Q000191", "http://id.nlm.nih.gov/mesh/Q000592", "http://id.nlm.nih.gov/mesh/Q000639", "http://id.nlm.nih.gov/mesh/Q000523", "http://id.nlm.nih.gov/mesh/Q000145", "http://id.nlm.nih.gov/mesh/Q000379", "http://id.nlm.nih.gov/mesh/Q000401", "http://id.nlm.nih.gov/mesh/Q000451", "http://id.nlm.nih.gov/mesh/Q000009", "http://id.nlm.nih.gov/mesh/Q000662", "http://id.nlm.nih.gov/mesh/Q000266", "http://id.nlm.nih.gov/mesh/Q000208", "http://id.nlm.nih.gov/mesh/Q000295" ],
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "coord IM with specific dis /diet ther (IM)"
+  },
+  "broaderDescriptor" : [ "http://id.nlm.nih.gov/mesh/D004032", "http://id.nlm.nih.gov/mesh/D004035" ],
+  "concept" : "http://id.nlm.nih.gov/mesh/M0006332",
+  "dateIntroduced" : "1980-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "80; was DIET, SALT-FREE 1963-79"
+  },
+  "identifier" : "D004039",
+  "lastUpdated" : "2015-06-29",
+  "onlineNote" : {
+    "@language" : "en",
+    "@value" : "use DIET, SODIUM-RESTRICTED to search DIET, SALT-FREE 1966-79"
+  },
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0006333",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T012259",
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "80; was DIET, SALT-FREE 1963-79"
+  },
+  "treeNumber" : [ "http://id.nlm.nih.gov/mesh/G07.203.650.240.290", "http://id.nlm.nih.gov/mesh/E02.642.249.290" ],
+  "label" : {
+    "@language" : "en",
+    "@value" : "Diet, Sodium-Restricted"
+  },
+  "@context" : {
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "concept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#concept",
+      "@type" : "@id"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "onlineNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#onlineNote"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    }
+  }
+}

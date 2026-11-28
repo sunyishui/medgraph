@@ -1,0 +1,5 @@
+﻿DASH,TRE,actual_context_tokens_estimate,all_expected_graph_interventions_covered,claims,completed,condition,context_budget_tokens,finish_reason,home_exercise,invalid_source_ids,medical_entailment_verified,new_model_seconds,probe_coverage,retrieval_policy,source_enum_constraint,valid_source_identifier_ratio
+True,False,2084,False,2,True,C0_single_free_ids,2200,stop,False,[],False,71.10899999999674,0.3333333333333333,single_path,False,1.0
+False,True,2174,False,2,True,C1_dual_free_ids,2200,stop,False,['N7'],False,65.76600000000326,0.3333333333333333,dual_path,False,0.6666666666666666
+True,False,2084,False,2,True,C2_single_bound_ids,2200,stop,False,[],False,12.296999999998661,0.3333333333333333,single_path,True,1.0
+False,True,2174,False,2,True,C3_dual_bound_ids,2200,stop,False,[],False,10.514999999999418,0.3333333333333333,dual_path,True,1.0

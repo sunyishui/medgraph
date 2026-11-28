@@ -1,0 +1,30 @@
+{
+  "baseline_propositions": [
+    "Supervised lifestyle interventions including dietary and exercise programs may be infeasible to implement in real-world settings.",
+    "This study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.",
+    "Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to groups: an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet educatn"
+  ],
+  "baseline_lengths": [
+    129,
+    133,
+    240
+  ],
+  "baseline_home_exercise": false,
+  "cap600": {
+    "completed": true,
+    "home_exercise": true,
+    "seconds": 15.062000000001717,
+    "finish_reason": "stop",
+    "lengths": [
+      129,
+      133,
+      325
+    ],
+    "propositions": [
+      "Supervised lifestyle interventions including dietary and exercise programs may be infeasible to implement in real-world settings.",
+      "This study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.",
+      "Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to groups: an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet education group (D group, n=30), or a DASH and home-based exercise group (D+Ex group, n=27)."
+    ]
+  },
+  "interpretation": "One deterministic-seed observation; cap saturation + intervention supports local effect, not universal model conclusion"
+}

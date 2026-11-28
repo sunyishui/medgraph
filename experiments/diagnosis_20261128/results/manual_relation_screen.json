@@ -1,0 +1,74 @@
+[
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Hypertension",
+    "score": 0.7193539912692863,
+    "screen_label": "主题相关，非等价",
+    "basis": "生活方式改变与疾病不是同一概念",
+    "annotator": "本助手（非医学专家）的非盲法文本筛查，非独立专家标注",
+    "medical_gold_standard": false
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Diet",
+    "score": 0.6089838288041184,
+    "screen_label": "缺少直接定义依据",
+    "basis": "药物治疗和饮食不是同名概念，当前文本不足以支持定义边",
+    "annotator": "本助手（非医学专家）的非盲法文本筛查，非独立专家标注",
+    "medical_gold_standard": false
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Hypertension",
+    "score": 0.8594286830283168,
+    "screen_label": "同名概念候选",
+    "basis": "名称相同，可作为词汇等价候选，仍需确认具体上下文",
+    "annotator": "本助手（非医学专家）的非盲法文本筛查，非独立专家标注",
+    "medical_gold_standard": false
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Blood Pressure",
+    "score": 0.8257686434630269,
+    "screen_label": "普通语义相关，非等价",
+    "basis": "疾病与生理测量指标不同；血压说明不是高血压的同名定义",
+    "annotator": "本助手（非医学专家）的非盲法文本筛查，非独立专家标注",
+    "medical_gold_standard": false
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Diet",
+    "score": 0.7138247742790533,
+    "screen_label": "干预主题相关，非等价",
+    "basis": "疾病与饮食概念类别不同，不能仅凭余弦相似度当作定义",
+    "annotator": "本助手（非医学专家）的非盲法文本筛查，非独立专家标注",
+    "medical_gold_standard": false
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Diet, Sodium-Restricted",
+    "score": 0.7960103959060919,
+    "screen_label": "相关或可能上下位，待复核",
+    "basis": "DASH模式与限钠饮食不能直接视为同义；需要领域核验",
+    "annotator": "本助手（非医学专家）的非盲法文本筛查，非独立专家标注",
+    "medical_gold_standard": false
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Sodium Chloride, Dietary",
+    "score": 0.8261195582711794,
+    "screen_label": "相关操作与对象，非等价",
+    "basis": "减少摄入这一操作与膳食盐这一对象不同",
+    "annotator": "本助手（非医学专家）的非盲法文本筛查，非独立专家标注",
+    "medical_gold_standard": false
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Diet",
+    "score": 0.725432138712208,
+    "screen_label": "可能上下位，待复核",
+    "basis": "饮食模式与一般饮食可能有上下位关系，但不是实体等价",
+    "annotator": "本助手（非医学专家）的非盲法文本筛查，非独立专家标注",
+    "medical_gold_standard": false
+  }
+]

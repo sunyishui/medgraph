@@ -1,0 +1,77 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D006439",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000941", "http://id.nlm.nih.gov/mesh/Q000528", "http://id.nlm.nih.gov/mesh/Q000235", "http://id.nlm.nih.gov/mesh/Q000187", "http://id.nlm.nih.gov/mesh/Q000502", "http://id.nlm.nih.gov/mesh/Q000276" ],
+  "broaderDescriptor" : "http://id.nlm.nih.gov/mesh/D002320",
+  "dateIntroduced" : "1966-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "2008, 1966-2003 (1964)"
+  },
+  "identifier" : "D006439",
+  "lastUpdated" : "2016-06-23",
+  "nlmClassificationNumber" : "WG 106",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0010106",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T686516",
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "2008, 1966-2003; see HEMODYNAMIC PROCESSES 2004-2007"
+  },
+  "treeNumber" : "http://id.nlm.nih.gov/mesh/G09.330.380",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Hemodynamics"
+  },
+  "@context" : {
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "nlmClassificationNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#nlmClassificationNumber"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    }
+  }
+}

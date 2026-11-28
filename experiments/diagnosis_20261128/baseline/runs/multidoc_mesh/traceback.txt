@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\ChatGPT\Projects\医疗\MedGraphRAG复现\scripts\run_multidoc_mesh.py", line 42, in <module>
+    result=run_method(top_documents=top,middle_documents=middle,bottom_graphs=[bottom],chunker=backend.chunker(),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ChatGPT\Projects\医疗\MedGraphRAG复现\repro\method_pipeline.py", line 78, in run_method
+    if result["status"]=="failed_output_validation":raise ValueError("Reference-conditioned relation output malformed")
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Reference-conditioned relation output malformed

@@ -1,0 +1,21 @@
+{
+  "reports": [
+    "reports/01_问题定位报告.md",
+    "reports/02_原论文_代码_适配差异表.md",
+    "reports/03_对照实验结果.md",
+    "reports/04_修复前后实际输出.md",
+    "reports/05_科研分析.md",
+    "reports/06_修改记录与命令.md",
+    "reports/07_代码与证据导航.md",
+    "results/all_161_cross_layer_links.csv",
+    "README_先读.md"
+  ],
+  "all_links_exported": 161,
+  "live_calls": 11,
+  "normal_completions": 11,
+  "fixed_seed_temperature": true,
+  "source_control_pair_same_messages": true,
+  "secrets_found": [],
+  "scripts_parse": true,
+  "baseline_preserved": true
+}

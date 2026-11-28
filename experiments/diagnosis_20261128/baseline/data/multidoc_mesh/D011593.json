@@ -1,0 +1,76 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D011593",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000458", "http://id.nlm.nih.gov/mesh/Q000145", "http://id.nlm.nih.gov/mesh/Q000706", "http://id.nlm.nih.gov/mesh/Q000592", "http://id.nlm.nih.gov/mesh/Q000941", "http://id.nlm.nih.gov/mesh/Q000331", "http://id.nlm.nih.gov/mesh/Q000191", "http://id.nlm.nih.gov/mesh/Q000266", "http://id.nlm.nih.gov/mesh/Q000193", "http://id.nlm.nih.gov/mesh/Q000639", "http://id.nlm.nih.gov/mesh/Q000379", "http://id.nlm.nih.gov/mesh/Q000295" ],
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "use for the field and as an NIM coordinate"
+  },
+  "broaderDescriptor" : [ "http://id.nlm.nih.gov/mesh/D001520", "http://id.nlm.nih.gov/mesh/D011584" ],
+  "concept" : "http://id.nlm.nih.gov/mesh/M000640168",
+  "dateIntroduced" : "1966-01-01",
+  "identifier" : "D011593",
+  "lastUpdated" : "2018-04-06",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0018021",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T034235",
+  "seeAlso" : "http://id.nlm.nih.gov/mesh/D011822",
+  "treeNumber" : [ "http://id.nlm.nih.gov/mesh/F04.096.628.829", "http://id.nlm.nih.gov/mesh/F01.829" ],
+  "label" : {
+    "@language" : "en",
+    "@value" : "Psychology, Social"
+  },
+  "@context" : {
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "seeAlso" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+      "@type" : "@id"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    },
+    "concept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#concept",
+      "@type" : "@id"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    }
+  }
+}

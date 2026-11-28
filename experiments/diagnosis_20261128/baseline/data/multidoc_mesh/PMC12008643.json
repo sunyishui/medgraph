@@ -1,0 +1,295 @@
+{
+  "id": "PMC12008643",
+  "title": "Dietary sodium reduction lowers 10-year atherosclerotic cardiovascular disease risk score: Results from the DASH-sodium trial.",
+  "doi": "10.1016/j.ajpc.2025.100980",
+  "source_url": "https://europepmc.org/article/MED/40256412",
+  "text": " Background The Dietary Approaches to Stop Hypertension (DASH) diet lowers estimated 10-year ASCVD (atherosclerotic cardiovascular disease) risk. The effects of dietary sodium reduction on ASCVD risk are uncertain. This study aims to evaluate the impact of sodium reduction, alone and combined with the DASH diet, on 10-year ASCVD risk scores. Methods The DASH-Sodium trial randomized adults with elevated blood pressure (average systolic blood pressure of 120 to 159 mm Hg and average diastolic blood pressure of 80 to 95 mm Hg) to the DASH diet or typical American diet.",
+  "full_abstract": " Background The Dietary Approaches to Stop Hypertension (DASH) diet lowers estimated 10-year ASCVD (atherosclerotic cardiovascular disease) risk. The effects of dietary sodium reduction on ASCVD risk are uncertain. This study aims to evaluate the impact of sodium reduction, alone and combined with the DASH diet, on 10-year ASCVD risk scores. Methods The DASH-Sodium trial randomized adults with elevated blood pressure (average systolic blood pressure of 120 to 159 mm Hg and average diastolic blood pressure of 80 to 95 mm Hg) to the DASH diet or typical American diet. Within each arm, individuals consumed 3 different levels of sodium in random order: low, medium, and high. Each period lasted 30 days. Pooled cohort equation-estimated 10-year ASCVD risk scores were calculated at baseline and at the end of each feeding period. The primary outcomes of interest were the absolute and relative differences in 10-year ASCVD risk scores from baseline. Results Among the 412 participants (mean age 48 ± 10 years; 57 % female, 57 % Black), sodium reduction decreased ASCVD risk scores in both dietary arms. Compared to high sodium intake, low sodium intake changed ASCVD risk by -9.4 % (95 % CI -11.7, -7.0). When compared to a typical American diet, the DASH diet changed 10-year ASCVD by -5.3 % (95 % CI -9.3, -1.2). Compared to a high sodium-control diet, the combination of both low sodium intake with DASH changed ASCVD risk by -14.1 % (95 % CI -18.6, -9.3). Conclusions Sodium reduction and the DASH diet both independently reduced 10-year ASCVD risk scores. Moreover, the combined impact was additive. These findings support dietary sodium reduction in addition to the DASH diet for ASCVD prevention.",
+  "scope": "First complete abstract sentences, about 125 words maximum",
+  "source_metadata": {
+    "id": "40256412",
+    "source": "MED",
+    "pmid": "40256412",
+    "pmcid": "PMC12008643",
+    "fullTextIdList": {
+      "fullTextId": [
+        "PMC12008643"
+      ]
+    },
+    "doi": "10.1016/j.ajpc.2025.100980",
+    "title": "Dietary sodium reduction lowers 10-year atherosclerotic cardiovascular disease risk score: Results from the DASH-sodium trial.",
+    "authorString": "Knauss HM, Kovell LC, Miller ER, Appel LJ, Mukamal KJ, Plante TB, Juraschek SP.",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Knauss HM",
+          "lastName": "Knauss",
+          "firstName": "Hanna M",
+          "initials": "HM",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Beth Israel Deaconess Medical Center, Boston, MA, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Kovell LC",
+          "lastName": "Kovell",
+          "firstName": "Lara C",
+          "initials": "LC",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "University of Massachusetts Chan Medical School, Worcester, MA, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Miller ER 3rd",
+          "lastName": "Miller",
+          "firstName": "Edgar R",
+          "initials": "ER",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Johns Hopkins University, Baltimore, MD, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Appel LJ",
+          "lastName": "Appel",
+          "firstName": "Lawrence J",
+          "initials": "LJ",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Johns Hopkins University, Baltimore, MD, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Mukamal KJ",
+          "lastName": "Mukamal",
+          "firstName": "Kenneth J",
+          "initials": "KJ",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Beth Israel Deaconess Medical Center, Boston, MA, USA."
+              },
+              {
+                "affiliation": "Department of Nutrition, Harvard T.H. Chan School of Public Health, Boston, MA, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Plante TB",
+          "lastName": "Plante",
+          "firstName": "Timothy B",
+          "initials": "TB",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-9992-9597"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Larner College of Medicine at the University of Vermont, Burlington, VT, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Juraschek SP",
+          "lastName": "Juraschek",
+          "firstName": "Stephen P",
+          "initials": "SP",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Beth Israel Deaconess Medical Center, Boston, MA, USA."
+              },
+              {
+                "affiliation": "Department of Nutrition, Harvard T.H. Chan School of Public Health, Boston, MA, USA."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "authorIdList": {
+      "authorId": [
+        {
+          "type": "ORCID",
+          "value": "0000-0001-9992-9597"
+        }
+      ]
+    },
+    "dataLinksTagsList": {
+      "dataLinkstag": [
+        "altmetrics",
+        "supporting_data"
+      ]
+    },
+    "journalInfo": {
+      "volume": "22",
+      "journalIssueId": 3919533,
+      "dateOfPublication": "2025 Jun",
+      "monthOfPublication": 6,
+      "yearOfPublication": 2025,
+      "journal": {
+        "medlineAbbreviation": "Am J Prev Cardiol",
+        "title": "American journal of preventive cardiology",
+        "essn": "2666-6677",
+        "issn": "2666-6677",
+        "isoabbreviation": "Am J Prev Cardiol",
+        "nlmid": "101769122"
+      },
+      "printPublicationDate": "2025-06-01"
+    },
+    "pubYear": "2025",
+    "pageInfo": "100980",
+    "abstractText": "<h4>Background</h4>The Dietary Approaches to Stop Hypertension (DASH) diet lowers estimated 10-year ASCVD (atherosclerotic cardiovascular disease) risk. The effects of dietary sodium reduction on ASCVD risk are uncertain. This study aims to evaluate the impact of sodium reduction, alone and combined with the DASH diet, on 10-year ASCVD risk scores.<h4>Methods</h4>The DASH-Sodium trial randomized adults with elevated blood pressure (average systolic blood pressure of 120 to 159 mm Hg and average diastolic blood pressure of 80 to 95 mm Hg) to the DASH diet or typical American diet. Within each arm, individuals consumed 3 different levels of sodium in random order: low, medium, and high. Each period lasted 30 days. Pooled cohort equation-estimated 10-year ASCVD risk scores were calculated at baseline and at the end of each feeding period. The primary outcomes of interest were the absolute and relative differences in 10-year ASCVD risk scores from baseline.<h4>Results</h4>Among the 412 participants (mean age 48 ± 10 years; 57 % female, 57 % Black), sodium reduction decreased ASCVD risk scores in both dietary arms. Compared to high sodium intake, low sodium intake changed ASCVD risk by -9.4 % (95 % CI -11.7, -7.0). When compared to a typical American diet, the DASH diet changed 10-year ASCVD by -5.3 % (95 % CI -9.3, -1.2). Compared to a high sodium-control diet, the combination of both low sodium intake with DASH changed ASCVD risk by -14.1 % (95 % CI -18.6, -9.3).<h4>Conclusions</h4>Sodium reduction and the DASH diet both independently reduced 10-year ASCVD risk scores. Moreover, the combined impact was additive. These findings support dietary sodium reduction in addition to the DASH diet for ASCVD prevention.",
+    "affiliation": "Department of Medicine, Beth Israel Deaconess Medical Center, Boston, MA, USA.",
+    "publicationStatus": "epublish",
+    "language": "eng",
+    "pubModel": "Electronic-eCollection",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "grantsList": {
+      "grant": [
+        {
+          "agency": "National Heart, Lung, and Blood Institute",
+          "grantId": "HL50968",
+          "orderIn": 0
+        },
+        {
+          "agency": "National Heart, Lung, and Blood Institute",
+          "grantId": "HL50972",
+          "orderIn": 0
+        },
+        {
+          "agency": "National Heart, Lung, and Blood Institute",
+          "grantId": "HL50981",
+          "orderIn": 0
+        },
+        {
+          "agency": "NHLBI NIH HHS",
+          "acronym": "HL",
+          "grantId": "R21 HL144876",
+          "orderIn": 0
+        },
+        {
+          "agency": "National Center for Research Resources",
+          "grantId": "K23HL135273",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCRR NIH HHS",
+          "acronym": "RR",
+          "grantId": "M01 RR000722",
+          "orderIn": 0
+        },
+        {
+          "agency": "Foundation for the National Institutes of Health",
+          "orderIn": 0
+        },
+        {
+          "agency": "NCRR NIH HHS",
+          "acronym": "RR",
+          "grantId": "M01 RR002635",
+          "orderIn": 0
+        },
+        {
+          "agency": "National Heart, Lung, and Blood Institute",
+          "grantId": "HL50982",
+          "orderIn": 0
+        },
+        {
+          "agency": "National Heart, Lung, and Blood Institute",
+          "grantId": "HL50977",
+          "orderIn": 0
+        },
+        {
+          "agency": "NHLBI NIH HHS",
+          "acronym": "HL",
+          "grantId": "K23 HL135273",
+          "orderIn": 0
+        },
+        {
+          "agency": "National Institutes of Health",
+          "orderIn": 0
+        }
+      ]
+    },
+    "keywordList": {
+      "keyword": [
+        "Sodium",
+        "Diet",
+        "Cardiovascular disease",
+        "Trial"
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.ajpc.2025.100980"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC12008643"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC12008643?pdf=render"
+        }
+      ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 9,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "license": "cc by-nc-nd",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2025-04-21",
+    "dateOfRevision": "2026-11-22",
+    "electronicPublicationDate": "2025-03-27",
+    "firstPublicationDate": "2025-03-27",
+    "firstIndexDate": "2025-04-21",
+    "fullTextReceivedDate": "2025-12-02",
+    "hasEvaluations": "N"
+  },
+  "isOpenAccess": "Y"
+}

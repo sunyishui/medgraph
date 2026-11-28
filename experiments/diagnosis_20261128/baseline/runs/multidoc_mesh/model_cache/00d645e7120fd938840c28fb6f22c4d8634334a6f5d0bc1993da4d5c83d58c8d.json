@@ -1,0 +1,35 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"The Dietary Approaches to Stop Hypertension (DASH) diet is known to lower estimated 10-year ASCVD risk.\", \"However, the effects of dietary sodium reduction on ASCVD risk are uncertain according to some studies.\", \"This study aims to evaluate how reducing sodium intake alone or combined with the DASH diet impacts a 10-year ASCVD risk score in adults with elevated blood pressure (average systolic BP of 120-159 mm Hg and average diastolic BP of 80-95 mm\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n    \"title\": \"Evaluation of Sodium Reduction Impact on Cardiovascular Risk\",\n    \"summary\": \"This study investigates the effects of reducing dietary sodium intake, either alone or in conjunction with a DASH diet, on a 10-year ASCVD risk score. The research targets adults who have elevated blood pressure (average systolic BP between 120-159mm\" }",
+  "finish_reason": "stop",
+  "seconds": 7.53099999999904,
+  "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 144,
+    "total_tokens": 226,
+    "prompt_tokens_details": {
+      "cached_tokens": 72
+    }
+  }
+}

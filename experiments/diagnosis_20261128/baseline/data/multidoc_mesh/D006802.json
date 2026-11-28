@@ -1,0 +1,75 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D006802",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000523", "http://id.nlm.nih.gov/mesh/Q000145", "http://id.nlm.nih.gov/mesh/Q000331", "http://id.nlm.nih.gov/mesh/Q000191", "http://id.nlm.nih.gov/mesh/Q000706", "http://id.nlm.nih.gov/mesh/Q000592", "http://id.nlm.nih.gov/mesh/Q000941", "http://id.nlm.nih.gov/mesh/Q000639", "http://id.nlm.nih.gov/mesh/Q000193", "http://id.nlm.nih.gov/mesh/Q000293", "http://id.nlm.nih.gov/mesh/Q000266" ],
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "general or unspecified; prefer specifics"
+  },
+  "dateIntroduced" : "1998-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "98; use explode 1975-97"
+  },
+  "identifier" : "D006802",
+  "lastUpdated" : "1999-01-01",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0010639",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T020553",
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "98"
+  },
+  "treeNumber" : "http://id.nlm.nih.gov/mesh/I03",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Human Activities"
+  },
+  "@context" : {
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    }
+  }
+}

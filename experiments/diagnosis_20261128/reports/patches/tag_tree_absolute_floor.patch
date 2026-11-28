@@ -1,0 +1,11 @@
+--- baseline
++++ experiment
+@@ -51,7 +51,7 @@
+             ordered=sorted(pairs,key=lambda x:(-x[0],x[1],x[2]))
+             # Finite pair set: ceil(20% * count). Include ties at cutoff to avoid arbitrary exclusion.
+             retained=max(1,math.ceil(.2*len(ordered)))
+-            threshold=ordered[retained-1][0]
++            threshold=max(ordered[retained-1][0], self.min_similarity)
+             sim={frozenset((a,b)):s for s,a,b in pairs}
+             groups=[{n} for n in current]
+             for score,a,b in ordered:

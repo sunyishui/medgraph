@@ -1,0 +1,15 @@
+{
+  "prompt_focus": {
+    "call": "E1_raw_prompt_intervention_focus",
+    "changed_factor": "intervention-preserving instruction only; compare raw baseline"
+  },
+  "budget10": {
+    "call": "E1_raw_entity_budget10",
+    "changed_factor": "entity-count budget 5->10 (schema and corresponding instruction); same raw input/output token cap"
+  },
+  "completed": [
+    true,
+    true
+  ],
+  "warning": "No claim of statistical/general model effect from these single-seed probes"
+}

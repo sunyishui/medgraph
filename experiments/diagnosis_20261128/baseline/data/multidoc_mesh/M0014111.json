@@ -1,0 +1,36 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0014111",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0014111",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T027019",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "Body movements of a human or an animal as a behavioral phenomenon."
+  },
+  "label" : {
+    "@language" : "en",
+    "@value" : "Motor Activity"
+  },
+  "@context" : {
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+According to the documents:
+
+1. **DASH Diet (Source_id: 001)**:
+   - The Dietary Approaches to Stop Hypertension (DASH) diet is recommended alongside pharmacological treatment for hypertension and blood pressure management.
+
+2. **Salt-Free Diet (Source_id: 002)**:
+   - A salt-free diet was compared with the DASH diet in a study aimed at determining its effectiveness on lowering blood pressure.
+   
+3. **Sodium Chloride/Sodium Intake**:
+   - Reducing dietary sodium intake is discussed as part of efforts to impact ASCVD risk scores in adults with elevated blood pressure.
+
+The lifestyle interventions for hypertension and blood pressure management include the DASH diet, a salt-free diet, and reducing sodium chloride/sodium intake. These strategies are supported by studies that aim at lowering blood pressure through various approaches.

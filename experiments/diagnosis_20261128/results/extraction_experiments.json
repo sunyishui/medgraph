@@ -1,0 +1,78 @@
+[
+  {
+    "condition": "historical_chunk_baseline",
+    "changed_factor": "none; frozen observed result",
+    "metrics": {
+      "completed": true,
+      "valid_json": true,
+      "finish_reason": "stop",
+      "home_exercise_in_entity_names": false,
+      "exercise_anywhere_in_entity_records": false,
+      "entity_count": 3,
+      "seconds": 21.406000000002678,
+      "entity_names": [
+        "dietary approaches to stop hypertension",
+        "blood pressure",
+        "prehypertension or mild hypertension"
+      ]
+    },
+    "execution": "historical_actual_model_output_not_new_run"
+  },
+  {
+    "condition": "raw_text_same_extractor",
+    "changed_factor": "input text only: original instead of proposition chunk",
+    "metrics": {
+      "completed": true,
+      "valid_json": true,
+      "finish_reason": "stop",
+      "home_exercise_in_entity_names": false,
+      "exercise_anywhere_in_entity_records": true,
+      "entity_count": 5,
+      "seconds": 91.57900000000154,
+      "entity_names": [
+        "Supervised lifestyle interventions",
+        "Dietary Approaches to Stop Hypertension (DASH) diet education group",
+        "Home-based lifestyle modification intervention",
+        "Blood Pressure (BP)",
+        "Prehypertension or mild hypertension"
+      ]
+    },
+    "execution": "new_live_run"
+  },
+  {
+    "condition": "proposition_cap600_then_extractor",
+    "changed_factor": "proposition char cap 240->600; same source/prompt/entity extractor",
+    "proposition_metrics": {
+      "completed": true,
+      "home_exercise": true,
+      "seconds": 15.062000000001717,
+      "finish_reason": "stop",
+      "lengths": [
+        129,
+        133,
+        325
+      ],
+      "propositions": [
+        "Supervised lifestyle interventions including dietary and exercise programs may be infeasible to implement in real-world settings.",
+        "This study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.",
+        "Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to groups: an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet education group (D group, n=30), or a DASH and home-based exercise group (D+Ex group, n=27)."
+      ]
+    },
+    "metrics": {
+      "completed": true,
+      "valid_json": true,
+      "finish_reason": "stop",
+      "home_exercise_in_entity_names": false,
+      "exercise_anywhere_in_entity_records": true,
+      "entity_count": 4,
+      "seconds": 30.96799999999712,
+      "entity_names": [
+        "Supervised lifestyle interventions",
+        "Dietary Approaches to Stop Hypertension (DASH) diet education group",
+        "Home-based lifestyle modification intervention",
+        "Blood Pressure (BP)"
+      ]
+    },
+    "execution": "new_live_run"
+  }
+]

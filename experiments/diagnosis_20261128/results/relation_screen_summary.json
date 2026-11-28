@@ -1,0 +1,42 @@
+{
+  "threshold_examples": [
+    {
+      "threshold": 0.6,
+      "curated_examples_retained": 8,
+      "same_name_candidates": 1,
+      "scope": "8 selectively chosen, unblinded, non-expert examples; not precision estimate"
+    },
+    {
+      "threshold": 0.65,
+      "curated_examples_retained": 7,
+      "same_name_candidates": 1,
+      "scope": "8 selectively chosen, unblinded, non-expert examples; not precision estimate"
+    },
+    {
+      "threshold": 0.7,
+      "curated_examples_retained": 7,
+      "same_name_candidates": 1,
+      "scope": "8 selectively chosen, unblinded, non-expert examples; not precision estimate"
+    },
+    {
+      "threshold": 0.75,
+      "curated_examples_retained": 4,
+      "same_name_candidates": 1,
+      "scope": "8 selectively chosen, unblinded, non-expert examples; not precision estimate"
+    },
+    {
+      "threshold": 0.8,
+      "curated_examples_retained": 3,
+      "same_name_candidates": 1,
+      "scope": "8 selectively chosen, unblinded, non-expert examples; not precision estimate"
+    },
+    {
+      "threshold": 0.85,
+      "curated_examples_retained": 1,
+      "same_name_candidates": 1,
+      "scope": "8 selectively chosen, unblinded, non-expert examples; not precision estimate"
+    }
+  ],
+  "strict_normalized_name_identity_candidates": 1,
+  "scope": "Identity-only filter misses synonyms and useful non-equivalence relations; not proof of better medical quality"
+}

@@ -1,0 +1,35 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"Supervised lifestyle interventions including dietary and exercise programs may be infeasible to implement in real-world settings.\", \"This study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.\", \"Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to groups: an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet educatn\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n  \"title\": \"Evaluation of Home-Based Lifestyle Modification for Blood Pressure Management\",\n  \"summary\": \"This study aimed at assessing the effectiveness of a home-based lifestyle modification intervention, specifically focusing on dietary and exercise programs. The research involved eighty-five patients aged over 20 years diagnosed with prehypertension,\"}",
+  "finish_reason": "stop",
+  "seconds": 6.234000000000378,
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 134,
+    "total_tokens": 200,
+    "prompt_tokens_details": {
+      "cached_tokens": 69
+    }
+  }
+}

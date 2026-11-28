@@ -1,0 +1,26 @@
+[
+  {
+    "event_index": 7,
+    "entity_fields_preserved": true,
+    "raw_entity_count": 5,
+    "parsed_entity_count": 5
+  },
+  {
+    "event_index": 15,
+    "entity_fields_preserved": true,
+    "raw_entity_count": 5,
+    "parsed_entity_count": 5
+  },
+  {
+    "event_index": 22,
+    "entity_fields_preserved": true,
+    "raw_entity_count": 3,
+    "parsed_entity_count": 3
+  },
+  {
+    "event_index": 29,
+    "entity_fields_preserved": true,
+    "raw_entity_count": 5,
+    "parsed_entity_count": 5
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "original_baseline_files_checked": 347,
+  "original_baseline_modified": [],
+  "snapshot_corruption": [],
+  "live_call_count": 11,
+  "new_calls_completed": 11,
+  "all_new_calls_stopped_normally": true,
+  "parser_checks": [
+    {
+      "event_index": 7,
+      "entity_fields_preserved": true,
+      "raw_entity_count": 5,
+      "parsed_entity_count": 5
+    },
+    {
+      "event_index": 15,
+      "entity_fields_preserved": true,
+      "raw_entity_count": 5,
+      "parsed_entity_count": 5
+    },
+    {
+      "event_index": 22,
+      "entity_fields_preserved": true,
+      "raw_entity_count": 3,
+      "parsed_entity_count": 3
+    },
+    {
+      "event_index": 29,
+      "entity_fields_preserved": true,
+      "raw_entity_count": 5,
+      "parsed_entity_count": 5
+    }
+  ],
+  "results_are_single_seed_small_case": true,
+  "medical_accuracy_verified": false
+}

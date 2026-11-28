@@ -1,0 +1,83 @@
+{
+  "name": "C0_single_free_ids_refined",
+  "request": {
+    "model": "qwen-local",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Refine the previous answer using the parent summary. Preserve uncertainty and correct source identifiers. Return the same JSON claims format, using only allowed source IDs. Do not invent evidence."
+      },
+      {
+        "role": "user",
+        "content": "QUESTION: According to these documents, what lifestyle interventions are discussed for hypertension and blood pressure? Distinguish studies and preserve source identifiers.\nLAST RESPONSE: {\"claims\": [{\"text\": \"DASH diet is discussed as a lifestyle intervention for hypertension management.\", \"source_ids\": [\"PMC12008643\", \"PMC11902993\"]}, {\"text\": \"Reducing dietary sodium intake (SODIUM REDUCTION) is evaluated in the study to impact ASCVD risk score.\", \"source_ids\": [\"PMC12008643\"]}]}\nSUMMARY: {\"Symptoms\": \"Not stated\", \"Patient History\": \"Prehypertension or mild hypertension\", \"Body Functions\": \"Blood pressure management through lifestyle interventions and dietary approaches like DASH\", \"Medication\": \"Not stated\"}\nALLOWED SOURCE IDS: [\"PMC11902993\", \"PMC12008643\", \"PMC6031728\", \"http://id.nlm.nih.gov/mesh/D000067029\", \"http://id.nlm.nih.gov/mesh/D001794\", \"http://id.nlm.nih.gov/mesh/D001835\", \"http://id.nlm.nih.gov/mesh/D004032\", \"http://id.nlm.nih.gov/mesh/D004035\", \"http://id.nlm.nih.gov/mesh/D004039\", \"http://id.nlm.nih.gov/mesh/D006439\", \"http://id.nlm.nih.gov/mesh/D006802\", \"http://id.nlm.nih.gov/mesh/D006973\", \"http://id.nlm.nih.gov/mesh/D008019\", \"http://id.nlm.nih.gov/mesh/D009043\", \"http://id.nlm.nih.gov/mesh/D011593\", \"http://id.nlm.nih.gov/mesh/D012816\", \"http://id.nlm.nih.gov/mesh/D012965\", \"http://id.nlm.nih.gov/mesh/D012982\", \"http://id.nlm.nih.gov/mesh/D014652\", \"http://id.nlm.nih.gov/mesh/D015444\", \"http://id.nlm.nih.gov/mesh/D017673\", \"http://id.nlm.nih.gov/mesh/D049628\", \"http://id.nlm.nih.gov/mesh/D055986\"]"
+      }
+    ],
+    "temperature": 0.1,
+    "max_tokens": 650,
+    "seed": 42,
+    "extra_body": {
+      "repeat_penalty": 1.15
+    },
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "bounded_output",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "claims": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 250
+                  },
+                  "source_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 110
+                    },
+                    "minItems": 1,
+                    "maxItems": 2
+                  }
+                },
+                "required": [
+                  "text",
+                  "source_ids"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 4
+            }
+          },
+          "required": [
+            "claims"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "completed": true,
+  "model_weights": "Qwen2.5-3B-Instruct Q4_K_M",
+  "output": "{\"claims\": [{\"text\": \"DASH diet is discussed as a lifestyle intervention for hypertension management.\", \"source_ids\": [\"PMC12008643\", \"PMC11902993\"]}, {\"text\": \"Reducing dietary sodium intake (SODIUM REDUCTION) is evaluated in the study to impact ASCVD risk score.\", \"source_ids\": [\"PMC12008643\"]}]}",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 600,
+    "total_tokens": 694,
+    "prompt_tokens_details": {
+      "cached_tokens": 3
+    }
+  },
+  "seconds": 21.98400000000038,
+  "request_sha256": "97df969f155dcd328494a901d56ecd3358ffc342ec40ff6b4eea99d0f58ac042",
+  "weights_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+}

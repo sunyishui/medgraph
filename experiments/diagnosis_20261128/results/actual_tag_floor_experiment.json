@@ -1,0 +1,30 @@
+[
+  {
+    "floor": 0.0,
+    "roots": 1,
+    "node_count": 3,
+    "selected_graph": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+    "tre_graph_selected": false
+  },
+  {
+    "floor": 0.5,
+    "roots": 1,
+    "node_count": 3,
+    "selected_graph": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+    "tre_graph_selected": false
+  },
+  {
+    "floor": 0.7,
+    "roots": 2,
+    "node_count": 2,
+    "selected_graph": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+    "tre_graph_selected": false
+  },
+  {
+    "floor": 0.9,
+    "roots": 2,
+    "node_count": 2,
+    "selected_graph": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+    "tre_graph_selected": false
+  }
+]

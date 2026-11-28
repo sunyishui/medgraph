@@ -1,0 +1,36 @@
+--- baseline
++++ experiment
+@@ -20,8 +20,31 @@
+                 "type": "array",
+                 "items": {
+                   "type": "string",
+-                  "minLength": 1,
+-                  "maxLength": 110
++                  "enum": [
++                    "PMC11902993",
++                    "PMC12008643",
++                    "PMC6031728",
++                    "http://id.nlm.nih.gov/mesh/D000067029",
++                    "http://id.nlm.nih.gov/mesh/D001794",
++                    "http://id.nlm.nih.gov/mesh/D001835",
++                    "http://id.nlm.nih.gov/mesh/D004032",
++                    "http://id.nlm.nih.gov/mesh/D004035",
++                    "http://id.nlm.nih.gov/mesh/D004039",
++                    "http://id.nlm.nih.gov/mesh/D006439",
++                    "http://id.nlm.nih.gov/mesh/D006802",
++                    "http://id.nlm.nih.gov/mesh/D006973",
++                    "http://id.nlm.nih.gov/mesh/D008019",
++                    "http://id.nlm.nih.gov/mesh/D009043",
++                    "http://id.nlm.nih.gov/mesh/D011593",
++                    "http://id.nlm.nih.gov/mesh/D012816",
++                    "http://id.nlm.nih.gov/mesh/D012965",
++                    "http://id.nlm.nih.gov/mesh/D012982",
++                    "http://id.nlm.nih.gov/mesh/D014652",
++                    "http://id.nlm.nih.gov/mesh/D015444",
++                    "http://id.nlm.nih.gov/mesh/D017673",
++                    "http://id.nlm.nih.gov/mesh/D049628",
++                    "http://id.nlm.nih.gov/mesh/D055986"
++                  ]
+                 },
+                 "minItems": 1,
+                 "maxItems": 2

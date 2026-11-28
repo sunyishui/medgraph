@@ -1,0 +1,15 @@
+{
+  "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "1.26.4",
+    "openai": "1.40.2",
+    "httpx": "0.27.2",
+    "fastembed": "0.3.6",
+    "tiktoken": "0.8.0",
+    "neo4j": "5.23.1",
+    "pydantic": "2.8.2"
+  },
+  "clock_note": "Wall time descriptive only; server prompt cache and warmup not randomized/disabled",
+  "timing_design": "New calls executed serially, fixed order; not a speed benchmark",
+  "offline_annotation": "Model-assisted qualitative screening by this assistant, not clinical expert labels"
+}

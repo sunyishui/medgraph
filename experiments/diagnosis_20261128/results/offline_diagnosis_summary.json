@@ -1,0 +1,80 @@
+{
+  "home_first_loss": {
+    "source": true,
+    "raw_propositions": false,
+    "chunk": false,
+    "extract_prompt": false,
+    "raw_entity_output": false,
+    "parsed_entities": false,
+    "final_nodes": false
+  },
+  "proposition_lengths": [
+    129,
+    133,
+    240
+  ],
+  "citation_chain": [
+    {
+      "event": 42,
+      "metrics": {
+        "explicit_source_tokens": [],
+        "valid_tokens": [],
+        "invalid_tokens": [],
+        "valid_identifier_ratio": null,
+        "note": "Identifier validity only, not medical entailment"
+      }
+    },
+    {
+      "event": 43,
+      "metrics": {
+        "explicit_source_tokens": [],
+        "valid_tokens": [],
+        "invalid_tokens": [],
+        "valid_identifier_ratio": null,
+        "note": "Identifier validity only, not medical entailment"
+      }
+    },
+    {
+      "event": 44,
+      "metrics": {
+        "explicit_source_tokens": [
+          "001",
+          "002"
+        ],
+        "valid_tokens": [],
+        "invalid_tokens": [
+          "001",
+          "002"
+        ],
+        "valid_identifier_ratio": 0.0,
+        "note": "Identifier validity only, not medical entailment"
+      }
+    },
+    {
+      "event": 45,
+      "metrics": {
+        "explicit_source_tokens": [
+          "001",
+          "002"
+        ],
+        "valid_tokens": [],
+        "invalid_tokens": [
+          "001",
+          "002"
+        ],
+        "valid_identifier_ratio": 0.0,
+        "note": "Identifier validity only, not medical entailment"
+      }
+    }
+  ],
+  "cross_links": 161,
+  "at_length_limit": 16,
+  "tre_context_contains_node": false,
+  "tag_tests": {
+    "baseline_cross_all_aligned": 0.5,
+    "baseline_cross_all_swapped": 0.5,
+    "same_category_aligned": 1.0,
+    "same_category_swapped": 0.0,
+    "scope": "Explicit synthetic vectors test code behavior; no clinical performance claim"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "status": "persisted_and_read_back",
+  "run_id": "multidoc_mesh_v1",
+  "node_counts": [
+    {
+      "layer": "middle",
+      "count": 10
+    },
+    {
+      "layer": "top",
+      "count": 8
+    },
+    {
+      "layer": "bottom",
+      "count": 20
+    }
+  ],
+  "edge_counts": [
+    {
+      "type": "DEFINITION",
+      "count": 140
+    },
+    {
+      "type": "RELATED_TO",
+      "count": 10
+    },
+    {
+      "type": "REFERENCE",
+      "count": 21
+    },
+    {
+      "type": "HAS_BROADER_TERM",
+      "count": 13
+    }
+  ],
+  "semantic_accuracy_verified": false,
+  "browser": "http://127.0.0.1:7475"
+}

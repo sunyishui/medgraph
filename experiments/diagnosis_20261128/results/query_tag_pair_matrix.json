@@ -1,0 +1,79 @@
+{
+  "query_tags": {
+    "Symptoms": "Hypertension",
+    "Patient History": "No specific patient history provided in the query.",
+    "Body Functions": "Blood Pressure Regulation",
+    "Medication": "Not Stated, as per input data."
+  },
+  "leaf_scores": [
+    {
+      "graph_id": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+      "leaf": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+      "score": 0.6699662187120279
+    },
+    {
+      "graph_id": "top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "leaf": "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "score": 0.6601788296588827
+    }
+  ],
+  "route_recomputed": {
+    "graph_id": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+    "path": [
+      {
+        "node_id": "level1:group0",
+        "score": 0.6699662187120279,
+        "candidates": [
+          {
+            "node_id": "level1:group0",
+            "score": 0.6699662187120279
+          }
+        ]
+      },
+      {
+        "node_id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+        "score": 0.6699662187120279,
+        "candidates": [
+          {
+            "node_id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+            "score": 0.6699662187120279
+          },
+          {
+            "node_id": "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+            "score": 0.6601788296588827
+          }
+        ]
+      }
+    ]
+  },
+  "historical_route": {
+    "graph_id": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+    "path": [
+      {
+        "node_id": "level1:group0",
+        "score": 0.6699662187120279,
+        "candidates": [
+          {
+            "node_id": "level1:group0",
+            "score": 0.6699662187120279
+          }
+        ]
+      },
+      {
+        "node_id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+        "score": 0.6699662187120279,
+        "candidates": [
+          {
+            "node_id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+            "score": 0.6699662187120279
+          },
+          {
+            "node_id": "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+            "score": 0.6601788296588827
+          }
+        ]
+      }
+    ]
+  },
+  "actual_leaf_pair_score": 0.6768700894446863
+}

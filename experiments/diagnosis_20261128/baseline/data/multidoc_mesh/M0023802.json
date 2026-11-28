@@ -1,0 +1,51 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0023802",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0023802",
+  "narrowerConcept" : [ "http://id.nlm.nih.gov/mesh/M0023803", "http://id.nlm.nih.gov/mesh/M000768356", "http://id.nlm.nih.gov/mesh/M000767327", "http://id.nlm.nih.gov/mesh/M0023801", "http://id.nlm.nih.gov/mesh/M000616122" ],
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T045599",
+  "relatedConcept" : "http://id.nlm.nih.gov/mesh/M000618271",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "Physical activity which is usually regular and done with the intention of improving or maintaining PHYSICAL FITNESS or HEALTH. Contrast with PHYSICAL EXERTION which is concerned largely with the physiologic and metabolic response to energy expenditure."
+  },
+  "term" : "http://id.nlm.nih.gov/mesh/T045600",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Exercise"
+  },
+  "@context" : {
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "narrowerConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#narrowerConcept",
+      "@type" : "@id"
+    },
+    "term" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#term",
+      "@type" : "@id"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "relatedConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#relatedConcept",
+      "@type" : "@id"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    }
+  }
+}

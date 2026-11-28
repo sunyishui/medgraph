@@ -1,0 +1,58 @@
+{
+  "tre_node": {
+    "id": "[\"top:acb3617a-c113-50e2-928d-bf327a56cc3d\",\"TIME-RESTRICTED EATING\"]",
+    "name": "TIME-RESTRICTED EATING",
+    "type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+    "types": [
+      "THERAPEUTIC OR PREVENTIVE PROCEDURE"
+    ],
+    "context": "A dietary intervention aimed at improving metabolic diseases and cardiometabolic health.",
+    "source_id": "PMC11181626",
+    "chunk_id": "acb3617a-c113-50e2-928d-bf327a56cc3d",
+    "local_id": "TIME-RESTRICTED EATING",
+    "graph_id": "top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+    "layer": "top"
+  },
+  "selected_graph": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+  "tre_in_selected_view": false,
+  "tre_in_ranked_entities": false,
+  "tre_in_expanded_nodes": false,
+  "tre_in_context": false,
+  "tre_in_initial_answer": false,
+  "tre_in_final_answer": false,
+  "parent_summary": {
+    "Symptoms": "Not stated",
+    "Patient History": "Prehypertension or mild hypertension",
+    "Body Functions": "Blood pressure management through lifestyle interventions and dietary approaches like DASH",
+    "Medication": "Not stated"
+  },
+  "route": {
+    "graph_id": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+    "path": [
+      {
+        "node_id": "level1:group0",
+        "score": 0.6699662187120279,
+        "candidates": [
+          {
+            "node_id": "level1:group0",
+            "score": 0.6699662187120279
+          }
+        ]
+      },
+      {
+        "node_id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+        "score": 0.6699662187120279,
+        "candidates": [
+          {
+            "node_id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+            "score": 0.6699662187120279
+          },
+          {
+            "node_id": "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+            "score": 0.6601788296588827
+          }
+        ]
+      }
+    ]
+  }
+}

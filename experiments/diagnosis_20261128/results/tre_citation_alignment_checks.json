@@ -1,0 +1,38 @@
+[
+  {
+    "condition": "C1_dual_free_ids",
+    "claim": "'Time-restricted eating' is a dietary intervention aimed at improving metabolic diseases and cardiometabolic health.",
+    "source_id": "PMC11181626",
+    "id_exists": true,
+    "cited_input_mentions_TRE": true,
+    "source_excerpt": "Time-restricted eating (TRE), a popular form of intermittent fasting, has shown benefits for improving metabolic diseases and cardiometabolic health. However, the effect of TRE in the regulation of blood pressure in primary hypertension remains unclear. A 6-week randomized controlled trial was conducted, in which a total of 74 stage 1 primary hypertensive patients without high-risk were randomly assigned to Dietary Approaches to Stop Hypertension (DASH) group (n = 37) or DASH + TRE group (n = 37).",
+    "scope": "Named-intervention alignment in supplied excerpts, not medical entailment gold"
+  },
+  {
+    "condition": "C1_dual_free_ids",
+    "claim": "'Time-restricted eating' is a dietary intervention aimed at improving metabolic diseases and cardiometabolic health.",
+    "source_id": "N7",
+    "id_exists": false,
+    "cited_input_mentions_TRE": false,
+    "source_excerpt": null,
+    "scope": "Named-intervention alignment in supplied excerpts, not medical entailment gold"
+  },
+  {
+    "condition": "C3_dual_bound_ids",
+    "claim": "'Time-restricted eating' is a dietary intervention aimed at improving metabolic diseases and cardiometabolic health.",
+    "source_id": "PMC11181626",
+    "id_exists": true,
+    "cited_input_mentions_TRE": true,
+    "source_excerpt": "Time-restricted eating (TRE), a popular form of intermittent fasting, has shown benefits for improving metabolic diseases and cardiometabolic health. However, the effect of TRE in the regulation of blood pressure in primary hypertension remains unclear. A 6-week randomized controlled trial was conducted, in which a total of 74 stage 1 primary hypertensive patients without high-risk were randomly assigned to Dietary Approaches to Stop Hypertension (DASH) group (n = 37) or DASH + TRE group (n = 37).",
+    "scope": "Named-intervention alignment in supplied excerpts, not medical entailment gold"
+  },
+  {
+    "condition": "C3_dual_bound_ids",
+    "claim": "'Time-restricted eating' is a dietary intervention aimed at improving metabolic diseases and cardiometabolic health.",
+    "source_id": "PMC12008643",
+    "id_exists": true,
+    "cited_input_mentions_TRE": false,
+    "source_excerpt": " Background The Dietary Approaches to Stop Hypertension (DASH) diet lowers estimated 10-year ASCVD (atherosclerotic cardiovascular disease) risk. The effects of dietary sodium reduction on ASCVD risk are uncertain. This study aims to evaluate the impact of sodium reduction, alone and combined with the DASH diet, on 10-year ASCVD risk scores. Methods The DASH-Sodium trial randomized adults with elevated blood pressure (average systolic blood pressure of 120 to 159 mm Hg and average diastolic blood pressure of 80 to 95 mm Hg) to the DASH diet or typical American diet.",
+    "scope": "Named-intervention alignment in supplied excerpts, not medical entailment gold"
+  }
+]

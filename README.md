@@ -1,5 +1,10 @@
 # MedGraphRAG 多文档 MeSH 小规模实验
 
+## 故障定位与对照实验（2026-11-29）
+
+新增独立实验材料：[中文报告导航](experiments/diagnosis_20261128/README_先读.md) · [问题定位](experiments/diagnosis_20261128/reports/01_问题定位报告.md) · [实际对照结果](experiments/diagnosis_20261128/reports/03_对照实验结果.md) · [上传与运行说明](experiments/diagnosis_20261128/GITHUB_README.md)。包含11次真实本地模型请求、完整中间记录及161条候选关联；原始基线保持不变。医学正确性尚未经过专家核验。
+
+
 这是用于学习 MedGraphRAG 原理、阅读源码和观察实际数据流的实验仓库。包含作者原代码、补充实现、测试及已保存的真实运行结果。
 
 原论文方法来源：[Medical-Graph-RAG](https://github.com/ImprintLab/Medical-Graph-RAG)。固定版本：d8040c7485ffbc74ef3cce07492beabb68ae150b。

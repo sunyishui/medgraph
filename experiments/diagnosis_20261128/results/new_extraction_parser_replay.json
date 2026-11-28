@@ -1,0 +1,219 @@
+[
+  {
+    "condition": "E1_cap600_then_same_extractor",
+    "entities": [
+      {
+        "entity_name": "SUPERVISED LIFESTYLE INTERVENTIONS",
+        "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+        "description": "Interventions that include dietary and exercise programs aimed at managing health conditions."
+      },
+      {
+        "entity_name": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET EDUCATION GROUP",
+        "entity_type": "POPULATION GROUP",
+        "description": "A specific population of patients who received DASH diet education as part of the intervention study."
+      },
+      {
+        "entity_name": "HOME-BASED LIFESTYLE MODIFICATION INTERVENTION",
+        "entity_type": "RESEARCH ACTIVITY",
+        "description": "The home-based program designed and evaluated in this study for BP management."
+      },
+      {
+        "entity_name": "BLOOD PRESSURE (BP)",
+        "entity_type": "CLINICAL ATTRIBUTE",
+        "description": "A measurable physiological attribute used to assess health status, specifically focusing on hypertension levels."
+      }
+    ],
+    "relationships": [
+      {
+        "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+        "tgt": "DASH DIET EDUCATION GROUP",
+        "description": "The DASH diet education group is a specific population that received the intervention of supervised lifestyle modifications including dietary and exercise.",
+        "strength": "8"
+      },
+      {
+        "src": "HOME-BASED LIFESTYLE MODIFICATION INTERVENTION",
+        "tgt": "BLOOD PRESSURE (BP)",
+        "description": "The home-based program was evaluated for its effectiveness in managing blood pressure levels as part of BP management studies.",
+        "strength": "9"
+      }
+    ],
+    "parsing_replay": "Real saved model output -> same JSON-to-tuple adapter -> frozen upstream parser",
+    "raw_entity_count": 4,
+    "parsed_entity_count": 4,
+    "home_exercise_name_probe": false,
+    "home_exercise_any_entity_field_probe": false,
+    "generic_exercise_any_field_probe": true,
+    "invalid_relationship_endpoints": [
+      {
+        "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+        "tgt": "DASH DIET EDUCATION GROUP",
+        "description": "The DASH diet education group is a specific population that received the intervention of supervised lifestyle modifications including dietary and exercise.",
+        "strength": "8"
+      }
+    ]
+  },
+  {
+    "condition": "E1_raw_entity_budget10",
+    "entities": [
+      {
+        "entity_name": "SUPERVISED LIFESTYLE INTERVENTIONS",
+        "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+        "description": "Includes dietary and exercise programs designed to be implemented in real-world settings."
+      },
+      {
+        "entity_name": "DIETARY AND EXERCISE PROGRAMS",
+        "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+        "description": "Comprised of diet changes and physical activity aimed at improving health outcomes, particularly BP management."
+      },
+      {
+        "entity_name": "PREHYPERTENSION",
+        "entity_type": "DISEASE OR SYNDROME",
+        "description": "A condition characterized by elevated blood pressure but not yet reaching hypertension levels."
+      },
+      {
+        "entity_name": "MILD HYPERTENSION",
+        "entity_type": "DISEASE OR SYNDROME",
+        "description": "A mild form of high blood pressure that is less severe than stage 1 or 2 hypertension."
+      },
+      {
+        "entity_name": "HOME-BASED LIFESTYLE MODIFICATION INTERVENTION",
+        "entity_type": "RESEARCH ACTIVITY",
+        "description": "An experimental approach to BP management involving dietary and exercise programs tailored for home use, evaluated in a clinical setting."
+      },
+      {
+        "entity_name": "BLOOD PRESSURE (BP)",
+        "entity_type": "CLINICAL ATTRIBUTE",
+        "description": "A measure of the force exerted by circulating blood on the walls of arteries as it flows through them."
+      }
+    ],
+    "relationships": [
+      {
+        "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+        "tgt": "DIETARY AND EXERCISE PROGRAMS",
+        "description": "The dietary and exercise components are part of supervised lifestyle interventions designed to manage BP.",
+        "strength": "8"
+      },
+      {
+        "src": "HOME-BASED LIFESTYLE MODIFICATION INTERVENTION",
+        "tgt": "BLOOD PRESSURE (BP)",
+        "description": "The home-based intervention is aimed at managing blood pressure, a clinical attribute being evaluated in the study.",
+        "strength": "9"
+      }
+    ],
+    "parsing_replay": "Real saved model output -> same JSON-to-tuple adapter -> frozen upstream parser",
+    "raw_entity_count": 6,
+    "parsed_entity_count": 6,
+    "home_exercise_name_probe": false,
+    "home_exercise_any_entity_field_probe": false,
+    "generic_exercise_any_field_probe": true,
+    "invalid_relationship_endpoints": []
+  },
+  {
+    "condition": "E1_raw_prompt_intervention_focus",
+    "entities": [
+      {
+        "entity_name": "SUPERVISED LIFESTYLE INTERVENTIONS",
+        "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+        "description": "Interventions that include dietary and exercise programs designed to be implemented in real-world settings"
+      },
+      {
+        "entity_name": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET EDUCATION GROUP",
+        "entity_type": "RESEARCH ACTIVITY",
+        "description": "A specific therapeutic or preventive procedure involving DASH diet education for blood pressure management"
+      },
+      {
+        "entity_name": "D+EX GROUP",
+        "entity_type": "RESEARCH ACTIVITY",
+        "description": "An intervention combining the DASH diet with home-based exercise for BP management"
+      },
+      {
+        "entity_name": "C GROUP",
+        "entity_type": "POPULATION GROUP",
+        "description": "A comparison group receiving only advice, used as a control in the study"
+      },
+      {
+        "entity_name": "PATIENTS AGED OVER 20 YEARS AND DIAGNOSED WITH PREHYPERTENSION OR MILD",
+        "entity_type": "POPULATION GROUP",
+        "description": "The target population for the intervention, consisting of individuals above 20 years old with either prehypertension or mild hypertension"
+      }
+    ],
+    "relationships": [
+      {
+        "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+        "tgt": "D+EX GROUP",
+        "description": "Both involve home-based modifications to improve blood pressure management.",
+        "strength": "8"
+      },
+      {
+        "src": "C GROUP",
+        "tgt": "PATIENTS AGED OVER 20 YEARS AND DIAGNOSED WITH PREHYPERTENSION OR MILD",
+        "description": "The C group serves as a control for the intervention groups, including patients who are part of the target population.",
+        "strength": "9"
+      }
+    ],
+    "parsing_replay": "Real saved model output -> same JSON-to-tuple adapter -> frozen upstream parser",
+    "raw_entity_count": 5,
+    "parsed_entity_count": 5,
+    "home_exercise_name_probe": false,
+    "home_exercise_any_entity_field_probe": true,
+    "generic_exercise_any_field_probe": true,
+    "invalid_relationship_endpoints": []
+  },
+  {
+    "condition": "E1_raw_text_same_extractor",
+    "entities": [
+      {
+        "entity_name": "SUPERVISED LIFESTYLE INTERVENTIONS",
+        "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+        "description": "Includes dietary and exercise programs designed to manage blood pressure."
+      },
+      {
+        "entity_name": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET EDUCATION GROUP",
+        "entity_type": "POPULATION GROUP",
+        "description": "Group of patients receiving DASH diet education for BP management."
+      },
+      {
+        "entity_name": "HOME-BASED LIFESTYLE MODIFICATION INTERVENTION",
+        "entity_type": "RESEARCH ACTIVITY",
+        "description": "Study evaluating the effectiveness of a home-based approach in managing blood pressure."
+      },
+      {
+        "entity_name": "BLOOD PRESSURE (BP)",
+        "entity_type": "CLINICAL ATTRIBUTE",
+        "description": "Measure used to evaluate the success of interventions on patient health outcomes."
+      },
+      {
+        "entity_name": "PREHYPERTENSION OR MILD HYPERTENSION",
+        "entity_type": "DISEASE OR SYNDROME",
+        "description": "Condition being managed through lifestyle modifications and dietary education."
+      }
+    ],
+    "relationships": [
+      {
+        "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+        "tgt": "HOME-BASED LIFESTYLE MODIFICATION INTERVENTION",
+        "description": "The study aims to evaluate the effectiveness of a home-based version of supervised lifestyle interventions.",
+        "strength": "8"
+      },
+      {
+        "src": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET EDUCATION GROUP",
+        "tgt": "BLOOD PRESSURE (BP)",
+        "description": "Patients in this group are expected to have their blood pressure managed through DASH diet education.",
+        "strength": "7"
+      },
+      {
+        "src": "HOME-BASED LIFESTYLE MODIFICATION INTERVENTION",
+        "tgt": "PREHYPERTENSION OR MILD HYPERTENSION",
+        "description": "The study targets patients with prehypertension or mild hypertension who may benefit from home-based interventions.",
+        "strength": "6"
+      }
+    ],
+    "parsing_replay": "Real saved model output -> same JSON-to-tuple adapter -> frozen upstream parser",
+    "raw_entity_count": 5,
+    "parsed_entity_count": 5,
+    "home_exercise_name_probe": false,
+    "home_exercise_any_entity_field_probe": false,
+    "generic_exercise_any_field_probe": true,
+    "invalid_relationship_endpoints": []
+  }
+]

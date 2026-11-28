@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "condition": "C0_single_free_ids_refined",
+      "enforced_source_ids": false,
+      "seconds": 21.98400000000038,
+      "finish_reason": "stop",
+      "valid_source_identifier_ratio": 1.0,
+      "invalid_ids": [],
+      "claim_count": 2
+    },
+    {
+      "condition": "C2_single_bound_ids_refined",
+      "enforced_source_ids": true,
+      "seconds": 18.40599999999904,
+      "finish_reason": "stop",
+      "valid_source_identifier_ratio": 1.0,
+      "invalid_ids": [],
+      "claim_count": 2
+    }
+  ],
+  "parent_summary": {
+    "Symptoms": "Not stated",
+    "Patient History": "Prehypertension or mild hypertension",
+    "Body Functions": "Blood pressure management through lifestyle interventions and dietary approaches like DASH",
+    "Medication": "Not stated"
+  },
+  "note": "Identifier validity after upward refinement only; actual citation entailment unverified"
+}

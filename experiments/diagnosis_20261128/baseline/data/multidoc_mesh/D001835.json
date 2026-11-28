@@ -1,0 +1,64 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D001835",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000187", "http://id.nlm.nih.gov/mesh/Q000235", "http://id.nlm.nih.gov/mesh/Q000502", "http://id.nlm.nih.gov/mesh/Q000276", "http://id.nlm.nih.gov/mesh/Q000208", "http://id.nlm.nih.gov/mesh/Q000528" ],
+  "broaderDescriptor" : [ "http://id.nlm.nih.gov/mesh/D012816", "http://id.nlm.nih.gov/mesh/D000067029", "http://id.nlm.nih.gov/mesh/D049628" ],
+  "dateIntroduced" : "1966-01-01",
+  "identifier" : "D001835",
+  "lastUpdated" : "2022-07-12",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0002758",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T005291",
+  "seeAlso" : "http://id.nlm.nih.gov/mesh/D009765",
+  "treeNumber" : [ "http://id.nlm.nih.gov/mesh/E05.041.124.160.750", "http://id.nlm.nih.gov/mesh/C23.888.144", "http://id.nlm.nih.gov/mesh/G07.100.100.160.120", "http://id.nlm.nih.gov/mesh/G07.100.175.313", "http://id.nlm.nih.gov/mesh/G07.345.249.314.120", "http://id.nlm.nih.gov/mesh/E01.370.600.115.450.375", "http://id.nlm.nih.gov/mesh/E01.370.600.115.100.160.120" ],
+  "label" : {
+    "@language" : "en",
+    "@value" : "Body Weight"
+  },
+  "@context" : {
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "seeAlso" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#seeAlso",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    }
+  }
+}

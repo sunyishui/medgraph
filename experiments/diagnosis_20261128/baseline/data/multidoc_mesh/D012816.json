@@ -1,0 +1,75 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D012816",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "INDEXER: Do not use"
+  },
+  "broaderDescriptor" : "http://id.nlm.nih.gov/mesh/D013568",
+  "dateIntroduced" : "1998-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "1998"
+  },
+  "identifier" : "D012816",
+  "lastUpdated" : "2018-02-28",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0019845",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T037797",
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "1998"
+  },
+  "treeNumber" : "http://id.nlm.nih.gov/mesh/C23.888",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Signs and Symptoms"
+  },
+  "@context" : {
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    }
+  }
+}

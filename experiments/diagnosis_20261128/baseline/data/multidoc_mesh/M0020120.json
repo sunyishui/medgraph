@@ -1,0 +1,41 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0020120",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0020120",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T038262",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "Sodium or sodium compounds used in foods or as a food. The most frequently used compounds are sodium chloride or sodium glutamate."
+  },
+  "term" : "http://id.nlm.nih.gov/mesh/T038261",
+  "label" : {
+    "@language" : "en",
+    "@value" : "Sodium, Dietary"
+  },
+  "@context" : {
+    "term" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#term",
+      "@type" : "@id"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    }
+  }
+}

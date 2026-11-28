@@ -1,0 +1,21 @@
+{
+  "status": "actual_run_verified",
+  "independent_paper_documents": 4,
+  "node_count": 38,
+  "edge_count": 184,
+  "three_layer_candidate_paths": 306,
+  "real_ancestor_refinement_calls": 1,
+  "all_model_finish_reasons": {
+    "stop": 32
+  },
+  "model_calls_in_event_trace": 32,
+  "exact_cached_model_outputs_reused": 24,
+  "tests_passed": 75,
+  "medical_accuracy_verified": false,
+  "source_hashes": {
+    "scripts/run_multidoc_mesh.py": "d92c522de0ea357daa4ef840eb98e84ce50da0d15d78716cad1288e36f9e60f0",
+    "repro/method_pipeline.py": "ca544fd4aac0ce60ecbc08fe065f782baab733c29f234fc8763ba029e49cd292",
+    "repro/bounded_local_backend.py": "cf78e7cc67b82220a89c2e10925402592a32671980fbb466eff04d9679416fb1",
+    "repro/mesh_graph.py": "cff8cd2a3d15deb7abc7f019696a55084581c1fd5c085537129c91c36b140e8d"
+  }
+}

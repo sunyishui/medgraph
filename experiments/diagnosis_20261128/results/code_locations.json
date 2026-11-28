@@ -1,0 +1,72 @@
+{
+  "repro/document_chunking.py": {
+    "paragraphs": 14,
+    "__init__": 18,
+    "run": 22,
+    "finish": 25
+  },
+  "repro/bounded_local_backend.py": {
+    "__init__": 7,
+    "call": 10,
+    "structured": 31,
+    "object": 47,
+    "extract": 56,
+    "relation_call": 78,
+    "answer": 92,
+    "complete": 65
+  },
+  "repro/cross_layer.py": {
+    "reference_candidates": 5
+  },
+  "repro/graph_assembly.py": {
+    "scoped_id": 6,
+    "assemble_three_layers": 9
+  },
+  "repro/tag_tree.py": {
+    "cosine": 19,
+    "__init__": 25,
+    "vectors": 29,
+    "similarity": 37,
+    "build": 40,
+    "route": 79,
+    "refine": 89,
+    "export": 98
+  },
+  "repro/entity_retrieval.py": {
+    "rank_entities": 7,
+    "expand_neighbours": 11
+  },
+  "repro/retrieval_pipeline.py": {
+    "validate_graph": 7,
+    "retrieve_and_answer": 21,
+    "checked_refine": 42
+  },
+  "repro/reference_relations.py": {
+    "build_relationship_input": 16,
+    "generate_relationships": 54
+  },
+  "upstream/utils.py": {
+    "get_embedding": 21,
+    "fetch_texts": 34,
+    "add_embeddings": 39,
+    "add_nodes_emb": 44,
+    "add_ge_emb": 54,
+    "add_gid": 60,
+    "add_sum": 67,
+    "call_llm": 85,
+    "find_index_of_largest": 103,
+    "get_response": 112,
+    "link_context": 121,
+    "ret_context": 150,
+    "merge_similar_nodes": 173,
+    "ref_link": 206,
+    "str_uuid": 241
+  },
+  "upstream/retrieve.py": {
+    "seq_ret": 7
+  },
+  "upstream/run.py": {},
+  "upstream/creat_graph.py": {
+    "creat_metagraph": 12
+  }
+}

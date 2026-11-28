@@ -1,0 +1,36 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0010106",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0010106",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T686516",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "The movement and the forces involved in the movement of the blood through the CARDIOVASCULAR SYSTEM."
+  },
+  "label" : {
+    "@language" : "en",
+    "@value" : "Hemodynamics"
+  },
+  "@context" : {
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    }
+  }
+}

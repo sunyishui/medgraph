@@ -1,0 +1,36 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"Time-restricted eating has shown benefits for improving metabolic diseases and cardiometabolic health.\", \"The effect of time-restricted eating in regulating blood pressure in primary hypertension remains unclear.\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n  \"title\": \"Exploring Time-Restricted Eating\",\n  \"summary\": \"This proposition delves into the effects of a dietary pattern that restricts meal times to specific periods. It highlights benefits such as improved metabolic diseases and cardiometabolic health, while also noting uncertainties in its regulation of a\"\n}",
+  "finish_reason": "stop",
+  "seconds": 4.7189999999973224,
+  "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 66,
+    "total_tokens": 131,
+    "prompt_tokens_details": {
+      "cached_tokens": 42
+    }
+  },
+  "actual_model": "qwen2.5-3b-instruct-q4_k_m.gguf"
+}

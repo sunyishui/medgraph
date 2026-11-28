@@ -1,0 +1,35 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"The Dietary Approaches to Stop Hypertension (DASH) diet is known to lower estimated 10-year ASCVD risk.\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n    \"title\": \"Dietary Approaches to Stop Hypertension (DASH)\",\n    \"summary\": \"The DASH diet, designed to reduce blood pressure and improve heart health, has been shown to significantly decrease the estimated 10-year ASCVD (Atherosclerotic Cardiovascular Disease) risk.\"\n}",
+  "finish_reason": "stop",
+  "seconds": 5.59400000000096,
+  "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 58,
+    "total_tokens": 126,
+    "prompt_tokens_details": {
+      "cached_tokens": 26
+    }
+  }
+}

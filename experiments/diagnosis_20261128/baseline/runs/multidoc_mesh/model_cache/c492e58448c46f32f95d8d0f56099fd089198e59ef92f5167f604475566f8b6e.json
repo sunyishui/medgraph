@@ -1,0 +1,35 @@
+{
+  "system": "Return JSON with nonempty title and summary for these propositions. Do not add facts.",
+  "user": "[\"Supervised lifestyle interventions including dietary and exercise programs may be infeasible to implement in real-world settings.\", \"This study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.\"]",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 250
+      }
+    },
+    "required": [
+      "title",
+      "summary"
+    ],
+    "additionalProperties": false
+  },
+  "output": "{\n  \"title\": \"Evaluation of Home-Based Lifestyle Modification for Blood Pressure Management\",\n  \"summary\": \"The study evaluates whether a home-based approach, focusing on dietary and exercise modifications, can effectively manage blood pressure. It aims to assess the feasibility and effectiveness in real-world settings.\"\n}",
+  "finish_reason": "stop",
+  "seconds": 4.875,
+  "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 75,
+    "total_tokens": 134,
+    "prompt_tokens_details": {
+      "cached_tokens": 46
+    }
+  }
+}

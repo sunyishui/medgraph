@@ -1,0 +1,11 @@
+--- baseline
++++ experiment
+@@ -6,7 +6,7 @@
+       "items": {
+         "type": "string",
+         "minLength": 1,
+-        "maxLength": 240
++        "maxLength": 600
+       },
+       "minItems": 1,
+       "maxItems": 4

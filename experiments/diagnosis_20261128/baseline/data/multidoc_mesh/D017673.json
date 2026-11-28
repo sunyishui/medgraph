@@ -1,0 +1,95 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/D017673",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#TopicalDescriptor",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "allowableQualifier" : [ "http://id.nlm.nih.gov/mesh/Q000276", "http://id.nlm.nih.gov/mesh/Q000266", "http://id.nlm.nih.gov/mesh/Q000138", "http://id.nlm.nih.gov/mesh/Q000145", "http://id.nlm.nih.gov/mesh/Q000819", "http://id.nlm.nih.gov/mesh/Q000652", "http://id.nlm.nih.gov/mesh/Q000493", "http://id.nlm.nih.gov/mesh/Q000506", "http://id.nlm.nih.gov/mesh/Q000378", "http://id.nlm.nih.gov/mesh/Q000032", "http://id.nlm.nih.gov/mesh/Q000600", "http://id.nlm.nih.gov/mesh/Q000592", "http://id.nlm.nih.gov/mesh/Q000134", "http://id.nlm.nih.gov/mesh/Q000633", "http://id.nlm.nih.gov/mesh/Q000037", "http://id.nlm.nih.gov/mesh/Q000009", "http://id.nlm.nih.gov/mesh/Q000528", "http://id.nlm.nih.gov/mesh/Q000302", "http://id.nlm.nih.gov/mesh/Q000494", "http://id.nlm.nih.gov/mesh/Q000008", "http://id.nlm.nih.gov/mesh/Q000097", "http://id.nlm.nih.gov/mesh/Q000627", "http://id.nlm.nih.gov/mesh/Q000191" ],
+  "annotation" : {
+    "@language" : "en",
+    "@value" : "note entry term TABLE SALT; /adv eff: coord with disease /etiol, not /chem ind; /ther use: coord with disease /diet ther"
+  },
+  "broaderDescriptor" : [ "http://id.nlm.nih.gov/mesh/D012965", "http://id.nlm.nih.gov/mesh/D012982" ],
+  "dateIntroduced" : "1994-01-01",
+  "historyNote" : {
+    "@language" : "en",
+    "@value" : "94"
+  },
+  "identifier" : "D017673",
+  "lastUpdated" : "2018-07-02",
+  "pharmacologicalAction" : "http://id.nlm.nih.gov/mesh/D005421",
+  "preferredConcept" : "http://id.nlm.nih.gov/mesh/M0026729",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T052876",
+  "previousIndexing" : [ {
+    "@language" : "en",
+    "@value" : "Sodium, Dietary (1988-1993)"
+  }, {
+    "@language" : "en",
+    "@value" : "Sodium Chloride (1966-1993)"
+  } ],
+  "publicMeSHNote" : {
+    "@language" : "en",
+    "@value" : "94"
+  },
+  "treeNumber" : [ "http://id.nlm.nih.gov/mesh/D01.857.650.705", "http://id.nlm.nih.gov/mesh/D01.857.875.705" ],
+  "label" : {
+    "@language" : "en",
+    "@value" : "Sodium Chloride, Dietary"
+  },
+  "@context" : {
+    "lastUpdated" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#lastUpdated",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "allowableQualifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#allowableQualifier",
+      "@type" : "@id"
+    },
+    "previousIndexing" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#previousIndexing"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "preferredConcept" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredConcept",
+      "@type" : "@id"
+    },
+    "publicMeSHNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#publicMeSHNote"
+    },
+    "broaderDescriptor" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#broaderDescriptor",
+      "@type" : "@id"
+    },
+    "dateIntroduced" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#dateIntroduced",
+      "@type" : "http://www.w3.org/2001/XMLSchema#date"
+    },
+    "treeNumber" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#treeNumber",
+      "@type" : "@id"
+    },
+    "historyNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#historyNote"
+    },
+    "annotation" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#annotation"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "pharmacologicalAction" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#pharmacologicalAction",
+      "@type" : "@id"
+    }
+  }
+}

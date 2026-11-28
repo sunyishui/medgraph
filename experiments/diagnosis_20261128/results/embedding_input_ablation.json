@@ -1,0 +1,23 @@
+[
+  {
+    "threshold": 0.6,
+    "name_type_context_links": 140,
+    "name_only_links": 70,
+    "changed_factor": "Embedding input fields only; same model/records",
+    "quality_status": "Counts alone do not determine precision"
+  },
+  {
+    "threshold": 0.7,
+    "name_type_context_links": 49,
+    "name_only_links": 30,
+    "changed_factor": "Embedding input fields only; same model/records",
+    "quality_status": "Counts alone do not determine precision"
+  },
+  {
+    "threshold": 0.8,
+    "name_type_context_links": 5,
+    "name_only_links": 6,
+    "changed_factor": "Embedding input fields only; same model/records",
+    "quality_status": "Counts alone do not determine precision"
+  }
+]

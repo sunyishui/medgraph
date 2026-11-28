@@ -1,0 +1,41 @@
+
+
+{
+  "@id" : "http://id.nlm.nih.gov/mesh/M0026729",
+  "@type" : "http://id.nlm.nih.gov/mesh/vocab#Concept",
+  "http://id.nlm.nih.gov/mesh/vocab#active" : true,
+  "identifier" : "M0026729",
+  "preferredTerm" : "http://id.nlm.nih.gov/mesh/T052876",
+  "scopeNote" : {
+    "@language" : "en",
+    "@value" : "Sodium chloride used in foods."
+  },
+  "term" : [ "http://id.nlm.nih.gov/mesh/T052875", "http://id.nlm.nih.gov/mesh/T052874" ],
+  "label" : {
+    "@language" : "en",
+    "@value" : "Sodium Chloride, Dietary"
+  },
+  "@context" : {
+    "scopeNote" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#scopeNote"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "preferredTerm" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#preferredTerm",
+      "@type" : "@id"
+    },
+    "identifier" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#identifier"
+    },
+    "term" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#term",
+      "@type" : "@id"
+    },
+    "active" : {
+      "@id" : "http://id.nlm.nih.gov/mesh/vocab#active",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    }
+  }
+}

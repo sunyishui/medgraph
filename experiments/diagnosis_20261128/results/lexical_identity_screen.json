@@ -1,0 +1,982 @@
+[
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Hypertension",
+    "cosine": 0.7193539912692863,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Blood Pressure",
+    "cosine": 0.7425186508816779,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Exercise",
+    "cosine": 0.7299038295362673,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Diet, Sodium-Restricted",
+    "cosine": 0.7497568673035877,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Sodium Chloride, Dietary",
+    "cosine": 0.6979469652498504,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Life Style",
+    "cosine": 0.7016396777511108,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Physical Appearance, Body",
+    "cosine": 0.6138231060972452,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Diet",
+    "cosine": 0.7088576404040011,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Diet Therapy",
+    "cosine": 0.7691761114535401,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Hemodynamics",
+    "cosine": 0.6899976125552943,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Human Activities",
+    "cosine": 0.6237024763249696,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Motor Activity",
+    "cosine": 0.661546284585031,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Psychology, Social",
+    "cosine": 0.6408273540964305,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Signs and Symptoms",
+    "cosine": 0.6720150080073066,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Sodium Chloride",
+    "cosine": 0.6415387866605134,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Sodium, Dietary",
+    "cosine": 0.6758830780953523,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Vascular Diseases",
+    "cosine": 0.6803977887017179,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Body Size",
+    "cosine": 0.6298262424127231,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "LIFESTYLE CHANGES",
+    "target": "Vital Signs",
+    "cosine": 0.7037613251624186,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Hypertension",
+    "cosine": 0.6849477505521095,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Blood Pressure",
+    "cosine": 0.6784348229742948,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Exercise",
+    "cosine": 0.6726920212814332,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Diet, Sodium-Restricted",
+    "cosine": 0.6684613381434196,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Sodium Chloride, Dietary",
+    "cosine": 0.6016240581138964,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Life Style",
+    "cosine": 0.6307845617996295,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Diet",
+    "cosine": 0.6089838288041184,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Diet Therapy",
+    "cosine": 0.692795474074458,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Hemodynamics",
+    "cosine": 0.670647282422207,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Signs and Symptoms",
+    "cosine": 0.6414580741491385,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Sodium, Dietary",
+    "cosine": 0.6110651372686098,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Vascular Diseases",
+    "cosine": 0.666433423507978,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "PHARMACOLOGICAL TREATMENT",
+    "target": "Vital Signs",
+    "cosine": 0.6262542193976804,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Hypertension",
+    "cosine": 0.8594286830283168,
+    "rule_decision": "lexical_identity_candidate",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Blood Pressure",
+    "cosine": 0.8257686434630269,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Exercise",
+    "cosine": 0.7348870377623488,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Diet, Sodium-Restricted",
+    "cosine": 0.7794381659129022,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Sodium Chloride, Dietary",
+    "cosine": 0.7289884298403932,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Life Style",
+    "cosine": 0.7009621986470839,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Body Weight",
+    "cosine": 0.6666276779975548,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Physical Appearance, Body",
+    "cosine": 0.6469640355275474,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Diet",
+    "cosine": 0.7138247742790533,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Diet Therapy",
+    "cosine": 0.7492756457240219,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Hemodynamics",
+    "cosine": 0.7457239868821867,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Human Activities",
+    "cosine": 0.6215708931687685,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Motor Activity",
+    "cosine": 0.6494507863359505,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Psychology, Social",
+    "cosine": 0.6545187302683437,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Signs and Symptoms",
+    "cosine": 0.6896944079864025,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Sodium Chloride",
+    "cosine": 0.6903181926823713,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Sodium, Dietary",
+    "cosine": 0.721579688102525,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Vascular Diseases",
+    "cosine": 0.7486616834108212,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Body Size",
+    "cosine": 0.6681662176990819,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "HYPERTENSION",
+    "target": "Vital Signs",
+    "cosine": 0.7302593714166337,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Hypertension",
+    "cosine": 0.704352924267288,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Blood Pressure",
+    "cosine": 0.7383021547409012,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Exercise",
+    "cosine": 0.6841894108081007,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Diet, Sodium-Restricted",
+    "cosine": 0.7960103959060919,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Sodium Chloride, Dietary",
+    "cosine": 0.7582681268282159,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Life Style",
+    "cosine": 0.6656719120773509,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Physical Appearance, Body",
+    "cosine": 0.6005411640398359,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Diet",
+    "cosine": 0.7590852599875296,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Diet Therapy",
+    "cosine": 0.7544707059283445,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Hemodynamics",
+    "cosine": 0.6769330377712224,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Human Activities",
+    "cosine": 0.6210411234966079,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Motor Activity",
+    "cosine": 0.6607814783747451,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Psychology, Social",
+    "cosine": 0.6314905422048926,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Signs and Symptoms",
+    "cosine": 0.6362763782771614,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Sodium Chloride",
+    "cosine": 0.6799304640010171,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Sodium, Dietary",
+    "cosine": 0.7129465523498403,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Vascular Diseases",
+    "cosine": 0.6559463484550151,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Body Size",
+    "cosine": 0.6141281315903729,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DASH DIET",
+    "target": "Vital Signs",
+    "cosine": 0.6347724032529429,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Hypertension",
+    "cosine": 0.6839796240468161,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Blood Pressure",
+    "cosine": 0.6878753614440763,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Exercise",
+    "cosine": 0.6086505197743332,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Diet, Sodium-Restricted",
+    "cosine": 0.8454221948301427,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Sodium Chloride, Dietary",
+    "cosine": 0.7732012493250816,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Diet",
+    "cosine": 0.6686118783737899,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Diet Therapy",
+    "cosine": 0.7190096285481378,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Hemodynamics",
+    "cosine": 0.6122837137485362,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Sodium Chloride",
+    "cosine": 0.7237884013882618,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Sodium, Dietary",
+    "cosine": 0.7754875007218894,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Vascular Diseases",
+    "cosine": 0.6212973489240146,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SALT-FREE DIET",
+    "target": "Vital Signs",
+    "cosine": 0.6130906699718203,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+    "target": "Hypertension",
+    "cosine": 0.6938675935492499,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+    "target": "Blood Pressure",
+    "cosine": 0.6633854935952509,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+    "target": "Diet, Sodium-Restricted",
+    "cosine": 0.7245151306083806,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+    "target": "Sodium Chloride, Dietary",
+    "cosine": 0.6900731959289644,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+    "target": "Diet",
+    "cosine": 0.663275958326573,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+    "target": "Diet Therapy",
+    "cosine": 0.6797648082634128,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+    "target": "Sodium Chloride",
+    "cosine": 0.6084584420473123,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+    "target": "Sodium, Dietary",
+    "cosine": 0.6706224547384018,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+    "target": "Vascular Diseases",
+    "cosine": 0.6103992635326745,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ASCVD",
+    "target": "Hypertension",
+    "cosine": 0.647694517200895,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ASCVD",
+    "target": "Blood Pressure",
+    "cosine": 0.7169158961639178,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ASCVD",
+    "target": "Diet, Sodium-Restricted",
+    "cosine": 0.6403389335918005,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ASCVD",
+    "target": "Sodium Chloride, Dietary",
+    "cosine": 0.631774939632892,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ASCVD",
+    "target": "Diet Therapy",
+    "cosine": 0.6292007375520429,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ASCVD",
+    "target": "Hemodynamics",
+    "cosine": 0.6715272850588403,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ASCVD",
+    "target": "Signs and Symptoms",
+    "cosine": 0.640819161330508,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ASCVD",
+    "target": "Sodium Chloride",
+    "cosine": 0.6033913198909977,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ASCVD",
+    "target": "Vascular Diseases",
+    "cosine": 0.7650640471016669,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ASCVD",
+    "target": "Vital Signs",
+    "cosine": 0.628117520274581,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Hypertension",
+    "cosine": 0.6675430091026671,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Blood Pressure",
+    "cosine": 0.7379614229864295,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Exercise",
+    "cosine": 0.654115131526173,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Diet, Sodium-Restricted",
+    "cosine": 0.8167965131206846,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Sodium Chloride, Dietary",
+    "cosine": 0.8261195582711794,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Life Style",
+    "cosine": 0.6194044782325445,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Physical Appearance, Body",
+    "cosine": 0.6002130643105773,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Diet",
+    "cosine": 0.7082243514656886,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Diet Therapy",
+    "cosine": 0.7464352303028413,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Hemodynamics",
+    "cosine": 0.6722016108726092,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Human Activities",
+    "cosine": 0.6012912085816993,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Motor Activity",
+    "cosine": 0.6304663157431946,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Psychology, Social",
+    "cosine": 0.6259048678168992,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Signs and Symptoms",
+    "cosine": 0.6569739579616048,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Sodium Chloride",
+    "cosine": 0.7717783694582627,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Sodium, Dietary",
+    "cosine": 0.798241183362137,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Vascular Diseases",
+    "cosine": 0.6842743962331755,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Body Size",
+    "cosine": 0.6113500200851817,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "SODIUM REDUCTION",
+    "target": "Vital Signs",
+    "cosine": 0.647938198313361,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ADULTS WITH ELEVATED BLOOD PRESSURE (AVERAGE SYSTOLIC BP OF 120-159 MM",
+    "target": "Hypertension",
+    "cosine": 0.7682198855132949,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ADULTS WITH ELEVATED BLOOD PRESSURE (AVERAGE SYSTOLIC BP OF 120-159 MM",
+    "target": "Blood Pressure",
+    "cosine": 0.6748944760469711,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ADULTS WITH ELEVATED BLOOD PRESSURE (AVERAGE SYSTOLIC BP OF 120-159 MM",
+    "target": "Diet, Sodium-Restricted",
+    "cosine": 0.6070395830589099,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "ADULTS WITH ELEVATED BLOOD PRESSURE (AVERAGE SYSTOLIC BP OF 120-159 MM",
+    "target": "Sodium, Dietary",
+    "cosine": 0.6073135611309761,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Hypertension",
+    "cosine": 0.6084230146999421,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Blood Pressure",
+    "cosine": 0.6499729652336922,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Exercise",
+    "cosine": 0.6340879267956593,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Diet, Sodium-Restricted",
+    "cosine": 0.7867405260395832,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Sodium Chloride, Dietary",
+    "cosine": 0.7652744551858761,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Life Style",
+    "cosine": 0.640827204923842,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Diet",
+    "cosine": 0.725432138712208,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Diet Therapy",
+    "cosine": 0.7285277434782512,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Hemodynamics",
+    "cosine": 0.6068766152243918,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Motor Activity",
+    "cosine": 0.6080649174682836,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Psychology, Social",
+    "cosine": 0.6073009761745207,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Signs and Symptoms",
+    "cosine": 0.616165574963262,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Sodium Chloride",
+    "cosine": 0.7132539448435081,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Sodium, Dietary",
+    "cosine": 0.760757198318163,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  },
+  {
+    "source": "AMERICAN DIET",
+    "target": "Vascular Diseases",
+    "cosine": 0.6194377578312339,
+    "rule_decision": "needs_relation_review",
+    "basis": "Normalized preferred-name equality only, no synonym or medical entailment assessment"
+  }
+]

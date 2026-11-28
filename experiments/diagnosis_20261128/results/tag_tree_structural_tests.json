@@ -1,0 +1,151 @@
+{
+  "floor_tests": [
+    {
+      "pair_cosine": -1.0,
+      "baseline_roots": 1,
+      "floor_0_5_roots": 2,
+      "baseline_events": [
+        {
+          "level": 1,
+          "pair_count": 1,
+          "top_fraction": 0.2,
+          "cutoff": -1.0,
+          "ties": "included",
+          "merges": [
+            {
+              "parent": "level1:group0",
+              "children": [
+                "leaf:a",
+                "leaf:b"
+              ]
+            }
+          ]
+        }
+      ],
+      "floor_events": [
+        {
+          "level": 1,
+          "pair_count": 1,
+          "top_fraction": 0.2,
+          "cutoff": 0.5,
+          "ties": "included",
+          "merges": []
+        }
+      ]
+    },
+    {
+      "pair_cosine": 0.0,
+      "baseline_roots": 1,
+      "floor_0_5_roots": 2,
+      "baseline_events": [
+        {
+          "level": 1,
+          "pair_count": 1,
+          "top_fraction": 0.2,
+          "cutoff": 0.0,
+          "ties": "included",
+          "merges": [
+            {
+              "parent": "level1:group0",
+              "children": [
+                "leaf:a",
+                "leaf:b"
+              ]
+            }
+          ]
+        }
+      ],
+      "floor_events": [
+        {
+          "level": 1,
+          "pair_count": 1,
+          "top_fraction": 0.2,
+          "cutoff": 0.5,
+          "ties": "included",
+          "merges": []
+        }
+      ]
+    },
+    {
+      "pair_cosine": 0.1,
+      "baseline_roots": 1,
+      "floor_0_5_roots": 2,
+      "baseline_events": [
+        {
+          "level": 1,
+          "pair_count": 1,
+          "top_fraction": 0.2,
+          "cutoff": 0.1,
+          "ties": "included",
+          "merges": [
+            {
+              "parent": "level1:group0",
+              "children": [
+                "leaf:a",
+                "leaf:b"
+              ]
+            }
+          ]
+        }
+      ],
+      "floor_events": [
+        {
+          "level": 1,
+          "pair_count": 1,
+          "top_fraction": 0.2,
+          "cutoff": 0.5,
+          "ties": "included",
+          "merges": []
+        }
+      ]
+    },
+    {
+      "pair_cosine": 0.8,
+      "baseline_roots": 1,
+      "floor_0_5_roots": 1,
+      "baseline_events": [
+        {
+          "level": 1,
+          "pair_count": 1,
+          "top_fraction": 0.2,
+          "cutoff": 0.8,
+          "ties": "included",
+          "merges": [
+            {
+              "parent": "level1:group0",
+              "children": [
+                "leaf:a",
+                "leaf:b"
+              ]
+            }
+          ]
+        }
+      ],
+      "floor_events": [
+        {
+          "level": 1,
+          "pair_count": 1,
+          "top_fraction": 0.2,
+          "cutoff": 0.8,
+          "ties": "included",
+          "merges": [
+            {
+              "parent": "level1:group0",
+              "children": [
+                "leaf:a",
+                "leaf:b"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "category_mixing": {
+    "baseline_cross_all_aligned": 0.5,
+    "baseline_cross_all_swapped": 0.5,
+    "same_category_aligned": 1.0,
+    "same_category_swapped": 0.0,
+    "scope": "Explicit synthetic vectors test code behavior; no clinical performance claim"
+  }
+}
