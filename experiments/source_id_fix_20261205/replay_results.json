@@ -1,0 +1,41 @@
+{
+  "mode": "replay_original_real_records",
+  "new_model_calls": 0,
+  "stages": [
+    {
+      "event_index": 42,
+      "input_source_count": 10,
+      "output_source_ids": [],
+      "source_transport": "lost"
+    },
+    {
+      "event_index": 43,
+      "input_source_count": 23,
+      "output_source_ids": [],
+      "source_transport": "lost"
+    },
+    {
+      "event_index": 44,
+      "output_source_ids": [
+        "001",
+        "002"
+      ],
+      "invalid_source_ids": [
+        "001",
+        "002"
+      ]
+    },
+    {
+      "event_index": 45,
+      "output_source_ids": [
+        "001",
+        "002"
+      ],
+      "invalid_source_ids": [
+        "001",
+        "002"
+      ]
+    }
+  ],
+  "semantic_support": "not_evaluated"
+}

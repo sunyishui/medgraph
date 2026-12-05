@@ -1,0 +1,11 @@
+{
+  "tests": 17,
+  "failures": 0,
+  "errors": 0,
+  "new_model_calls": 0,
+  "types": [
+    "mock_model_protocol",
+    "historical_trace_replay"
+  ],
+  "semantic_support": "not_verified"
+}

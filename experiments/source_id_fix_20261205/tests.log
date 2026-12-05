@@ -1,0 +1,22 @@
+test_boolean_topic_schema (test_bounded_protocol.ProtocolTests.test_boolean_topic_schema) ... ok
+test_proposition_schema (test_bounded_protocol.ProtocolTests.test_proposition_schema) ... ok
+test_summary_not_misclassified_as_proposition (test_bounded_protocol.ProtocolTests.test_summary_not_misclassified_as_proposition) ... ok
+test_bad_initial_answer_rejected (test_source_bound_answer.SourceTests.test_bad_initial_answer_rejected) ... ok
+test_bad_notes_stop_synthesis (test_source_bound_answer.SourceTests.test_bad_notes_stop_synthesis) ... ok
+test_bad_refinement_rejected (test_source_bound_answer.SourceTests.test_bad_refinement_rejected) ... ok
+test_embedded_freeform_citation_rejected (test_source_bound_answer.SourceTests.test_embedded_freeform_citation_rejected) ... ok
+test_empty_claims_are_explicit (test_source_bound_answer.SourceTests.test_empty_claims_are_explicit) ... ok
+test_existing_backend_answer_and_refine_callbacks_use_guard (test_source_bound_answer.SourceTests.test_existing_backend_answer_and_refine_callbacks_use_guard) ... ok
+test_identifiers_not_inferred_from_free_text (test_source_bound_answer.SourceTests.test_identifiers_not_inferred_from_free_text) ... ok
+test_missing_answer_refinement_rejected (test_source_bound_answer.SourceTests.test_missing_answer_refinement_rejected) ... ok
+test_no_sources_in_input_rejected (test_source_bound_answer.SourceTests.test_no_sources_in_input_rejected) ... ok
+test_notes_kept_as_structured_source_records (test_source_bound_answer.SourceTests.test_notes_kept_as_structured_source_records) ... ok
+test_source_fields_cannot_be_omitted (test_source_bound_answer.SourceTests.test_source_fields_cannot_be_omitted) ... ok
+test_sources_rendered_by_program (test_source_bound_answer.SourceTests.test_sources_rendered_by_program) ... ok
+test_unknown_source_rejected (test_source_bound_answer.SourceTests.test_unknown_source_rejected) ... ok
+test_valid_id_does_not_prove_claim (test_source_bound_answer.SourceTests.test_valid_id_does_not_prove_claim) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.002s
+
+OK

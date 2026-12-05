@@ -90,36 +90,11 @@ class BoundedLocalBackend(LocalBackend):
 
 
  def answer(self,question,context):
-  data=json.loads(context);ids={n["id"]:"N"+str(i) for i,n in enumerate(data["nodes"])}
-  nodes=[{"id":ids[n["id"]],"name":n.get("name",n.get("local_id",n["id"])),
-    "context":n.get("context",n.get("description","")),"source_id":n["source_id"]} for n in data["nodes"]]
-  within=[];links={}
-  for e in data["edges"]:
-   if e.get("kind")=="cross_layer_candidate":
-    key=(ids[e["source"]],e.get("type","REFERENCE"))
-    links.setdefault(key,[]).append(ids[e["target"]])
-   else:
-    within.append({"source":ids[e["source"]],"target":ids[e["target"]],
-      "relation":e.get("description",e.get("predicate",e.get("type","RELATED_TO"))),"source_id":e.get("source_id")})
-  relations={"within_layer":within,"cross_layer_candidates":[{"source":k[0],"type":k[1],"targets":v} for k,v in links.items()]}
-  full=json.dumps({"nodes":nodes,**relations},ensure_ascii=False,separators=(",",":"))
-  system="Answer only from supplied graph evidence. Preserve uncertainty, distinguish studies and cite source_id. Similarity links are candidates and do not prove claims."
-  if self.token_count(full)+self.token_count(question)<2700:
-   return self.call(system,"QUESTION: "+question+"\\nGRAPH: "+full,limit=600)
-  # Finite local context: every selected node is processed; never silently discard evidence.
-  batches=[];batch=[]
-  for n in nodes:
-   candidate=batch+[n]
-   text=json.dumps({"nodes":candidate,**relations},ensure_ascii=False,separators=(",",":"))
-   if batch and self.token_count(text)>2400:
-    batches.append(batch);batch=[n]
-   else:batch=candidate
-  if batch:batches.append(batch)
-  notes=[]
-  self.emit("answer_context_partition",{"parts":len(batches),"all_selected_nodes_preserved":len(nodes),
-    "adaptation":"Context-budget evidence notes then synthesis; not original paper answer template"})
-  for part in batches:
-   evidence=json.dumps({"nodes":part,**relations},ensure_ascii=False,separators=(",",":"))
-   notes.append(self.call("Extract brief evidence relevant to the question, only using the supplied node descriptions. Relations may refer to nodes in other parts; do not infer missing facts. Preserve source_id.",
-     "QUESTION: "+question+"\\nGRAPH PART: "+evidence,limit=250))
-  return self.call(system,"QUESTION: "+question+"\\nEVIDENCE NOTES: "+"\\n".join(notes),limit=600)
+  from repro.source_bound_answer import SourceBoundAnswer
+  self._source_answer=SourceBoundAnswer(self)
+  return self._source_answer.answer(question,context)
+
+ def refine(self,prompt):
+  if not hasattr(self,"_source_answer"):
+   raise ValueError("Answer must run before source-bound refinement")
+  return self._source_answer.refine(prompt)
