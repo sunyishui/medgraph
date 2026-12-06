@@ -1,7 +1,7 @@
 """Regression fixtures test provenance/control flow, not medical accuracy."""
 import json
 import unittest
-from repro.bounded_local_backend import BoundedLocalBackend, reject_saturated_strings
+from repro.bounded_local_backend import BoundedLocalBackend, CharacterBoundError, reject_saturated_strings
 from repro.grounded_answer import source_evidence, select_evidence, grounded_answer
 from repro.tag_tree import TagTree
 from repro.retrieval_pipeline import retrieve_and_answer
@@ -129,6 +129,27 @@ class BoundTests(unittest.TestCase):
         schema={"type":"object","properties":{"items":{"type":"array","items":{"type":"string","maxLength":3}}}}
         with self.assertRaises(ValueError):reject_saturated_strings({"items":["abc"]},schema)
         reject_saturated_strings({"items":["ab"]},schema)
+    def test_character_bound_triggers_explicit_bounded_reprocessing(self):
+        backend=BoundedLocalBackend.__new__(BoundedLocalBackend);attempts=[];events=[]
+        backend.emit=lambda stage,data:events.append((stage,data))
+        def once(system,user,schema,limit):
+            attempts.append(schema["maxLength"])
+            if len(attempts)==1:raise CharacterBoundError("fixture boundary")
+            return '"complete fixture"'
+        backend._structured_once=once
+        self.assertEqual(backend.structured("s","u",{"type":"string","maxLength":80}),'"complete fixture"')
+        self.assertEqual(attempts,[80,160])
+        self.assertEqual(events[0][0],"schema_reprocess")
+    def test_schema_retry_does_not_loop_without_bound(self):
+        backend=BoundedLocalBackend.__new__(BoundedLocalBackend);attempts=[]
+        backend.emit=lambda *args:None
+        def once(*args,**kwargs):
+            attempts.append(True)
+            raise CharacterBoundError("fixture boundary")
+        backend._structured_once=once
+        with self.assertRaises(CharacterBoundError):
+            backend.structured("s","u",{"type":"string","maxLength":80})
+        self.assertEqual(len(attempts),3)
     def test_relaxed_proposition_schema_does_not_reuse_old_limit(self):
         backend=BoundedLocalBackend.__new__(BoundedLocalBackend);seen=[]
         backend.structured=lambda system,user,schema,limit:seen.append(schema) or "{}"

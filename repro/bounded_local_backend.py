@@ -1,12 +1,15 @@
 """Bounded JSON output adapter for the actual free local model; preserves upstream parser."""
-import asyncio,hashlib,json,pathlib,re,runpy,time
+import asyncio,copy,hashlib,json,pathlib,re,runpy,time
 from typing import List
 from repro.local_backend import LocalBackend
 
 
+class CharacterBoundError(ValueError):pass
+
+
 def reject_saturated_strings(value,schema,path="$"):
  if schema.get("type")=="string" and isinstance(value,str) and len(value)>=schema.get("maxLength",float("inf")):
-  raise ValueError("Model text reached schema character bound at "+path+"; inspect raw response and reprocess explicitly")
+  raise CharacterBoundError("Model text reached schema character bound at "+path+"; inspect raw response and reprocess explicitly")
  if isinstance(value,dict):
   for k,v in value.items():reject_saturated_strings(v,schema.get("properties",{}).get(k,{}),path+"."+k)
  if isinstance(value,list):
@@ -39,6 +42,23 @@ class BoundedLocalBackend(LocalBackend):
   path.write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding="utf-8")
   return text
  def structured(self,system,user,schema,limit=1000):
+  active=copy.deepcopy(schema)
+  for attempt in range(3):
+   try:return self._structured_once(system,user,active,limit=limit)
+   except CharacterBoundError as exc:
+    if attempt==2:raise
+    def widen(obj):
+     if isinstance(obj,dict):
+      if obj.get("type")=="string" and obj.get("maxLength",0)>0:
+       obj["maxLength"]*=2
+      for child in obj.values():widen(child)
+     elif isinstance(obj,list):
+      for child in obj:widen(child)
+    widen(active)
+    self.emit("schema_reprocess",{"attempt":attempt+1,"reason":str(exc),
+     "policy":"At most two explicit schema expansions; output-token and context budgets remain enforced"})
+  raise RuntimeError("Unreachable bounded retry state")
+ def _structured_once(self,system,user,schema,limit=1000):
   key=hashlib.sha256(json.dumps(["source-repair-v1",json.loads((self.project/"runs/active_model.json").read_text(encoding="utf-8")).get("model"),system,user,schema,limit],sort_keys=True).encode()).hexdigest()
   path=self.call_cache/(key+".json")
   if path.exists():
