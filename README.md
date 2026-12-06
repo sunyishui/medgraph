@@ -1,5 +1,10 @@
 # MedGraphRAG 多文档 MeSH 小规模实验
 
+## 原文证据修复模式（2026-12-06）
+
+代码与验证进度见 [修复记录](docs/REPAIR_STATUS.md)。新增 `python scripts/run_multidoc_mesh.py --repair`：原文抽取、多路径检索、程序绑定来源的原句答案，以及可配置标签相似度下限。修复后 91 项程序测试通过。完整重新抽图与数据库更新仍待执行；下方图谱数字和历史回答属于原始运行。
+
+
 ## 故障定位与对照实验（2026-11-29）
 
 新增独立实验材料：[中文报告导航](experiments/diagnosis_20261128/README_先读.md) · [问题定位](experiments/diagnosis_20261128/reports/01_问题定位报告.md) · [实际对照结果](experiments/diagnosis_20261128/reports/03_对照实验结果.md) · [上传与运行说明](experiments/diagnosis_20261128/GITHUB_README.md)。包含11次真实本地模型请求、完整中间记录及161条候选关联；原始基线保持不变。医学正确性尚未经过专家核验。

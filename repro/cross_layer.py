@@ -25,7 +25,7 @@ def reference_candidates(nodes, *, threshold=0.6):
                 if not mesh_bottom and set(a["types"])!=set(b["types"]):continue
                 score=cosine(a["embedding"],b["embedding"])
                 if score>threshold:
-                    links.append({"source":a["id"],"target":b["id"],"type":"DEFINITION" if mesh_bottom else "REFERENCE",
+                    links.append({"source":a["id"],"target":b["id"],"type":"TERMINOLOGY_CANDIDATE" if mesh_bottom else "REFERENCE",
                         "similarity":score,"source_id":a["source_id"],"reference_source_id":b["source_id"],
                         "semantic_support":"not_established","matching_policy":"MeSH descriptor semantic matching without UMLS type equality" if mesh_bottom else "same-type semantic matching"})
     return {"links":links,"rule":{"types":"equal sets except MeSH bottom descriptors (no UMLS semantic classes)","similarity":"strictly greater than threshold",
