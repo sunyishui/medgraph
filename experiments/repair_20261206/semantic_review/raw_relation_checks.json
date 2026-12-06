@@ -1,0 +1,156 @@
+{
+  "stage": "source_grounded_semantic_review",
+  "date": "2026-12-06",
+  "reviewed_commit": "171585e5fdd704c33abbe978d69a679427df7db5",
+  "scope": "仅对实际输入短片段及本次保存输出作逐条文字依据核查，不判断全文结论或临床准确率",
+  "production_graph_modified": false,
+  "new_model_inference_requests": 0,
+  "checks": [
+    {
+      "source_id": "PMC11902993",
+      "layer": "middle",
+      "index": 0,
+      "src": "HYPERTENSION",
+      "tgt": "LIFESTYLE CHANGES",
+      "description": "Hypertension is managed through lifestyle modifications, which include recommended diet and exercise.",
+      "strength": "8",
+      "endpoints_present": true,
+      "missing_endpoints": [],
+      "entry_policy": "入中层图，语义仍需检查",
+      "verdict": "unsupported_detail",
+      "finding": "入图关系描述增加 exercise，本次该文输入没有运动信息。"
+    },
+    {
+      "source_id": "PMC11902993",
+      "layer": "middle",
+      "index": 1,
+      "src": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+      "tgt": "PHYSIOLOGICAL FUNCTION",
+      "description": "The DASH diet aims to lower blood pressure by providing a balanced intake of nutrients.",
+      "strength": "7",
+      "endpoints_present": false,
+      "missing_endpoints": [
+        "PHYSIOLOGICAL FUNCTION"
+      ],
+      "entry_policy": "悬空端点，未入图",
+      "verdict": "dangling_rejected",
+      "finding": "PHYSIOLOGICAL FUNCTION 未提取为实体，已被组装前检查剔除。"
+    },
+    {
+      "source_id": "PMC11902993",
+      "layer": "middle",
+      "index": 2,
+      "src": "SALT-FREE DIET",
+      "tgt": "BLOOD PRESSURE",
+      "description": "A salt-restricted diet is used as an intervention for hypertension management.",
+      "strength": "6",
+      "endpoints_present": false,
+      "missing_endpoints": [
+        "BLOOD PRESSURE"
+      ],
+      "entry_policy": "悬空端点，未入图",
+      "verdict": "dangling_rejected",
+      "finding": "BLOOD PRESSURE 未提取为实体，已被组装前检查剔除。"
+    },
+    {
+      "source_id": "PMC12008643",
+      "layer": "middle",
+      "index": 0,
+      "src": "DASH DIET",
+      "tgt": "SODIUM REDUCTION",
+      "description": "The study evaluates the combined effect of reducing dietary sodium and following a DASH-like diet to assess their collective impact on 10-year ASCVD risk scores.",
+      "strength": "8",
+      "endpoints_present": true,
+      "missing_endpoints": [],
+      "entry_policy": "入中层图，语义仍需检查",
+      "verdict": "supported_study_aim",
+      "finding": "原文支持评估减钠联合 DASH 对 ASCVD 风险的影响；这是研究目的，不是已证明有效。"
+    },
+    {
+      "source_id": "PMC12008643",
+      "layer": "middle",
+      "index": 1,
+      "src": "TYPICAL AMERICAN DIET",
+      "tgt": "SODIUM REDUCTION",
+      "description": "For comparison, adults are randomized into groups receiving the typical American diet with or without sodium reduction intervention.",
+      "strength": "7",
+      "endpoints_present": true,
+      "missing_endpoints": [],
+      "entry_policy": "入中层图，语义仍需检查",
+      "verdict": "not_supported_by_supplied_excerpt",
+      "finding": "该片段未明确给出 typical American diet 的 with/without sodium reduction 分组，不应从完整试验常识补全。"
+    },
+    {
+      "source_id": "PMC6031728",
+      "layer": "top",
+      "index": 0,
+      "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+      "tgt": "DIETARY AND EXERCISE PROGRAMS",
+      "description": "These are part of a larger research activity aimed at blood pressure management.",
+      "strength": "8",
+      "endpoints_present": true,
+      "missing_endpoints": [],
+      "entry_policy": "原始上层关系由参考增强关系替换",
+      "verdict": "background_study_conflation",
+      "finding": "把背景中的受监督干预当作本研究较大研究活动，上层原始关系未直接入图。"
+    },
+    {
+      "source_id": "PMC6031728",
+      "layer": "top",
+      "index": 1,
+      "src": "PREHYPERTENSION OR MILD HYPERTENSION",
+      "tgt": "BLOOD PRESSURE (BP)",
+      "description": "The target population group is being managed for their BP levels through lifestyle interventions.",
+      "strength": "9",
+      "endpoints_present": true,
+      "missing_endpoints": [],
+      "entry_policy": "原始上层关系由参考增强关系替换",
+      "verdict": "needs_revision",
+      "finding": "混合了疾病实体与人群，无法表达具体试验分组；上层原始关系未直接入图。"
+    },
+    {
+      "source_id": "PMC6031728",
+      "layer": "top",
+      "index": 2,
+      "src": "SUPERVISED LIFESTYLE INTERVENTIONS",
+      "tgt": "HOME-BASED LIFESTYLE MODIFICATION INTERVENTION",
+      "description": "This study evaluates the effectiveness of a specific home-based intervention within supervised lifestyle programs.",
+      "strength": "7",
+      "endpoints_present": false,
+      "missing_endpoints": [
+        "HOME-BASED LIFESTYLE MODIFICATION INTERVENTION"
+      ],
+      "entry_policy": "原始上层关系由参考增强关系替换",
+      "verdict": "dangling_and_background_conflation",
+      "finding": "居家干预未形成实体，同时被说成属于受监督项目；原文不能支持这一从属关系。"
+    },
+    {
+      "source_id": "PMC11181626",
+      "layer": "top",
+      "index": 0,
+      "src": "TIME-RESTRICTED EATING",
+      "tgt": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) GROUP",
+      "description": "The study compares TRE and standard dietary approaches, indicating a relationship between the two interventions.",
+      "strength": "8",
+      "endpoints_present": true,
+      "missing_endpoints": [],
+      "entry_policy": "原始上层关系由参考增强关系替换",
+      "verdict": "wrong_comparison",
+      "finding": "应保持 DASH 单独对 DASH+TRE 的比较，不能概括成 TRE 对标准饮食。"
+    },
+    {
+      "source_id": "PMC11181626",
+      "layer": "top",
+      "index": 1,
+      "src": "TIME-RESTRICTED EATING",
+      "tgt": "6-WEEK RANDOMIZED CONTROLLED TRIAL",
+      "description": "TRE is part of a research activity that evaluates its effects on primary hypertension patients.",
+      "strength": "9",
+      "endpoints_present": true,
+      "missing_endpoints": [],
+      "entry_policy": "原始上层关系由参考增强关系替换",
+      "verdict": "supported_study_membership",
+      "finding": "原文支持本次随机试验含 TRE 干预；上层原始关系仍由参考增强关系替换。"
+    }
+  ]
+}

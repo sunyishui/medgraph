@@ -1,0 +1,55 @@
+{
+  "stage": "source_grounded_semantic_review",
+  "date": "2026-12-06",
+  "reviewed_commit": "171585e5fdd704c33abbe978d69a679427df7db5",
+  "scope": "仅对实际输入短片段及本次保存输出作逐条文字依据核查，不判断全文结论或临床准确率",
+  "production_graph_modified": false,
+  "new_model_inference_requests": 0,
+  "approved": 0,
+  "checks": [
+    {
+      "graph_id": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+      "source": "[\"top:258d8d77-19df-5bde-9800-7ea8b5398645\",\"DIETARY AND EXERCISE PROGRAMS\"]",
+      "target": "[\"top:258d8d77-19df-5bde-9800-7ea8b5398645\",\"PREHYPERTENSION OR MILD HYPERTENSION\"]",
+      "predicate": "included in patient group",
+      "description": "Dietary and exercise programs were included as part of the patients diagnosed with prehypertension or mild hypertension.",
+      "reference_ids": [
+        "[\"middle:f67afcca-da93-50c1-a287-bdd0e9d98618\",\"LIFESTYLE CHANGES\"]"
+      ],
+      "source_id": "PMC6031728",
+      "chunk_id": "258d8d77-19df-5bde-9800-7ea8b5398645",
+      "reference_source_ids": [
+        "PMC11902993"
+      ],
+      "unaligned_reference_ids": [],
+      "review_status": "requires_semantic_review",
+      "audit_verdict": "not_approved_rewrite_needed",
+      "endpoint_problem": "DIETARY AND EXERCISE PROGRAMS 指向疾病实体，却用 included in patient group 描述人群成员关系。",
+      "source_problem": "原文在背景中讨论监督式干预不可行，再给出三个实际试验组；生成关系概括了患者接受饮食/运动，未保持背景与各组区别。",
+      "reference_problem": "PMC11902993 的生活方式推荐不能作为 PMC6031728 具体试验分组关系的直接证明。",
+      "proposed_target": "先形成对照组、DASH 教育组及 DASH+居家运动组，再按本篇明确分配信息建模；此处仅提出修复目标，未执行。"
+    },
+    {
+      "graph_id": "top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "source": "[\"top:acb3617a-c113-50e2-928d-bf327a56cc3d\",\"TIME-RESTRICTED EATING\"]",
+      "target": "[\"top:acb3617a-c113-50e2-928d-bf327a56cc3d\",\"DIETARY APPROACHES TO STOP HYPERTENSION (DASH) GROUP\"]",
+      "predicate": "participates in treatment or intervention",
+      "description": "The DASH group includes patients who are part of the randomized controlled trial comparing TRE and standard dietary approaches.",
+      "reference_ids": [
+        "[\"middle:6af23b1d-1684-5a6d-a4e7-40160a4c8725\",\"TYPICAL AMERICAN DIET\"]"
+      ],
+      "source_id": "PMC11181626",
+      "chunk_id": "acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "reference_source_ids": [
+        "PMC12008643"
+      ],
+      "unaligned_reference_ids": [],
+      "review_status": "requires_semantic_review",
+      "audit_verdict": "rejected_for_relation_and_reference_mismatch",
+      "endpoint_problem": "TRE 是干预，不是 DASH 单独组的参与者；该边混淆 DASH 单独组和 DASH+TRE 联合组。",
+      "source_problem": "原文比较的是 DASH 与 DASH+TRE，而非 TRE 与标准饮食。",
+      "reference_problem": "引用的是 PMC12008643 的 TYPICAL AMERICAN DIET；该片段没有 TRE，不能支持这条 TRE–DASH 关系。",
+      "proposed_target": "明确 DASH 与 DASH+TRE 两个试验臂，绑定本篇的分组原句；不以另一篇的美国饮食作为该关系证据。未执行修复。"
+    }
+  ]
+}
