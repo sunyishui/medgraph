@@ -1,0 +1,73 @@
+{
+  "status": {
+    "status": "completed",
+    "seconds": 181.89100000000008,
+    "model_calls": 33,
+    "new_model_calls": 9,
+    "graph_counts": {
+      "subgraphs": 5,
+      "nodes": 37,
+      "within_layer_edges": 18,
+      "reference_candidates": 184
+    },
+    "semantic_accuracy_verified": false,
+    "neo4j_updated": false
+  },
+  "relations": [
+    {
+      "graph_id": "top:258d8d77-19df-5bde-9800-7ea8b5398645",
+      "status": "requires_semantic_review",
+      "relationships": 1,
+      "errors": []
+    },
+    {
+      "graph_id": "top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "status": "requires_semantic_review",
+      "relationships": 1,
+      "errors": []
+    }
+  ],
+  "routes": 2,
+  "context_sources": [
+    "PMC11181626",
+    "PMC11902993",
+    "PMC12008643",
+    "PMC6031728",
+    "http://id.nlm.nih.gov/mesh/D000067029",
+    "http://id.nlm.nih.gov/mesh/D001794",
+    "http://id.nlm.nih.gov/mesh/D001835",
+    "http://id.nlm.nih.gov/mesh/D004032",
+    "http://id.nlm.nih.gov/mesh/D004035",
+    "http://id.nlm.nih.gov/mesh/D004039",
+    "http://id.nlm.nih.gov/mesh/D006439",
+    "http://id.nlm.nih.gov/mesh/D006802",
+    "http://id.nlm.nih.gov/mesh/D006973",
+    "http://id.nlm.nih.gov/mesh/D008019",
+    "http://id.nlm.nih.gov/mesh/D009043",
+    "http://id.nlm.nih.gov/mesh/D011593",
+    "http://id.nlm.nih.gov/mesh/D012816",
+    "http://id.nlm.nih.gov/mesh/D012965",
+    "http://id.nlm.nih.gov/mesh/D012982",
+    "http://id.nlm.nih.gov/mesh/D014652",
+    "http://id.nlm.nih.gov/mesh/D015444",
+    "http://id.nlm.nih.gov/mesh/D017673",
+    "http://id.nlm.nih.gov/mesh/D049628",
+    "http://id.nlm.nih.gov/mesh/D055986"
+  ],
+  "model_selected_sentences": 8,
+  "answer_sentences": 14,
+  "context_restored": 6,
+  "answer_contains_exercise": true,
+  "answer_contains_tre": true,
+  "uncertainty_preserved": true,
+  "quote_round_trip": true,
+  "tests_passed": 101,
+  "stopped_for_user_review": true,
+  "archive": "full_run_inspection.json.gz",
+  "archive_omissions": [
+    "embedding",
+    "raw_descriptor",
+    "raw_concept"
+  ],
+  "next_stage": "semantic_review_of_extractions_and_generated_relations"
+}

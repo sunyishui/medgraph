@@ -2,6 +2,7 @@
 import json
 import unittest
 from repro.bounded_local_backend import BoundedLocalBackend, CharacterBoundError, reject_saturated_strings
+from repro.grounded_local_backend import GroundedLocalBackend
 from repro.grounded_answer import source_evidence, select_evidence, grounded_answer
 from repro.tag_tree import TagTree
 from repro.retrieval_pipeline import retrieve_and_answer
@@ -124,6 +125,36 @@ class RoutingRepairTests(unittest.TestCase):
                 neighbour_limit=0,directed=True,route_count=2)
 
 
+class RelationCompactionTests(unittest.TestCase):
+    def payload(self):
+        return {"chunk":{"id":"chunk","document_id":"paper","text":"Original source text.","source_paragraphs":[{"text":"duplicate"}]},
+                "user_entities":[{"id":"long:user:one","name":"A","type":"T","context":"A context",
+                                  "source_id":"paper","source_text":"duplicate"} ,
+                                 {"id":"long:user:two","name":"B","type":"T","context":"B context","source_id":"paper"}],
+                "reference_entities":[{"id":"long:reference","name":"R","type":"T","context":"reference context","source_id":"reference"}],
+                "linked_reference_ids":{"long:user:one":["long:reference"],"long:user:two":[]},
+                "reference_semantics":"candidate only"}
+    def test_compact_relation_ids_round_trip_without_losing_source_text(self):
+        backend=GroundedLocalBackend.__new__(GroundedLocalBackend);seen=[]
+        backend.emit=lambda *args:None
+        def structured(system,user,schema,limit):
+            seen.append(json.loads(user))
+            return json.dumps({"relationships":[{"source":"U0","target":"U1","predicate":"p",
+                                                "description":"fixture","reference_ids":["R0"]}]})
+        backend.structured=structured
+        result=json.loads(backend.relation_call("system",json.dumps(self.payload())))
+        self.assertEqual(result["relationships"][0]["source"],"long:user:one")
+        self.assertEqual(result["relationships"][0]["reference_ids"],["long:reference"])
+        self.assertEqual(seen[0]["chunk"]["text"],"Original source text.")
+        self.assertEqual(seen[0]["user_entities"][0]["context"],"A context")
+        self.assertNotIn("source_text",seen[0]["user_entities"][0])
+    def test_unknown_compact_id_is_rejected(self):
+        backend=GroundedLocalBackend.__new__(GroundedLocalBackend)
+        backend.emit=lambda *args:None
+        backend.structured=lambda *args,**kw:json.dumps({"relationships":[{"source":"unknown","target":"U1","reference_ids":[]}]})
+        with self.assertRaises(ValueError):backend.relation_call("s",json.dumps(self.payload()))
+
+
 class BoundTests(unittest.TestCase):
     def test_boundary_hit_fails_in_nested_schema(self):
         schema={"type":"object","properties":{"items":{"type":"array","items":{"type":"string","maxLength":3}}}}
@@ -155,6 +186,27 @@ class BoundTests(unittest.TestCase):
         backend.structured=lambda system,user,schema,limit:seen.append(schema) or "{}"
         backend.object("Convert the source into self-contained factual propositions.","source")
         self.assertEqual(seen[0]["properties"]["propositions"]["items"]["maxLength"],600)
+
+
+class StageCheckpointTests(unittest.TestCase):
+    def test_extraction_checkpoint_stops_before_relationship_calls(self):
+        fixture=fixture_module.MethodTests();result=fixture.execute(stop_after="extraction")
+        self.assertEqual((result["status"],result["stage"]),("paused","extraction"))
+        self.assertEqual(fixture.prompts,[])
+        self.assertNotIn("reference_candidates",[stage for stage,data in fixture.events])
+    def test_relations_checkpoint_stops_before_assembly(self):
+        fixture=fixture_module.MethodTests();result=fixture.execute(stop_after="relations")
+        self.assertEqual(result["stage"],"relations")
+        self.assertEqual(len(fixture.prompts),2)
+        self.assertNotIn("assembled_graphs",[stage for stage,data in fixture.events])
+    def test_assembly_checkpoint_stops_before_tagging(self):
+        fixture=fixture_module.MethodTests();result=fixture.execute(stop_after="assembly")
+        self.assertEqual(result["stage"],"assembly")
+        self.assertNotIn("tag_tree",[stage for stage,data in fixture.events])
+    def test_tag_checkpoint_stops_before_answer(self):
+        fixture=fixture_module.MethodTests();result=fixture.execute(stop_after="tag_tree")
+        self.assertEqual(result["stage"],"tag_tree")
+        self.assertNotIn("answer",[stage for stage,data in fixture.events])
 
 
 class SourceInputRepairTests(unittest.TestCase):

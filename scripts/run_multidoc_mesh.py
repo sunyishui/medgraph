@@ -7,6 +7,7 @@ from repro.mesh_graph import mesh_to_graph
 from repro.method_pipeline import run_method
 ap=argparse.ArgumentParser()
 ap.add_argument("--repair",action="store_true",help="Original-source extraction, multiple routes and extractive evidence answers")
+ap.add_argument("--stop-after",choices=["extraction","relations","assembly","tag_tree","answer"],help="Save the chosen stage and exit before starting the next one")
 ap.add_argument("--route-count",type=int,default=2)
 ap.add_argument("--tag-floor",type=float,default=.5)
 args=ap.parse_args()
@@ -58,10 +59,14 @@ try:
    threshold=.6,neighbour_mode="hops",neighbour_limit=2,directed=False,
    extraction_input="source_paragraphs" if args.repair else "propositions",
    route_count=args.route_count if args.repair else 1,
-   tag_min_similarity=args.tag_floor if args.repair else None,refine_answer=not args.repair)
+   tag_min_similarity=args.tag_floor if args.repair else None,refine_answer=not args.repair,stop_after=args.stop_after)
  save("result.json",result)
- (O/"answer.txt").write_text(result["result"]["response"],encoding="utf-8")
- status.update(status="completed_actual_multidoc_run",graph_counts=result["graph_counts"],
+ if result["status"]=="paused":
+  status.update(status="paused_at_stage",stage=result["stage"],seconds=time.monotonic()-started,
+   next_stage_requires_user=True)
+ else:
+  (O/"answer.txt").write_text(result["result"]["response"],encoding="utf-8")
+  status.update(status="completed_actual_multidoc_run",graph_counts=result["graph_counts"],
    refinement_steps=len(result["result"]["refinement_steps"]),seconds=time.monotonic()-started)
  save("status.json",status);print(json.dumps(status),flush=True)
 except Exception as exc:
