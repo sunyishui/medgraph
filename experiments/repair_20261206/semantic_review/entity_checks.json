@@ -1,0 +1,265 @@
+{
+  "stage": "source_grounded_semantic_review",
+  "date": "2026-12-06",
+  "reviewed_commit": "171585e5fdd704c33abbe978d69a679427df7db5",
+  "scope": "仅对实际输入短片段及本次保存输出作逐条文字依据核查，不判断全文结论或临床准确率",
+  "production_graph_modified": false,
+  "new_model_inference_requests": 0,
+  "checks": [
+    {
+      "source_id": "PMC11902993",
+      "chunk_id": "f67afcca-da93-50c1-a287-bdd0e9d98618",
+      "entity_name": "LIFESTYLE CHANGES",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "Lifestyle modifications recommended alongside pharmacological treatments for hypertension",
+      "verdict": "supported_core",
+      "finding": "保留生活方式改变与药物治疗并用的推荐。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 67,
+        "end_char": 115,
+        "quote": "recommended along with pharmacological treatment"
+      }
+    },
+    {
+      "source_id": "PMC11902993",
+      "chunk_id": "f67afcca-da93-50c1-a287-bdd0e9d98618",
+      "entity_name": "PHARMACOLOGICAL TREATMENT",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "Medications used to manage blood pressure in hypertensive patients",
+      "verdict": "supported_core",
+      "finding": "药物治疗背景有据，不能据此推出本研究所有人实际服药。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 90,
+        "end_char": 115,
+        "quote": "pharmacological treatment"
+      }
+    },
+    {
+      "source_id": "PMC11902993",
+      "chunk_id": "f67afcca-da93-50c1-a287-bdd0e9d98618",
+      "entity_name": "HYPERTENSION",
+      "entity_type": "DISEASE OR SYNDROME",
+      "description": "A medical condition characterized by persistently high arterial blood pressure",
+      "verdict": "extra_source_definition",
+      "finding": "疾病名称有据，但 persistently high arterial blood pressure 的定义不在本片段中。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 369,
+        "end_char": 389,
+        "quote": "primary hypertension"
+      }
+    },
+    {
+      "source_id": "PMC11902993",
+      "chunk_id": "f67afcca-da93-50c1-a287-bdd0e9d98618",
+      "entity_name": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) DIET",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "Nutritional intervention designed to lower blood pressure, consisting of a balanced intake of fruits, vegetables, and low-fat dairy products along with moderate protein consumption and limited sodium intake",
+      "verdict": "unsupported_details",
+      "finding": "模型补入水果、蔬菜、低脂乳、蛋白质和钠含量，输入没有这些成分。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 423,
+        "end_char": 447,
+        "quote": "individualized DASH diet"
+      }
+    },
+    {
+      "source_id": "PMC11902993",
+      "chunk_id": "f67afcca-da93-50c1-a287-bdd0e9d98618",
+      "entity_name": "SALT-FREE DIET",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "A dietary approach that restricts the use of salt to manage blood pressure in hypertensive patients",
+      "verdict": "partially_supported",
+      "finding": "无盐饮食名称有据；描述泛化为 restricts the use of salt，未保持干预名称区别，30 人与随访时间丢失。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 263,
+        "end_char": 277,
+        "quote": "salt-free diet"
+      }
+    },
+    {
+      "source_id": "PMC12008643",
+      "chunk_id": "6af23b1d-1684-5a6d-a4e7-40160a4c8725",
+      "entity_name": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH)",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "The DASH diet is a dietary approach aimed at reducing hypertension, considered effective in lowering estimated 10-year ASCVD risk.",
+      "verdict": "partially_supported",
+      "finding": "估计 10 年 ASCVD 风险降低有据；描述增加 aimed at reducing hypertension，需与本片段终点区分。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 67,
+        "end_char": 97,
+        "quote": "lowers estimated 10-year ASCVD"
+      }
+    },
+    {
+      "source_id": "PMC12008643",
+      "chunk_id": "6af23b1d-1684-5a6d-a4e7-40160a4c8725",
+      "entity_name": "ATHEROSCLEROTIC CARDIOVASCULAR DISEASE (ASCVD)",
+      "entity_type": "DISEASE OR SYNDROME",
+      "description": "ASCVD refers to a group of conditions including coronary heart disease and stroke, which is the target for reduction through dietary approaches like DASH.",
+      "verdict": "unsupported_details",
+      "finding": "全称有据，冠心病和卒中的定义不在本次输入中。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 99,
+        "end_char": 137,
+        "quote": "atherosclerotic cardiovascular disease"
+      }
+    },
+    {
+      "source_id": "PMC12008643",
+      "chunk_id": "6af23b1d-1684-5a6d-a4e7-40160a4c8725",
+      "entity_name": "SODIUM REDUCTION",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "Sodium reduction as an intervention strategy to potentially lower ASCVD risk, though its impact on 10-year ASCVD scores remains uncertain in this study.",
+      "verdict": "supported_core",
+      "finding": "保留减钠及 ASCVD 风险影响仍不确定；此节点没有完全丢失限定。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 199,
+        "end_char": 212,
+        "quote": "are uncertain"
+      }
+    },
+    {
+      "source_id": "PMC12008643",
+      "chunk_id": "6af23b1d-1684-5a6d-a4e7-40160a4c8725",
+      "entity_name": "DASH DIET",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "The DASH diet is a dietary pattern designed to reduce hypertension and associated cardiovascular risks like ASCVD.",
+      "verdict": "duplicate_and_extra_claim",
+      "finding": "与同篇另一个 DASH 节点同指且占用实体预算；再次加入 reduce hypertension 的表述。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 302,
+        "end_char": 311,
+        "quote": "DASH diet"
+      }
+    },
+    {
+      "source_id": "PMC12008643",
+      "chunk_id": "6af23b1d-1684-5a6d-a4e7-40160a4c8725",
+      "entity_name": "TYPICAL AMERICAN DIET",
+      "entity_type": "POPULATION GROUP",
+      "description": "A reference diet representing the typical eating habits of Americans, used as an arm in comparison with the DASH diet for evaluating sodium reduction impact on ASCVD risk scores.",
+      "verdict": "type_error",
+      "finding": "比较饮食名称有据，但被标为 POPULATION GROUP；类型错误可影响按类型匹配的跨层候选。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 549,
+        "end_char": 570,
+        "quote": "typical American diet"
+      }
+    },
+    {
+      "source_id": "PMC6031728",
+      "chunk_id": "258d8d77-19df-5bde-9800-7ea8b5398645",
+      "entity_name": "SUPERVISED LIFESTYLE INTERVENTIONS",
+      "entity_type": "RESEARCH ACTIVITY",
+      "description": "A research activity involving dietary and exercise programs for blood pressure management.",
+      "verdict": "needs_revision",
+      "finding": "原文是干预方式，被标为研究活动；描述丢失可能难以实施的限制。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 77,
+        "end_char": 94,
+        "quote": "may be infeasible"
+      }
+    },
+    {
+      "source_id": "PMC6031728",
+      "chunk_id": "258d8d77-19df-5bde-9800-7ea8b5398645",
+      "entity_name": "DIETARY AND EXERCISE PROGRAMS",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "Dietary and exercise programs as therapeutic or preventive procedures to manage blood pressure.",
+      "verdict": "needs_revision",
+      "finding": "只保留笼统饮食/运动，不能代表 DASH 教育组或 DASH+居家运动组。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 46,
+        "end_char": 75,
+        "quote": "dietary and exercise programs"
+      }
+    },
+    {
+      "source_id": "PMC6031728",
+      "chunk_id": "258d8d77-19df-5bde-9800-7ea8b5398645",
+      "entity_name": "PREHYPERTENSION OR MILD HYPERTENSION",
+      "entity_type": "DISEASE OR SYNDROME",
+      "description": "A population group of patients diagnosed with prehypertension or mild hypertension, aged over 20 years.",
+      "verdict": "partially_supported",
+      "finding": "疾病名称和年龄有依据，但描述实际写成人群；85 人和分组丢失。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 289,
+        "end_char": 316,
+        "quote": "patients aged over 20 years"
+      }
+    },
+    {
+      "source_id": "PMC6031728",
+      "chunk_id": "258d8d77-19df-5bde-9800-7ea8b5398645",
+      "entity_name": "BLOOD PRESSURE (BP)",
+      "entity_type": "CLINICAL ATTRIBUTE",
+      "description": "The physiologic function being managed in the intervention study involving lifestyle modifications.",
+      "verdict": "supported_core",
+      "finding": "保留 BP 管理的研究目标；本片段没有给出干预成功降压的结果。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 245,
+        "end_char": 275,
+        "quote": "blood pressure (BP) management"
+      }
+    },
+    {
+      "source_id": "PMC11181626",
+      "chunk_id": "acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "entity_name": "TIME-RESTRICTED EATING",
+      "entity_type": "THERAPEUTIC OR PREVENTIVE PROCEDURE",
+      "description": "Time-restricted eating is a popular form of intermittent fasting that has shown benefits for improving metabolic diseases and cardiometabolic health.",
+      "verdict": "partially_supported",
+      "finding": "保留禁食与代谢健康背景，但丢失对降压作用尚不明确的限定。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 237,
+        "end_char": 252,
+        "quote": "remains unclear"
+      }
+    },
+    {
+      "source_id": "PMC11181626",
+      "chunk_id": "acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "entity_name": "DIETARY APPROACHES TO STOP HYPERTENSION (DASH) GROUP",
+      "entity_type": "POPULATION GROUP",
+      "description": "The DASH group consists of 37 stage 1 primary hypertensive patients without high-risk who are randomly assigned in a study comparing TRE and standard dietary approaches.",
+      "verdict": "needs_revision",
+      "finding": "37 人及一级高血压背景有据；比较被改写成 TRE 对 standard dietary approaches，未正确保持 DASH 对 DASH+TRE。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 473,
+        "end_char": 492,
+        "quote": "or DASH + TRE group"
+      }
+    },
+    {
+      "source_id": "PMC11181626",
+      "chunk_id": "acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "entity_name": "6-WEEK RANDOMIZED CONTROLLED TRIAL",
+      "entity_type": "RESEARCH ACTIVITY",
+      "description": "A 6-week randomized controlled trial was conducted to compare the effects of DASH diet alone versus DASH + Time-restricted eating on primary hypertension patients.",
+      "verdict": "supported_with_omissions",
+      "finding": "6 周随机试验及 DASH 对 DASH+TRE 的比较有据；未保存 74 人总样本与联合组人数。",
+      "evidence": {
+        "offset_basis": "actual extraction input text",
+        "start_char": 254,
+        "end_char": 290,
+        "quote": "A 6-week randomized controlled trial"
+      }
+    }
+  ]
+}

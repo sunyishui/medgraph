@@ -1,0 +1,22 @@
+{
+  "stage": "source_grounded_semantic_review",
+  "date": "2026-12-06",
+  "reviewed_commit": "171585e5fdd704c33abbe978d69a679427df7db5",
+  "scope": "仅对实际输入短片段及本次保存输出作逐条文字依据核查，不判断全文结论或临床准确率",
+  "production_graph_modified": false,
+  "new_model_inference_requests": 0,
+  "entities_matched_to_actual_output": 17,
+  "quote_spans_verified": 17,
+  "generated_relations_matched": 2,
+  "new_relations_approved": 0,
+  "raw_relationships_reviewed": 10,
+  "raw_middle_dangling_rejected": 2,
+  "home_exercise_in_source_bound_entity_text": false,
+  "dash_in_source_bound_entity_text": false,
+  "tre_bp_uncertainty_in_entity_text": false,
+  "sodium_uncertainty_in_entity_text": true,
+  "inference_requests_this_stage": 0,
+  "status": "completed_and_paused",
+  "next_stage_requires_user": true,
+  "next_stage": "fix_extraction_and_relation_semantics"
+}

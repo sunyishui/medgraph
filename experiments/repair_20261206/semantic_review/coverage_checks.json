@@ -1,0 +1,179 @@
+{
+  "stage": "source_grounded_semantic_review",
+  "date": "2026-12-06",
+  "reviewed_commit": "171585e5fdd704c33abbe978d69a679427df7db5",
+  "scope": "仅对实际输入短片段及本次保存输出作逐条文字依据核查，不判断全文结论或临床准确率",
+  "production_graph_modified": false,
+  "new_model_inference_requests": 0,
+  "criterion_note": "本次按原文列出的人工检查项，不是独立标注数据集，不汇总为准确率或泛化召回率",
+  "checks": [
+    {
+      "source_id": "PMC6031728",
+      "criterion": "supervised_feasibility",
+      "label": "监督式干预可能难以落地",
+      "verdict": "missing_qualifier",
+      "finding": "实体保留干预名称，但描述没有可行性限制。"
+    },
+    {
+      "source_id": "PMC6031728",
+      "criterion": "home_exercise_group",
+      "label": "DASH+居家运动组",
+      "verdict": "missing_structured_representation",
+      "finding": "本篇上层节点名称和描述均没有 home-based exercise 或 D+Ex；原文附带段落仍存在。"
+    },
+    {
+      "source_id": "PMC6031728",
+      "criterion": "dash_education_group",
+      "label": "DASH 饮食教育组",
+      "verdict": "missing_structured_representation",
+      "finding": "本篇上层节点没有 DASH 教育组，不能拿其他文献的 DASH 节点补作本篇分组。"
+    },
+    {
+      "source_id": "PMC6031728",
+      "criterion": "advice_control",
+      "label": "建议对照组",
+      "verdict": "missing_structured_representation",
+      "finding": "缺少 advice-only/C group。"
+    },
+    {
+      "source_id": "PMC6031728",
+      "criterion": "sample_and_arms",
+      "label": "85 人及 28/30/27 人分组",
+      "verdict": "partially_preserved",
+      "finding": "疾病/年龄保留，85 人总数及组别人数未结构化。"
+    },
+    {
+      "source_id": "PMC6031728",
+      "criterion": "bp_target",
+      "label": "BP 管理目标",
+      "verdict": "preserved",
+      "finding": "BP 节点有研究目标。"
+    },
+    {
+      "source_id": "PMC11181626",
+      "criterion": "tre_background",
+      "label": "TRE 及代谢健康背景",
+      "verdict": "preserved",
+      "finding": "TRE 实体保留该背景。"
+    },
+    {
+      "source_id": "PMC11181626",
+      "criterion": "bp_uncertainty",
+      "label": "TRE 对原发高血压降压作用不明确",
+      "verdict": "missing_qualifier",
+      "finding": "没有写入 TRE 描述；答案由原文补回。"
+    },
+    {
+      "source_id": "PMC11181626",
+      "criterion": "comparison",
+      "label": "DASH 单独对 DASH+TRE",
+      "verdict": "inconsistent",
+      "finding": "试验节点描述正确，DASH 组和关系描述却改写成 TRE 对标准饮食。"
+    },
+    {
+      "source_id": "PMC11181626",
+      "criterion": "combined_arm",
+      "label": "DASH+TRE 组及 37 人",
+      "verdict": "partially_preserved",
+      "finding": "联合干预在试验描述中存在，但无独立联合组表达及相应人数。"
+    },
+    {
+      "source_id": "PMC11181626",
+      "criterion": "sample",
+      "label": "74 人、一级高血压、非高危",
+      "verdict": "partially_preserved",
+      "finding": "74 人未保存，一级和非高危在 DASH 组描述中出现。"
+    },
+    {
+      "source_id": "PMC11181626",
+      "criterion": "duration",
+      "label": "6 周随机试验",
+      "verdict": "preserved",
+      "finding": "6 周随机试验实体保留。"
+    },
+    {
+      "source_id": "PMC11902993",
+      "criterion": "background",
+      "label": "生活方式与药物治疗并用推荐",
+      "verdict": "preserved",
+      "finding": "两类实体与并用背景存在。"
+    },
+    {
+      "source_id": "PMC11902993",
+      "criterion": "interventions",
+      "label": "DASH 对无盐饮食",
+      "verdict": "partially_preserved",
+      "finding": "两者名称存在，但关系未完整呈现试验比较。"
+    },
+    {
+      "source_id": "PMC11902993",
+      "criterion": "sample",
+      "label": "60 名原发高血压患者",
+      "verdict": "missing_structured_representation",
+      "finding": "疾病保留，60 人丢失。"
+    },
+    {
+      "source_id": "PMC11902993",
+      "criterion": "allocation",
+      "label": "两组各 30 人",
+      "verdict": "missing_structured_representation",
+      "finding": "没有组别及人数结构。"
+    },
+    {
+      "source_id": "PMC11902993",
+      "criterion": "followup",
+      "label": "2 个月随访",
+      "verdict": "missing_structured_representation",
+      "finding": "节点描述未保存随访时长。"
+    },
+    {
+      "source_id": "PMC11902993",
+      "criterion": "unsupported_definition",
+      "label": "没有提供具体 DASH 食物组成",
+      "verdict": "extra_source_addition",
+      "finding": "模型加入水果、蔬菜、乳制品等。"
+    },
+    {
+      "source_id": "PMC12008643",
+      "criterion": "risk_endpoint",
+      "label": "估计 10 年 ASCVD 风险",
+      "verdict": "preserved",
+      "finding": "DASH 描述保留该风险终点；不得混同实际临床事件减少。"
+    },
+    {
+      "source_id": "PMC12008643",
+      "criterion": "sodium_uncertainty",
+      "label": "减钠作用不确定",
+      "verdict": "preserved",
+      "finding": "SODIUM REDUCTION 描述明确保留 uncertain。"
+    },
+    {
+      "source_id": "PMC12008643",
+      "criterion": "sodium_modes",
+      "label": "评估减钠单独及联合 DASH",
+      "verdict": "partially_preserved",
+      "finding": "节点和原始关系含联合评估，但单独处理与完整试验设计未结构化。"
+    },
+    {
+      "source_id": "PMC12008643",
+      "criterion": "bp_range",
+      "label": "收缩压 120–159、舒张压 80–95 mm Hg",
+      "verdict": "missing_structured_representation",
+      "finding": "没有相应人群/血压范围节点描述。"
+    },
+    {
+      "source_id": "PMC12008643",
+      "criterion": "diet_comparison",
+      "label": "DASH 对典型美国饮食",
+      "verdict": "partially_preserved",
+      "finding": "两类饮食存在，但典型美国饮食的类型错误、DASH 重复。"
+    },
+    {
+      "source_id": "PMC12008643",
+      "criterion": "duplicate_dash",
+      "label": "同一 DASH 概念一致表示",
+      "verdict": "duplicate",
+      "finding": "同篇提取了两个近同指 DASH 实体。"
+    }
+  ]
+}

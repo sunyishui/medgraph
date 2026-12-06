@@ -15,7 +15,7 @@ class MeSHTests(unittest.TestCase):
   a={"id":"m","layer":"middle","types":["CLINICAL ATTRIBUTE"],"source_id":"fixture","embedding":[1,0]}
   b={"id":"d","layer":"bottom","taxonomy":"MeSH","types":["MESH_DESCRIPTOR"],"source_id":"fixture","embedding":[1,0]}
   link=reference_candidates([a,b])["links"][0]
-  self.assertEqual(link["type"],"DEFINITION")
+  self.assertEqual(link["type"],"TERMINOLOGY_CANDIDATE")
   self.assertIn("without UMLS",link["matching_policy"])
  def test_non_mesh_type_mismatch_still_not_linked(self):
   a={"id":"m","layer":"middle","types":["TEST"],"source_id":"fixture","embedding":[1,0]}

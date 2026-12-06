@@ -22,8 +22,10 @@ def cosine(a,b):
     return float(a@b/d) if d else 0.0
 
 class TagTree:
-    def __init__(self,embed,summarize,max_levels=12):
+    def __init__(self,embed,summarize,max_levels=12,*,min_similarity=None):
         if max_levels<1:raise ValueError("max_levels must be positive")
+        if min_similarity is not None and (not math.isfinite(min_similarity) or not -1<=min_similarity<=1):raise ValueError("Invalid absolute similarity floor")
+        self.min_similarity=min_similarity
         self.embed=embed;self.summarize=summarize;self.max_levels=max_levels
         self.nodes={};self.roots=[];self.events=[];self._vectors={}
     def vectors(self,tags):
@@ -51,7 +53,8 @@ class TagTree:
             ordered=sorted(pairs,key=lambda x:(-x[0],x[1],x[2]))
             # Finite pair set: ceil(20% * count). Include ties at cutoff to avoid arbitrary exclusion.
             retained=max(1,math.ceil(.2*len(ordered)))
-            threshold=ordered[retained-1][0]
+            dynamic_threshold=ordered[retained-1][0]
+            threshold=dynamic_threshold if self.min_similarity is None else max(dynamic_threshold,self.min_similarity)
             sim={frozenset((a,b)):s for s,a,b in pairs}
             groups=[{n} for n in current]
             for score,a,b in ordered:
@@ -71,7 +74,7 @@ class TagTree:
                 nid=f"level{level}:group{len(merges)}"
                 self.nodes[nid]=TagNode(nid,tags,ids,level)
                 next_layer.append(nid);merges.append({"parent":nid,"children":ids})
-            self.events.append({"level":level,"pair_count":len(pairs),"top_fraction":.2,"cutoff":threshold,"ties":"included","merges":merges})
+            self.events.append({"level":level,"pair_count":len(pairs),"top_fraction":.2,"cutoff":threshold,"dynamic_cutoff":dynamic_threshold,"absolute_floor":self.min_similarity,"ties":"included","merges":merges})
             if len(next_layer)==len(current):break
             current=next_layer
         self.roots=sorted(current)
@@ -86,6 +89,27 @@ class TagTree:
             path.append({"node_id":nid,"score":score,"candidates":[{"node_id":n,"score":s} for s,n in scored]})
             choices=self.nodes[nid].children
         return {"graph_id":self.nodes[path[-1]["node_id"]].graph_id,"path":path}
+    def routes(self,query_tags,count=1):
+        """Rank leaves directly, keeping the actual ancestor path of each leaf.
+        Multi-leaf search is an explicit alternative to greedy single-path search.
+        """
+        if type(count) is not int or count<1:raise ValueError("Positive route count required")
+        if not self.roots:raise ValueError("Tree not built")
+        parents={child:nid for nid,node in self.nodes.items() for child in node.children}
+        leaves=[n for n in self.nodes.values() if n.graph_id is not None]
+        leaves.sort(key=lambda n:(-self.similarity(query_tags,n.tags),n.id))
+        routes=[]
+        for leaf in leaves[:count]:
+            chain=[leaf.id]
+            while chain[-1] in parents:chain.append(parents[chain[-1]])
+            path=[];choices=self.roots
+            for nid in reversed(chain):
+                scored=sorted(((self.similarity(query_tags,self.nodes[n].tags),n) for n in choices),key=lambda x:(-x[0],x[1]))
+                path.append({"node_id":nid,"score":self.similarity(query_tags,self.nodes[nid].tags),
+                             "candidates":[{"node_id":n,"score":v} for v,n in scored]})
+                choices=self.nodes[nid].children
+            routes.append({"graph_id":leaf.graph_id,"path":path,"policy":"global_leaf_similarity"})
+        return routes
     def refine(self,question,initial_response,route,call_llm):
         """Use the SAME descent path, leaf parent first; one real call per ancestor."""
         response=initial_response;steps=[]

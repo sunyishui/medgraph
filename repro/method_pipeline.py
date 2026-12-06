@@ -12,7 +12,15 @@ def run_method(*,top_documents,middle_documents,bottom_graphs,chunker,extract,em
                call_model,token_count,tag,summarize_tags,query_tags,answer,refine,
                question,emit,allow_unreviewed=False,embedding_model,
                threshold=.6,neighbour_mode,neighbour_limit,directed=False,
-               relation_input_budget=3000):
+               relation_input_budget=3000,extraction_input="propositions",
+               route_count=1,tag_min_similarity=None,refine_answer=True,
+               stop_after=None):
+    if stop_after not in {None,"extraction","relations","assembly","tag_tree","answer"}:
+        raise ValueError("Unknown stage checkpoint")
+    def paused(stage,**payload):
+        emit("stage_checkpoint",{"stage":stage,"status":"paused","next_stage_requires_user":True})
+        return {"status":"paused","stage":stage,"semantic_accuracy_verified":False,**payload}
+    if extraction_input not in {"propositions","source_paragraphs"}:raise ValueError("Unknown extraction input policy")
     if not top_documents or not middle_documents or not bottom_graphs:
         raise ValueError("User documents, reference documents and licensed bottom graphs all required")
     ids=[d["id"] for d in top_documents+middle_documents]
@@ -24,8 +32,12 @@ def run_method(*,top_documents,middle_documents,bottom_graphs,chunker,extract,em
             emit("chunks",{"document_id":doc["id"],"layer":layer,"result":chunk_result})
             if not chunk_result["chunks"]:raise ValueError("No chunks generated")
             for chunk in chunk_result["chunks"]:
-                extraction=extract(chunk["text"])
-                emit("extraction",{"chunk_id":chunk["id"],"layer":layer,"output":extraction})
+                source_text="\n\n".join(p["text"] for p in chunk.get("source_paragraphs",[]))
+                if extraction_input=="source_paragraphs" and not source_text.strip():
+                    raise ValueError("Original source paragraphs required; never silently fall back to generated propositions")
+                extraction_text=source_text if extraction_input=="source_paragraphs" else chunk["text"]
+                extraction=extract(extraction_text)
+                emit("extraction",{"chunk_id":chunk["id"],"layer":layer,"input_policy":extraction_input,"input_text":extraction_text,"output":extraction})
                 if extraction.get("review_status")!="approved" and not allow_unreviewed:
                     raise ValueError("Unreviewed extraction requires explicit debug opt-in")
                 merged={}
@@ -37,7 +49,8 @@ def run_method(*,top_documents,middle_documents,bottom_graphs,chunker,extract,em
                     else:
                         merged[name]={"id":name,"name":name,"type":e["entity_type"].upper(),
                             "types":[e["entity_type"].upper()],"context":e["description"],
-                            "source_id":doc["id"],"chunk_id":chunk["id"]}
+                            "source_id":doc["id"],"chunk_id":chunk["id"],
+                            "source_text":source_text,"source_paragraphs":copy.deepcopy(chunk.get("source_paragraphs",[]))}
                 if not merged:raise ValueError("Extraction returned no usable entities")
                 for n in merged.values():
                     n["embedding"]=embed(f'name: {n["name"]}; type: {n["type"]}; context: {n["context"]}')
@@ -53,10 +66,11 @@ def run_method(*,top_documents,middle_documents,bottom_graphs,chunker,extract,em
                 graphs.append({"graph_id":gid,"layer":layer,"embedding_model":embedding_model,
                     "review_status":extraction.get("review_status","unreviewed"),
                     "nodes":list(merged.values()),"edges":edges})
-                chunks[gid]=chunk
+                chunks[gid]={**chunk,"text":extraction_text,"proposition_text":chunk["text"]} if extraction_input=="source_paragraphs" else chunk
     for g in bottom_graphs:
         if g.get("layer")!="bottom":raise ValueError("Bottom input has incorrect layer")
         graphs.append(copy.deepcopy(g))
+    if stop_after=="extraction":return paused("extraction",subgraphs=graphs,normalization_issues=issues)
     # Produce the same global identities used later during assembly.
     indexed=[]
     for g in graphs:
@@ -80,15 +94,19 @@ def run_method(*,top_documents,middle_documents,bottom_graphs,chunker,extract,em
         for r in result["relationships"]:
             g["edges"].append({**r,"source":global_to_local[r["source"]],"target":global_to_local[r["target"]]})
         g["review_status"]="unreviewed"
+    if stop_after=="relations":return paused("relations",subgraphs=graphs,normalization_issues=issues)
     assembled=assemble_three_layers(graphs,threshold=threshold,allow_unreviewed=allow_unreviewed)
     emit("assembled_graphs",assembled)
+    if stop_after=="assembly":return paused("assembly",assembled_graphs=assembled,normalization_issues=issues)
     # Tags are summaries of USER graph entities, not the entire repository catalog.
     tags={g["graph_id"]:tag(g) for g in graphs if g["layer"]=="top"}
-    tree=TagTree(embed,summarize_tags).build(tags)
+    tree=TagTree(embed,summarize_tags,min_similarity=tag_min_similarity).build(tags)
     emit("tag_tree",tree.export())
+    if stop_after=="tag_tree":return paused("tag_tree",assembled_graphs=assembled,tag_tree=tree.export(),normalization_issues=issues)
     result=retrieve_and_answer(question,tree=tree,graphs=assembled["graphs"],query_tags=query_tags,
           embed=embed,answer=answer,refine=refine,neighbour_mode=neighbour_mode,
-          neighbour_limit=neighbour_limit,directed=directed,allow_unreviewed=allow_unreviewed)
+          neighbour_limit=neighbour_limit,directed=directed,allow_unreviewed=allow_unreviewed,
+          route_count=route_count,refine_answer=refine_answer)
     emit("answer",result)
     return {"status":"completed_unreviewed_method_run" if allow_unreviewed else "completed",
        "result":result,"normalization_issues":issues,"graph_counts":assembled["counts"],

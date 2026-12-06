@@ -1,5 +1,12 @@
 # MedGraphRAG 多文档 MeSH 小规模实验
 
+## 原文证据修复模式（2026-12-06）
+
+[修复进度与阶段停点](docs/REPAIR_STATUS.md) · [实际完整运行结果](experiments/repair_20261206/full_run_summary.json) · [本轮回答](experiments/repair_20261206/full_run_answer.txt)。
+
+修复模式已完成一次真实完整运行：37 节点、202 条边，双路径检索，原文证据与来源可回查；101 项程序测试通过。202 条边中有 184 条相似度候选，语义质量仍待核查。支持 `--repair --stop-after relations` 在指定阶段保存并退出。当前停下等待分阶段确认，未更新 Neo4j。下方数字和回答属于历史基线。
+
+
 ## 故障定位与对照实验（2026-11-29）
 
 新增独立实验材料：[中文报告导航](experiments/diagnosis_20261128/README_先读.md) · [问题定位](experiments/diagnosis_20261128/reports/01_问题定位报告.md) · [实际对照结果](experiments/diagnosis_20261128/reports/03_对照实验结果.md) · [上传与运行说明](experiments/diagnosis_20261128/GITHUB_README.md)。包含11次真实本地模型请求、完整中间记录及161条候选关联；原始基线保持不变。医学正确性尚未经过专家核验。
