@@ -1,0 +1,364 @@
+{
+  "selected": [
+    {
+      "evidence_id": "E8c5addc4086ca6e85d9e",
+      "source_id": "PMC11181626",
+      "quote": "Time-restricted eating (TRE), a popular form of intermittent fasting, has shown benefits for improving metabolic diseases and cardiometabolic health.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 0,
+      "end_in_paragraph": 149
+    },
+    {
+      "evidence_id": "Ea07386d73d0775f7fdf4",
+      "source_id": "PMC11181626",
+      "quote": "A 6-week randomized controlled trial was conducted, in which a total of 74 stage 1 primary hypertensive patients without high-risk were randomly assigned to Dietary Approaches to Stop Hypertension (DASH) group (n = 37) or DASH + TRE group (n = 37).",
+      "paragraph_start": 0,
+      "start_in_paragraph": 254,
+      "end_in_paragraph": 502
+    },
+    {
+      "evidence_id": "E4530c7f5c3656260ff6f",
+      "source_id": "PMC11902993",
+      "quote": "One group (n = 30) was given an individualized DASH diet, the other group was given a salt-free diet (n = 30), and the participants were followed for 2-months.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 392,
+      "end_in_paragraph": 551
+    },
+    {
+      "evidence_id": "Ec8b934a480b92bdd9471",
+      "source_id": "PMC11902993",
+      "quote": "Methods This randomized controlled intervention study aimed to compare the effects of a dietary approaches to stop hypertension (DASH) diet and a salt-free diet on blood pressure in hypertension patients.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 118,
+      "end_in_paragraph": 322
+    },
+    {
+      "evidence_id": "E43628e8a52a0718d7858",
+      "source_id": "PMC12008643",
+      "quote": "Methods The DASH-Sodium trial randomized adults with elevated blood pressure (average systolic blood pressure of 120 to 159 mm Hg and average diastolic blood pressure of 80 to 95 mm Hg) to the DASH diet or typical American diet.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 344,
+      "end_in_paragraph": 572
+    },
+    {
+      "evidence_id": "Ec336b3b2b97852ff780b",
+      "source_id": "PMC12008643",
+      "quote": "Background The Dietary Approaches to Stop Hypertension (DASH) diet lowers estimated 10-year ASCVD (atherosclerotic cardiovascular disease) risk.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 1,
+      "end_in_paragraph": 145
+    },
+    {
+      "evidence_id": "E123f699c25341afd1d65",
+      "source_id": "PMC6031728",
+      "quote": "Therefore, this study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 132,
+      "end_in_paragraph": 276
+    },
+    {
+      "evidence_id": "E370653929fe2a28c9b89",
+      "source_id": "PMC6031728",
+      "quote": "Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet education group (D group, n=30), or a DASH and home-based exercise group (D+Ex group, n=27).",
+      "paragraph_start": 0,
+      "start_in_paragraph": 277,
+      "end_in_paragraph": 594
+    }
+  ],
+  "decisions": [
+    {
+      "source_id": "PMC11181626",
+      "candidate_ids": [
+        "E316a6bc94862fb116f3c",
+        "E8c5addc4086ca6e85d9e",
+        "Ea07386d73d0775f7fdf4"
+      ],
+      "selected_ids": [
+        "E8c5addc4086ca6e85d9e",
+        "Ea07386d73d0775f7fdf4"
+      ],
+      "status": "selected"
+    },
+    {
+      "source_id": "PMC11902993",
+      "candidate_ids": [
+        "E4530c7f5c3656260ff6f",
+        "E5b7885f511b74691a767",
+        "Eaf7001c45923dd98c9e2",
+        "Ec8b934a480b92bdd9471"
+      ],
+      "selected_ids": [
+        "E4530c7f5c3656260ff6f",
+        "Ec8b934a480b92bdd9471"
+      ],
+      "status": "selected"
+    },
+    {
+      "source_id": "PMC12008643",
+      "candidate_ids": [
+        "E43628e8a52a0718d7858",
+        "E9f4e275dac44447f14c1",
+        "Ec336b3b2b97852ff780b",
+        "Ef9de7652267fb288a00c"
+      ],
+      "selected_ids": [
+        "E43628e8a52a0718d7858",
+        "Ec336b3b2b97852ff780b"
+      ],
+      "status": "selected"
+    },
+    {
+      "source_id": "PMC6031728",
+      "candidate_ids": [
+        "E123f699c25341afd1d65",
+        "E370653929fe2a28c9b89",
+        "E903b650b1752ebc8dc81"
+      ],
+      "selected_ids": [
+        "E123f699c25341afd1d65",
+        "E370653929fe2a28c9b89"
+      ],
+      "status": "selected"
+    }
+  ],
+  "candidate_count": 14,
+  "processed_count": 14,
+  "semantic_completeness_verified": false,
+  "candidates": [
+    {
+      "evidence_id": "E316a6bc94862fb116f3c",
+      "source_id": "PMC11181626",
+      "quote": "However, the effect of TRE in the regulation of blood pressure in primary hypertension remains unclear.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 150,
+      "end_in_paragraph": 253
+    },
+    {
+      "evidence_id": "E8c5addc4086ca6e85d9e",
+      "source_id": "PMC11181626",
+      "quote": "Time-restricted eating (TRE), a popular form of intermittent fasting, has shown benefits for improving metabolic diseases and cardiometabolic health.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 0,
+      "end_in_paragraph": 149
+    },
+    {
+      "evidence_id": "Ea07386d73d0775f7fdf4",
+      "source_id": "PMC11181626",
+      "quote": "A 6-week randomized controlled trial was conducted, in which a total of 74 stage 1 primary hypertensive patients without high-risk were randomly assigned to Dietary Approaches to Stop Hypertension (DASH) group (n = 37) or DASH + TRE group (n = 37).",
+      "paragraph_start": 0,
+      "start_in_paragraph": 254,
+      "end_in_paragraph": 502
+    },
+    {
+      "evidence_id": "E4530c7f5c3656260ff6f",
+      "source_id": "PMC11902993",
+      "quote": "One group (n = 30) was given an individualized DASH diet, the other group was given a salt-free diet (n = 30), and the participants were followed for 2-months.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 392,
+      "end_in_paragraph": 551
+    },
+    {
+      "evidence_id": "E5b7885f511b74691a767",
+      "source_id": "PMC11902993",
+      "quote": "Background In the management of hypertension lifestyle changes are recommended along with pharmacological treatment.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 1,
+      "end_in_paragraph": 117
+    },
+    {
+      "evidence_id": "Eaf7001c45923dd98c9e2",
+      "source_id": "PMC11902993",
+      "quote": "This study was conducted with 60 patients with primary hypertension.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 323,
+      "end_in_paragraph": 391
+    },
+    {
+      "evidence_id": "Ec8b934a480b92bdd9471",
+      "source_id": "PMC11902993",
+      "quote": "Methods This randomized controlled intervention study aimed to compare the effects of a dietary approaches to stop hypertension (DASH) diet and a salt-free diet on blood pressure in hypertension patients.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 118,
+      "end_in_paragraph": 322
+    },
+    {
+      "evidence_id": "E43628e8a52a0718d7858",
+      "source_id": "PMC12008643",
+      "quote": "Methods The DASH-Sodium trial randomized adults with elevated blood pressure (average systolic blood pressure of 120 to 159 mm Hg and average diastolic blood pressure of 80 to 95 mm Hg) to the DASH diet or typical American diet.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 344,
+      "end_in_paragraph": 572
+    },
+    {
+      "evidence_id": "E9f4e275dac44447f14c1",
+      "source_id": "PMC12008643",
+      "quote": "The effects of dietary sodium reduction on ASCVD risk are uncertain.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 146,
+      "end_in_paragraph": 214
+    },
+    {
+      "evidence_id": "Ec336b3b2b97852ff780b",
+      "source_id": "PMC12008643",
+      "quote": "Background The Dietary Approaches to Stop Hypertension (DASH) diet lowers estimated 10-year ASCVD (atherosclerotic cardiovascular disease) risk.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 1,
+      "end_in_paragraph": 145
+    },
+    {
+      "evidence_id": "Ef9de7652267fb288a00c",
+      "source_id": "PMC12008643",
+      "quote": "This study aims to evaluate the impact of sodium reduction, alone and combined with the DASH diet, on 10-year ASCVD risk scores.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 215,
+      "end_in_paragraph": 343
+    },
+    {
+      "evidence_id": "E123f699c25341afd1d65",
+      "source_id": "PMC6031728",
+      "quote": "Therefore, this study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 132,
+      "end_in_paragraph": 276
+    },
+    {
+      "evidence_id": "E370653929fe2a28c9b89",
+      "source_id": "PMC6031728",
+      "quote": "Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet education group (D group, n=30), or a DASH and home-based exercise group (D+Ex group, n=27).",
+      "paragraph_start": 0,
+      "start_in_paragraph": 277,
+      "end_in_paragraph": 594
+    },
+    {
+      "evidence_id": "E903b650b1752ebc8dc81",
+      "source_id": "PMC6031728",
+      "quote": "Supervised lifestyle interventions, including dietary and exercise programs, may be infeasible to implement in real-world settings.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 0,
+      "end_in_paragraph": 131
+    }
+  ],
+  "answer_evidence": [
+    {
+      "evidence_id": "E316a6bc94862fb116f3c",
+      "source_id": "PMC11181626",
+      "quote": "However, the effect of TRE in the regulation of blood pressure in primary hypertension remains unclear.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 150,
+      "end_in_paragraph": 253
+    },
+    {
+      "evidence_id": "E8c5addc4086ca6e85d9e",
+      "source_id": "PMC11181626",
+      "quote": "Time-restricted eating (TRE), a popular form of intermittent fasting, has shown benefits for improving metabolic diseases and cardiometabolic health.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 0,
+      "end_in_paragraph": 149
+    },
+    {
+      "evidence_id": "Ea07386d73d0775f7fdf4",
+      "source_id": "PMC11181626",
+      "quote": "A 6-week randomized controlled trial was conducted, in which a total of 74 stage 1 primary hypertensive patients without high-risk were randomly assigned to Dietary Approaches to Stop Hypertension (DASH) group (n = 37) or DASH + TRE group (n = 37).",
+      "paragraph_start": 0,
+      "start_in_paragraph": 254,
+      "end_in_paragraph": 502
+    },
+    {
+      "evidence_id": "E4530c7f5c3656260ff6f",
+      "source_id": "PMC11902993",
+      "quote": "One group (n = 30) was given an individualized DASH diet, the other group was given a salt-free diet (n = 30), and the participants were followed for 2-months.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 392,
+      "end_in_paragraph": 551
+    },
+    {
+      "evidence_id": "E5b7885f511b74691a767",
+      "source_id": "PMC11902993",
+      "quote": "Background In the management of hypertension lifestyle changes are recommended along with pharmacological treatment.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 1,
+      "end_in_paragraph": 117
+    },
+    {
+      "evidence_id": "Eaf7001c45923dd98c9e2",
+      "source_id": "PMC11902993",
+      "quote": "This study was conducted with 60 patients with primary hypertension.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 323,
+      "end_in_paragraph": 391
+    },
+    {
+      "evidence_id": "Ec8b934a480b92bdd9471",
+      "source_id": "PMC11902993",
+      "quote": "Methods This randomized controlled intervention study aimed to compare the effects of a dietary approaches to stop hypertension (DASH) diet and a salt-free diet on blood pressure in hypertension patients.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 118,
+      "end_in_paragraph": 322
+    },
+    {
+      "evidence_id": "E43628e8a52a0718d7858",
+      "source_id": "PMC12008643",
+      "quote": "Methods The DASH-Sodium trial randomized adults with elevated blood pressure (average systolic blood pressure of 120 to 159 mm Hg and average diastolic blood pressure of 80 to 95 mm Hg) to the DASH diet or typical American diet.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 344,
+      "end_in_paragraph": 572
+    },
+    {
+      "evidence_id": "E9f4e275dac44447f14c1",
+      "source_id": "PMC12008643",
+      "quote": "The effects of dietary sodium reduction on ASCVD risk are uncertain.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 146,
+      "end_in_paragraph": 214
+    },
+    {
+      "evidence_id": "Ec336b3b2b97852ff780b",
+      "source_id": "PMC12008643",
+      "quote": "Background The Dietary Approaches to Stop Hypertension (DASH) diet lowers estimated 10-year ASCVD (atherosclerotic cardiovascular disease) risk.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 1,
+      "end_in_paragraph": 145
+    },
+    {
+      "evidence_id": "Ef9de7652267fb288a00c",
+      "source_id": "PMC12008643",
+      "quote": "This study aims to evaluate the impact of sodium reduction, alone and combined with the DASH diet, on 10-year ASCVD risk scores.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 215,
+      "end_in_paragraph": 343
+    },
+    {
+      "evidence_id": "E123f699c25341afd1d65",
+      "source_id": "PMC6031728",
+      "quote": "Therefore, this study aimed to evaluate the effectiveness of a home-based lifestyle modification intervention on blood pressure (BP) management.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 132,
+      "end_in_paragraph": 276
+    },
+    {
+      "evidence_id": "E370653929fe2a28c9b89",
+      "source_id": "PMC6031728",
+      "quote": "Eighty-five patients aged over 20 years and diagnosed with prehypertension or mild hypertension were randomly assigned to an advice-only comparison group (C group, n=28), a Dietary Approaches to Stop Hypertension (DASH) diet education group (D group, n=30), or a DASH and home-based exercise group (D+Ex group, n=27).",
+      "paragraph_start": 0,
+      "start_in_paragraph": 277,
+      "end_in_paragraph": 594
+    },
+    {
+      "evidence_id": "E903b650b1752ebc8dc81",
+      "source_id": "PMC6031728",
+      "quote": "Supervised lifestyle interventions, including dietary and exercise programs, may be infeasible to implement in real-world settings.",
+      "paragraph_start": 0,
+      "start_in_paragraph": 0,
+      "end_in_paragraph": 131
+    }
+  ],
+  "context_added_ids": [
+    "E316a6bc94862fb116f3c",
+    "E5b7885f511b74691a767",
+    "Eaf7001c45923dd98c9e2",
+    "E9f4e275dac44447f14c1",
+    "Ef9de7652267fb288a00c",
+    "E903b650b1752ebc8dc81"
+  ],
+  "answer_policy": "complete_original_excerpt_for_each_selected_source"
+}

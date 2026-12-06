@@ -31,6 +31,23 @@ class GroundedAnswerTests(unittest.TestCase):
         self.assertEqual(audit["candidate_count"],3)
         self.assertEqual(audit["processed_count"],3)
         self.assertFalse(audit["semantic_completeness_verified"])
+    def test_qualifier_is_restored_when_model_selects_only_intervention(self):
+        context={"nodes":[{"source_id":"study",
+            "source_paragraphs":[{"text":"Timed eating was studied. Its effect on blood pressure remains unclear."}]}]}
+        text,audit=grounded_answer("Which interventions?",context,
+            lambda q,b:[next(x["evidence_id"] for x in b if x["quote"].startswith("Timed"))],
+            len,input_budget=1000)
+        self.assertIn("remains unclear",text)
+        self.assertEqual(len(audit["selected"]),1)
+        self.assertEqual(len(audit["answer_evidence"]),2)
+        self.assertEqual(len(audit["context_added_ids"]),1)
+    def test_unselected_source_is_not_silently_added_to_answer(self):
+        text,audit=grounded_answer("q",self.context(),
+            lambda q,b:[x["evidence_id"] for x in b] if b[0]["source_id"]=="paper:a" else [],
+            len,input_budget=1000)
+        self.assertNotIn("[paper:b]",text)
+        self.assertEqual(audit["candidate_count"],3)
+        self.assertEqual(len(audit["answer_evidence"]),2)
     def test_unknown_or_cross_source_id_is_rejected(self):
         candidates=source_evidence(self.context())
         other=next(e["evidence_id"] for e in candidates if e["source_id"]=="paper:b")

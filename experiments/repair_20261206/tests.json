@@ -1,0 +1,16 @@
+{
+  "baseline_commit": "2dc7f8f17745b90867b84cb649141b019be307df",
+  "baseline": {
+    "tests": 75,
+    "failures": 0,
+    "errors": 0
+  },
+  "repaired": {
+    "tests": 93,
+    "failures": 0,
+    "errors": 0
+  },
+  "command": "python -B -m unittest discover -s tests -v",
+  "execution": "Windows, existing Python 3.12 project environment; temporary writable checkout populated from repository file contents",
+  "semantic_accuracy_verified": false
+}

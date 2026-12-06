@@ -84,4 +84,14 @@ def grounded_answer(question,context,select,token_count,*,input_budget=1600):
     if not candidates:raise ValueError("Original source evidence missing; rebuild the graph with source paragraphs")
     audit=select_evidence(question,candidates,select,token_count,input_budget=input_budget)
     audit["candidates"]=candidates
-    return render_evidence(audit["selected"]),audit
+    selected_sources={item["source_id"] for item in audit["selected"]}
+    answer_evidence=[item for item in candidates if item["source_id"] in selected_sources]
+    selected_ids={item["evidence_id"] for item in audit["selected"]}
+    audit["answer_evidence"]=answer_evidence
+    audit["context_added_ids"]=[item["evidence_id"] for item in answer_evidence if item["evidence_id"] not in selected_ids]
+    audit["answer_policy"]="complete_original_excerpt_for_each_selected_source"
+    # Model selection may omit a negation, comparator, or feasibility qualifier.
+    # Keep all supplied context of each selected source rather than invent a
+    # keyword-based entailment check. Sources with no selection stay explicit
+    # in the audit; corpus-wide completeness is still not established.
+    return render_evidence(answer_evidence),audit
