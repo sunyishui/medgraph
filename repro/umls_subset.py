@@ -19,6 +19,7 @@ def prepare_subset(folder,cuis,sources,release,max_concepts=1000):
     paths={}
     for name in FIELDS:
         found=list(folder.rglob(name))
+        if not found and name=="MRDEF.RRF":continue
         if len(found)!=1:raise ValueError(f"Need exactly one {name}; found {len(found)}")
         paths[name]=found[0]
     concepts={}
@@ -27,7 +28,7 @@ def prepare_subset(folder,cuis,sources,release,max_concepts=1000):
         node=concepts.setdefault(r[0],{"cui":r[0],"names":[],"definitions":[],"semantic_types":[]})
         entry={"name":r[14],"source":r[11],"code":r[13],"aui":r[7],"is_preferred":r[6]=="Y"}
         if entry not in node["names"]:node["names"].append(entry)
-    for r in rows(paths["MRDEF.RRF"],8):
+    for r in (rows(paths["MRDEF.RRF"],8) if "MRDEF.RRF" in paths else []):
         if r[0] in concepts and r[4] in sources and r[6]=="N":
             item={"text":r[5],"source":r[4],"aui":r[1]}
             if item not in concepts[r[0]]["definitions"]:concepts[r[0]]["definitions"].append(item)
@@ -49,4 +50,5 @@ def prepare_subset(folder,cuis,sources,release,max_concepts=1000):
       "missing_requested_cuis":missing,"status":"subset_prepared" if not missing else "subset_incomplete",
       "scope":"Selected English unsuppressed concepts from explicitly allowed source vocabularies; not a full UMLS graph",
       "not_completed":["Licensed input verification on real release","Source-specific relation interpretation","Neo4j bottom-layer import"],
+      "missing_optional_files":[n for n in ["MRDEF.RRF"] if n not in paths],
       "input_sizes":{n:p.stat().st_size for n,p in paths.items()}}

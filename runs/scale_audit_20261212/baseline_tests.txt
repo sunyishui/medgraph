@@ -1,0 +1,86 @@
+test_boolean_topic_schema (test_bounded_protocol.ProtocolTests.test_boolean_topic_schema) ... ok
+test_proposition_schema (test_bounded_protocol.ProtocolTests.test_proposition_schema) ... ok
+test_summary_not_misclassified_as_proposition (test_bounded_protocol.ProtocolTests.test_summary_not_misclassified_as_proposition) ... ok
+test_documents_do_not_share_chunks (test_chunk_control.ChunkTests.test_documents_do_not_share_chunks) ... ok
+test_empty_semantic_output_fails (test_chunk_control.ChunkTests.test_empty_semantic_output_fails) ... ok
+test_five_paragraph_window_slides (test_chunk_control.ChunkTests.test_five_paragraph_window_slides) ... ok
+test_oversized_proposition_is_not_silently_cut (test_chunk_control.ChunkTests.test_oversized_proposition_is_not_silently_cut) ... ok
+test_preserves_source_offsets (test_chunk_control.ChunkTests.test_preserves_source_offsets) ... ok
+test_real_upstream_prompts_can_be_located (test_chunk_control.ChunkTests.test_real_upstream_prompts_can_be_located) ... ok
+test_token_limit_does_not_drop_propositions (test_chunk_control.ChunkTests.test_token_limit_does_not_drop_propositions) ... ok
+test_topic_change_finalizes_chunk (test_chunk_control.ChunkTests.test_topic_change_finalizes_chunk) ... ok
+test_debug_does_not_relabel_as_approved (test_debug_mode.DebugModeTests.test_debug_does_not_relabel_as_approved) ... ok
+test_debug_still_rejects_missing_endpoints (test_debug_mode.DebugModeTests.test_debug_still_rejects_missing_endpoints) ... ok
+test_default_still_rejects (test_debug_mode.DebugModeTests.test_default_still_rejects) ... ok
+test_changed_negation_rejected (test_evidence.EvidenceTests.test_changed_negation_rejected) ... ok
+test_changed_number_rejected (test_evidence.EvidenceTests.test_changed_number_rejected) ... ok
+test_exact_quote_does_not_prove_claim (test_evidence.EvidenceTests.test_exact_quote_does_not_prove_claim) ... ok
+test_original_offsets_preserved_with_whitespace (test_evidence.EvidenceTests.test_original_offsets_preserved_with_whitespace) ... ok
+test_unknown_endpoint_rejected (test_evidence.EvidenceTests.test_unknown_endpoint_rejected) ... ok
+test_embedding_identity_and_budget (test_graph_assembly.AssemblyTests.test_embedding_identity_and_budget) ... ok
+test_inputs_not_mutated_and_sources_preserved (test_graph_assembly.AssemblyTests.test_inputs_not_mutated_and_sources_preserved) ... ok
+test_invalid_seed_cannot_invoke_answer (test_graph_assembly.AssemblyTests.test_invalid_seed_cannot_invoke_answer) ... ok
+test_missing_layer_is_not_silently_replaced (test_graph_assembly.AssemblyTests.test_missing_layer_is_not_silently_replaced) ... ok
+test_no_other_user_graph_leaks (test_graph_assembly.AssemblyTests.test_no_other_user_graph_leaks) ... ok
+test_same_local_name_is_not_merged_across_layers (test_graph_assembly.AssemblyTests.test_same_local_name_is_not_merged_across_layers) ... ok
+test_two_reference_edges_reach_bottom_with_explicit_hops (test_graph_assembly.AssemblyTests.test_two_reference_edges_reach_bottom_with_explicit_hops) ... ok
+test_unreviewed_layer_rejected (test_graph_assembly.AssemblyTests.test_unreviewed_layer_rejected) ... ok
+test_hierarchy_and_scope_preserved (test_mesh_graph.MeSHTests.test_hierarchy_and_scope_preserved) ... ok
+test_mesh_match_is_explicit_exception (test_mesh_graph.MeSHTests.test_mesh_match_is_explicit_exception) ... ok
+test_non_mesh_type_mismatch_still_not_linked (test_mesh_graph.MeSHTests.test_non_mesh_type_mismatch_still_not_linked) ... ok
+test_all_stages_and_actual_reference_payload (test_method_pipeline.MethodTests.test_all_stages_and_actual_reference_payload) ... ok
+test_duplicate_document_ids_rejected (test_method_pipeline.MethodTests.test_duplicate_document_ids_rejected) ... ok
+test_missing_bottom_fails_before_semantic_callbacks (test_method_pipeline.MethodTests.test_missing_bottom_fails_before_semantic_callbacks) ... ok
+test_strict_mode_not_silently_approved (test_method_pipeline.MethodTests.test_strict_mode_not_silently_approved) ... ok
+test_top_original_relationships_replaced_by_conditioned_ones (test_method_pipeline.MethodTests.test_top_original_relationships_replaced_by_conditioned_ones) ... ok
+test_duplicate_identity_rejected (test_pipeline.PipelineTests.test_duplicate_identity_rejected) ... ok
+test_missing_source_rejected (test_pipeline.PipelineTests.test_missing_source_rejected) ... ok
+test_mixed_vector_dimensions_rejected (test_pipeline.PipelineTests.test_mixed_vector_dimensions_rejected) ... ok
+test_reference_direction_and_provenance (test_pipeline.PipelineTests.test_reference_direction_and_provenance) ... ok
+test_route_context_and_reverse_path (test_pipeline.PipelineTests.test_route_context_and_reverse_path) ... ok
+test_type_and_threshold_strictness (test_pipeline.PipelineTests.test_type_and_threshold_strictness) ... ok
+test_unreviewed_graph_stops_before_model (test_pipeline.PipelineTests.test_unreviewed_graph_stops_before_model) ... ok
+test_bad_endpoints_and_invented_references_rejected (test_reference_relations.ReferenceRelationTests.test_bad_endpoints_and_invented_references_rejected) ... ok
+test_budget_failure_does_not_call_model (test_reference_relations.ReferenceRelationTests.test_budget_failure_does_not_call_model) ... ok
+test_debug_keeps_wrong_reference_with_explicit_alignment_flag (test_reference_relations.ReferenceRelationTests.test_debug_keeps_wrong_reference_with_explicit_alignment_flag) ... ok
+test_different_user_chunk_rejected (test_reference_relations.ReferenceRelationTests.test_different_user_chunk_rejected) ... ok
+test_failed_batch_discards_partial_accepted_records (test_reference_relations.ReferenceRelationTests.test_failed_batch_discards_partial_accepted_records) ... ok
+test_invalid_json_retained_without_partial_graph (test_reference_relations.ReferenceRelationTests.test_invalid_json_retained_without_partial_graph) ... ok
+test_linked_reference_is_actually_in_model_input (test_reference_relations.ReferenceRelationTests.test_linked_reference_is_actually_in_model_input) ... ok
+test_no_reference_is_not_fabricated (test_reference_relations.ReferenceRelationTests.test_no_reference_is_not_fabricated) ... ok
+test_source_and_reference_provenance_survives (test_reference_relations.ReferenceRelationTests.test_source_and_reference_provenance_survives) ... ok
+test_direction_is_explicit (test_retrieval_quality.RetrievalTests.test_direction_is_explicit) ... ok
+test_hop_and_count_are_not_confused (test_retrieval_quality.RetrievalTests.test_hop_and_count_are_not_confused) ... ok
+test_passing_structure_is_not_called_semantically_verified (test_retrieval_quality.RetrievalTests.test_passing_structure_is_not_called_semantically_verified) ... ok
+test_ranking_uses_query_similarity (test_retrieval_quality.RetrievalTests.test_ranking_uses_query_similarity) ... ok
+test_self_disavowed_edge_is_flagged (test_retrieval_quality.RetrievalTests.test_self_disavowed_edge_is_flagged) ... ok
+test_every_leaf_present_exactly_once (test_tag_tree.TreeTests.test_every_leaf_present_exactly_once) ... ok
+test_invalid_empty_tags (test_tag_tree.TreeTests.test_invalid_empty_tags) ... ok
+test_max_depth_keeps_forest (test_tag_tree.TreeTests.test_max_depth_keeps_forest) ... ok
+test_refinement_is_reverse_ancestor_path (test_tag_tree.TreeTests.test_refinement_is_reverse_ancestor_path) ... ok
+test_route_chooses_relevant_leaf (test_tag_tree.TreeTests.test_route_chooses_relevant_leaf) ... ok
+test_single_leaf (test_tag_tree.TreeTests.test_single_leaf) ... ok
+test_zero_vector (test_tag_tree.TreeTests.test_zero_vector) ... ok
+test_missing_subset_refused (test_umls_graph.UMLSGraphTests.test_missing_subset_refused) ... ok
+test_name_type_and_definition_are_in_embedding (test_umls_graph.UMLSGraphTests.test_name_type_and_definition_are_in_embedding) ... ok
+test_no_invented_relation_decoding (test_umls_graph.UMLSGraphTests.test_no_invented_relation_decoding) ... ok
+test_second_to_first_direction_preserves_atom_fields (test_umls_graph.UMLSGraphTests.test_second_to_first_direction_preserves_atom_fields) ... ok
+test_malformed_rows_fail_instead_of_shifted_fields (test_umls_subset.SubsetTests.test_malformed_rows_fail_instead_of_shifted_fields) ... ok
+test_preserves_ids_definitions_and_raw_relationship (test_umls_subset.SubsetTests.test_preserves_ids_definitions_and_raw_relationship) ... ok
+test_requires_explicit_scope (test_umls_subset.SubsetTests.test_requires_explicit_scope) ... ok
+test_source_filter_prevents_unselected_vocabularies (test_umls_subset.SubsetTests.test_source_filter_prevents_unselected_vocabularies) ... ok
+test_suppressed_concepts_not_imported (test_umls_subset.SubsetTests.test_suppressed_concepts_not_imported) ... ok
+test_original_parser_loses_parenthesized_entity (test_upstream_parser.ParserTests.test_original_parser_loses_parenthesized_entity) ... ok
+test_patched_parser_handles_multiline_context (test_upstream_parser.ParserTests.test_patched_parser_handles_multiline_context) ... ok
+test_patched_parser_preserves_parenthesized_entity_and_relationship (test_upstream_parser.ParserTests.test_patched_parser_preserves_parenthesized_entity_and_relationship) ... ok
+
+----------------------------------------------------------------------
+Ran 75 tests in 0.026s
+
+OK
+  [Entity Extraction] 正在提取实体和关系...
+  ✅ 提取了 0 个实体，0 个关系
+  [Entity Extraction] 正在提取实体和关系...
+  ✅ 提取了 1 个实体，0 个关系
+  [Entity Extraction] 正在提取实体和关系...
+  ✅ 提取了 2 个实体，1 个关系

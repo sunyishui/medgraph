@@ -5,7 +5,7 @@ def inspect(root):
     result={"status":"missing_inputs","scope":"Presence and first 100 nonblank rows only; does not verify authorization or full dataset","files":{}}
     for name,fields in REQUIRED.items():
         candidates=sorted(root.rglob(name)) if root.exists() else []
-        item={"found":len(candidates),"expected_columns":fields,"sampled_rows":0,"malformed_rows":[]}
+        item={"required":name!="MRDEF.RRF","found":len(candidates),"expected_columns":fields,"sampled_rows":0,"malformed_rows":[]}
         if len(candidates)==1:
             path=candidates[0]
             item["bytes"]=path.stat().st_size
@@ -19,7 +19,7 @@ def inspect(root):
                     if item["sampled_rows"]>=100:break
             item["usable_sample"]=item["sampled_rows"]>0 and not item["malformed_rows"]
         result["files"][name]=item
-    if all(x.get("usable_sample",False) for x in result["files"].values()):
+    if all(x.get("usable_sample",False) for x in result["files"].values() if x["required"]):
         result["status"]="sample_shapes_ok"
     return result
 if __name__=="__main__":

@@ -29,6 +29,12 @@ class SubsetTests(unittest.TestCase):
     def test_malformed_rows_fail_instead_of_shifted_fields(self):
         self.write("MRREL.RRF",[["BAD"]])
         with self.assertRaises(ValueError):prepare_subset(self.p,["C0000001"],["TEST"],"FORMAT_TEST_ONLY")
+    def test_definitions_file_is_optional(self):
+        (self.p/"MRDEF.RRF").unlink()
+        d=prepare_subset(self.p,["C0000001"],["TEST"],"FORMAT_TEST_ONLY")
+        self.assertEqual(d["status"],"subset_prepared")
+        self.assertEqual(d["concepts"][0]["definitions"],[])
+        self.assertEqual(d["missing_optional_files"],["MRDEF.RRF"])
     def test_requires_explicit_scope(self):
         with self.assertRaises(ValueError):prepare_subset(self.p,[],["TEST"],"FORMAT_TEST_ONLY")
 if __name__=="__main__":unittest.main()

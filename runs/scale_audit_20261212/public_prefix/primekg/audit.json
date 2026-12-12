@@ -1,0 +1,44 @@
+{
+  "status": "audited",
+  "input": "/workspace/scratch/0d413547e9cb/external_kg_inputs/primekg-public-prefix.csv",
+  "bytes": 2120672,
+  "rows": 23551,
+  "valid_rows": 23551,
+  "invalid_rows": 0,
+  "duplicate_edges": 0,
+  "conflicting_node_records": 0,
+  "max_rows": null,
+  "sample_kind": "full_file",
+  "clinical_evidence": false,
+  "cui_mapping_performed": false,
+  "missing_values": {},
+  "relation_counts": {
+    "protein_protein": 23551
+  },
+  "endpoint_occurrences_by_type": {
+    "gene/protein": 47102
+  },
+  "endpoint_occurrences_by_source": {
+    "NCBI": 47102
+  },
+  "elapsed_seconds": 0.9160056570000279,
+  "columns": [
+    "relation",
+    "display_relation",
+    "x_index",
+    "x_id",
+    "x_type",
+    "x_name",
+    "x_source",
+    "y_index",
+    "y_id",
+    "y_type",
+    "y_name",
+    "y_source"
+  ],
+  "nodes": 11867,
+  "unique_directed_edges": 23551,
+  "truncated": false,
+  "sqlite_bytes": 17223680,
+  "duplicate_definition": "same directed source/predicate/target; reciprocal edges retained"
+}

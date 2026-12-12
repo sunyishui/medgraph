@@ -1,0 +1,526 @@
+{
+  "status": "OK",
+  "data": {
+    "id": 4887685,
+    "identifier": "DVN/IXA7BM",
+    "persistentUrl": "https://doi.org/10.7910/DVN/IXA7BM",
+    "protocol": "doi",
+    "authority": "10.7910",
+    "separator": "/",
+    "publisher": "Harvard Dataverse",
+    "publicationDate": "2022-04-25",
+    "storageIdentifier": "s3://10.7910/DVN/IXA7BM",
+    "effectiveDatasetFileCountLimit": 1000,
+    "datasetFileUploadsAvailable": 989,
+    "datasetType": "dataset",
+    "locks": [],
+    "latestVersion": {
+      "id": 326818,
+      "datasetId": 4887685,
+      "datasetPersistentId": "doi:10.7910/DVN/IXA7BM",
+      "datasetType": "dataset",
+      "storageIdentifier": "s3://10.7910/DVN/IXA7BM",
+      "versionNumber": 2,
+      "internalVersionNumber": 9,
+      "versionMinorNumber": 1,
+      "versionState": "RELEASED",
+      "latestVersionPublishingState": "RELEASED",
+      "deaccessionLink": "",
+      "UNF": "UNF:6:xMOlvJMyCfiXQmpY7X9Gbg==",
+      "lastUpdateTime": "2022-05-02T18:39:28Z",
+      "releaseTime": "2022-05-02T18:39:28Z",
+      "createTime": "2022-05-02T18:32:29Z",
+      "publicationDate": "2022-04-25",
+      "citationDate": "2022-04-25",
+      "effectiveDatasetFileCountLimit": 1000,
+      "datasetFileUploadsAvailable": 989,
+      "license": {
+        "name": "CC0 1.0",
+        "uri": "http://creativecommons.org/publicdomain/zero/1.0",
+        "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+        "rightsIdentifier": "CC0-1.0",
+        "rightsIdentifierScheme": "SPDX",
+        "schemeUri": "https://spdx.org/licenses/",
+        "languageCode": "en"
+      },
+      "fileAccessRequest": false,
+      "metadataBlocks": {
+        "citation": {
+          "displayName": "Citation Metadata",
+          "name": "citation",
+          "fields": [
+            {
+              "typeName": "title",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "PrimeKG"
+            },
+            {
+              "typeName": "subtitle",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "Building a knowledge graph to enable precision medicine"
+            },
+            {
+              "typeName": "alternativeURL",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "https://zitniklab.hms.harvard.edu/projects/PrimeKG/"
+            },
+            {
+              "typeName": "author",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "authorName": {
+                    "typeName": "authorName",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Chandak, Payal"
+                  },
+                  "authorAffiliation": {
+                    "typeName": "authorAffiliation",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Harvard-MIT Health Sciences and Technology"
+                  },
+                  "authorIdentifierScheme": {
+                    "typeName": "authorIdentifierScheme",
+                    "multiple": false,
+                    "typeClass": "controlledVocabulary",
+                    "value": "ORCID"
+                  },
+                  "authorIdentifier": {
+                    "typeName": "authorIdentifier",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "0000-0003-1097-803X"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "datasetContact",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "datasetContactName": {
+                    "typeName": "datasetContactName",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Chandak, Payal"
+                  },
+                  "datasetContactAffiliation": {
+                    "typeName": "datasetContactAffiliation",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Harvard-MIT Health Sciences and Technology"
+                  },
+                  "datasetContactEmail": {
+                    "typeName": "datasetContactEmail",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "chandak@mit.edu"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "dsDescription",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "dsDescriptionValue": {
+                    "typeName": "dsDescriptionValue",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Here, we present the Precision Medicine Knowledge Graph (PrimeKG). This resource provides a holistic view of diseases. We have integrated 20 high-quality datasets, biorepositories and ontologies to curate this knowledge graph. PrimeKG systematically captures information about 17,080 diseases with 4,050,249 relationships representing various major biological scales, including diseases, drugs, genes, proteins, exposures, phenotypes, drug side effects, molecular functions, cellular components, biological processes, anatomical regions, and pathways. Disease nodes in our multi-relational knowledge graph are densely connected to every other node type. PrimeKG's rich graph structure is supplemented with textual descriptions of clinical guidelines for drug and disease nodes to enable multi-modal disease exploration. To get started with using PrimeKG, please explore our project website: https://zitniklab.hms.harvard.edu/projects/PrimeKG/"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "subject",
+              "multiple": true,
+              "typeClass": "controlledVocabulary",
+              "value": [
+                "Computer and Information Science",
+                "Medicine, Health and Life Sciences"
+              ]
+            },
+            {
+              "typeName": "publication",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "publicationCitation": {
+                    "typeName": "publicationCitation",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Building a knowledge graph to enable precision medicine. Payal Chandak*, Kexin Huang*, and Marinka Zitnik. bioRxiv 2022.05.01.489928; doi: https://doi.org/10.1101/2022.05.01.489928"
+                  },
+                  "publicationURL": {
+                    "typeName": "publicationURL",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "https://www.biorxiv.org/content/10.1101/2022.05.01.489928v1"
+                  }
+                }
+              ]
+            },
+            {
+              "typeName": "depositor",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "Chandak, Payal"
+            },
+            {
+              "typeName": "dateOfDeposit",
+              "multiple": false,
+              "typeClass": "primitive",
+              "value": "2021-07-12"
+            },
+            {
+              "typeName": "software",
+              "multiple": true,
+              "typeClass": "compound",
+              "value": [
+                {
+                  "softwareName": {
+                    "typeName": "softwareName",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "Github repository"
+                  },
+                  "softwareVersion": {
+                    "typeName": "softwareVersion",
+                    "multiple": false,
+                    "typeClass": "primitive",
+                    "value": "https://github.com/mims-harvard/PrimeKG"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "files": [
+        {
+          "label": "disease_features.tab",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6180618,
+            "persistentId": "",
+            "filename": "disease_features.tab",
+            "contentType": "text/tab-separated-values",
+            "friendlyType": "Tab-Delimited",
+            "filesize": 113534270,
+            "storageIdentifier": "s3://dvn-cloud:1805e6a965a-6fdd30e567cb",
+            "originalFileFormat": "text/csv",
+            "originalFormatLabel": "Comma Separated Values",
+            "originalFileSize": 112416299,
+            "originalFileName": "disease_features.csv",
+            "UNF": "UNF:6:fl82V6OyICGEvS8glV6DLA==",
+            "rootDataFileId": -1,
+            "md5": "8b38e95c5d31044deb207d6892130eb4",
+            "checksum": {
+              "type": "MD5",
+              "value": "8b38e95c5d31044deb207d6892130eb4"
+            },
+            "tabularData": true,
+            "creationDate": "2022-04-24",
+            "publicationDate": "2022-04-25",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        },
+        {
+          "label": "drug_features.tab",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6180619,
+            "persistentId": "",
+            "filename": "drug_features.tab",
+            "contentType": "text/tab-separated-values",
+            "friendlyType": "Tab-Delimited",
+            "filesize": 10030011,
+            "storageIdentifier": "s3://dvn-cloud:1805e6aa6c5-db40764ed713",
+            "originalFileFormat": "text/csv",
+            "originalFormatLabel": "Comma Separated Values",
+            "originalFileSize": 9794797,
+            "originalFileName": "drug_features.csv",
+            "UNF": "UNF:6:E/ut4kG/XSiJJ00dkuYB4A==",
+            "rootDataFileId": -1,
+            "md5": "1eae9bb880675d4a26e9900c400dd4c8",
+            "checksum": {
+              "type": "MD5",
+              "value": "1eae9bb880675d4a26e9900c400dd4c8"
+            },
+            "tabularData": true,
+            "creationDate": "2022-04-24",
+            "publicationDate": "2022-04-25",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        },
+        {
+          "label": "edges.csv",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6180616,
+            "persistentId": "",
+            "filename": "edges.csv",
+            "contentType": "text/csv",
+            "friendlyType": "Comma Separated Values",
+            "filesize": 386582390,
+            "storageIdentifier": "s3://dvn-cloud:1805e69de19-31377b621f41",
+            "rootDataFileId": -1,
+            "md5": "5d4d211a22e88544b78fde2735e797bc",
+            "checksum": {
+              "type": "MD5",
+              "value": "5d4d211a22e88544b78fde2735e797bc"
+            },
+            "tabularData": false,
+            "creationDate": "2022-04-24",
+            "publicationDate": "2022-04-25",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        },
+        {
+          "label": "kg.csv",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6180620,
+            "persistentId": "",
+            "filename": "kg.csv",
+            "contentType": "text/csv",
+            "friendlyType": "Comma Separated Values",
+            "filesize": 981751236,
+            "storageIdentifier": "s3://dvn-cloud:1805e679c4c-72137dbedbf1",
+            "rootDataFileId": -1,
+            "md5": "aac8191d4fbc5bf09cdf8c3c78b4e75f",
+            "checksum": {
+              "type": "MD5",
+              "value": "aac8191d4fbc5bf09cdf8c3c78b4e75f"
+            },
+            "tabularData": false,
+            "creationDate": "2022-04-24",
+            "publicationDate": "2022-04-25",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        },
+        {
+          "label": "kg_giant.csv",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6180625,
+            "persistentId": "",
+            "filename": "kg_giant.csv",
+            "contentType": "text/csv",
+            "friendlyType": "Comma Separated Values",
+            "filesize": 893328974,
+            "storageIdentifier": "s3://dvn-cloud:1805e849824-762702de731c",
+            "rootDataFileId": -1,
+            "md5": "238077fcb9bcf7f56c81dd9de9f4cf66",
+            "checksum": {
+              "type": "MD5",
+              "value": "238077fcb9bcf7f56c81dd9de9f4cf66"
+            },
+            "tabularData": false,
+            "creationDate": "2022-04-24",
+            "publicationDate": "2022-04-25",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        },
+        {
+          "label": "kg_grouped.csv",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6180626,
+            "persistentId": "",
+            "filename": "kg_grouped.csv",
+            "contentType": "text/csv",
+            "friendlyType": "Comma Separated Values",
+            "filesize": 888336264,
+            "storageIdentifier": "s3://dvn-cloud:1805e89702a-45b640d22fff",
+            "rootDataFileId": -1,
+            "md5": "d5a62b57e742786b485302cf1f39450e",
+            "checksum": {
+              "type": "MD5",
+              "value": "d5a62b57e742786b485302cf1f39450e"
+            },
+            "tabularData": false,
+            "creationDate": "2022-04-24",
+            "publicationDate": "2022-04-25",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        },
+        {
+          "label": "kg_grouped_diseases_bert_map.tab",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6180623,
+            "persistentId": "",
+            "filename": "kg_grouped_diseases_bert_map.tab",
+            "contentType": "text/tab-separated-values",
+            "friendlyType": "Tab-Delimited",
+            "filesize": 1402368,
+            "storageIdentifier": "s3://dvn-cloud:1805e84a9d2-4460990e95c4",
+            "originalFileFormat": "text/csv",
+            "originalFormatLabel": "Comma Separated Values",
+            "originalFileSize": 1334344,
+            "originalFileName": "kg_grouped_diseases_bert_map.csv",
+            "UNF": "UNF:6:Zw9phCsFR1AmcAJgYFkjiw==",
+            "rootDataFileId": -1,
+            "md5": "a766b7e890ebce73810aee72b49c1171",
+            "checksum": {
+              "type": "MD5",
+              "value": "a766b7e890ebce73810aee72b49c1171"
+            },
+            "tabularData": true,
+            "creationDate": "2022-04-24",
+            "publicationDate": "2022-04-25",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        },
+        {
+          "label": "kg_grouped_diseases.tab",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6180624,
+            "persistentId": "",
+            "filename": "kg_grouped_diseases.tab",
+            "contentType": "text/tab-separated-values",
+            "friendlyType": "Tab-Delimited",
+            "filesize": 2915442,
+            "storageIdentifier": "s3://dvn-cloud:1805e84adfe-ec41303a670e",
+            "originalFileFormat": "text/csv",
+            "originalFormatLabel": "Comma Separated Values",
+            "originalFileSize": 2710666,
+            "originalFileName": "kg_grouped_diseases.csv",
+            "UNF": "UNF:6:GMcqUiLB2J7HKQM08hMyLA==",
+            "rootDataFileId": -1,
+            "md5": "1638be1573eefa8820da19bf8ee4ba9f",
+            "checksum": {
+              "type": "MD5",
+              "value": "1638be1573eefa8820da19bf8ee4ba9f"
+            },
+            "tabularData": true,
+            "creationDate": "2022-04-24",
+            "publicationDate": "2022-04-25",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        },
+        {
+          "label": "kg_raw.csv",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6180622,
+            "persistentId": "",
+            "filename": "kg_raw.csv",
+            "contentType": "text/csv",
+            "friendlyType": "Comma Separated Values",
+            "filesize": 893347412,
+            "storageIdentifier": "s3://dvn-cloud:1805e8e651e-7db5bfe4d869",
+            "rootDataFileId": -1,
+            "md5": "59ad76adf3ba586c36b1c1e071effee1",
+            "checksum": {
+              "type": "MD5",
+              "value": "59ad76adf3ba586c36b1c1e071effee1"
+            },
+            "tabularData": false,
+            "creationDate": "2022-04-24",
+            "publicationDate": "2022-04-25",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        },
+        {
+          "label": "nodes.tab",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6180617,
+            "persistentId": "",
+            "filename": "nodes.tab",
+            "contentType": "text/tab-separated-values",
+            "friendlyType": "Tab-Delimited",
+            "filesize": 8893757,
+            "storageIdentifier": "s3://dvn-cloud:1805e69f00e-fcf0acc588bb",
+            "originalFileFormat": "text/csv",
+            "originalFormatLabel": "Comma Separated Values",
+            "originalFileSize": 7869553,
+            "originalFileName": "nodes.csv",
+            "UNF": "UNF:6:4tpdOT6mYCXVm4muYwe/7Q==",
+            "rootDataFileId": -1,
+            "md5": "7f9ab4109c54049e819ecd14e15a6038",
+            "checksum": {
+              "type": "MD5",
+              "value": "7f9ab4109c54049e819ecd14e15a6038"
+            },
+            "tabularData": true,
+            "creationDate": "2022-04-24",
+            "publicationDate": "2022-04-25",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        },
+        {
+          "label": "README.txt",
+          "restricted": false,
+          "version": 1,
+          "datasetVersionId": 326818,
+          "dataFile": {
+            "id": 6191270,
+            "persistentId": "",
+            "filename": "README.txt",
+            "contentType": "text/plain",
+            "friendlyType": "Plain Text",
+            "filesize": 3137,
+            "storageIdentifier": "s3://dvn-cloud:18071ffa576-3f4f3418677b",
+            "rootDataFileId": -1,
+            "md5": "608e37d4808bb97643186a1b6dc8f307",
+            "checksum": {
+              "type": "MD5",
+              "value": "608e37d4808bb97643186a1b6dc8f307"
+            },
+            "tabularData": false,
+            "creationDate": "2022-04-28",
+            "publicationDate": "2022-04-28",
+            "lastUpdateTime": "2022-05-02T18:39:28Z",
+            "fileAccessRequest": false
+          }
+        }
+      ]
+    }
+  }
+}

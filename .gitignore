@@ -19,3 +19,11 @@ __pycache__/
 runs/*process*.json
 runs/active_model.json
 upstream/.git/
+
+# Scale inputs and staging: retain only reports, never raw/limited-license data
+/external_kg_inputs/
+**/*.RRF
+**/*.sqlite
+**/*.sqlite-journal
+**/*.sqlite-wal
+**/*.sqlite-shm

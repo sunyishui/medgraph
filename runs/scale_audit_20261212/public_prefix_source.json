@@ -1,0 +1,22 @@
+{
+  "source": "https://dataverse.harvard.edu/api/access/datafile/6180620",
+  "downloaded_bytes": 2097152,
+  "retained_complete_rows": 23551,
+  "csv_columns": [
+    "relation",
+    "display_relation",
+    "x_index",
+    "x_id",
+    "x_type",
+    "x_name",
+    "x_source",
+    "y_index",
+    "y_id",
+    "y_type",
+    "y_name",
+    "y_source"
+  ],
+  "sample_kind": "public_file_byte_prefix_not_user_local_csv",
+  "sha256": "05e5f01db2220117649ce574ac0ae544e5959523b088a317b9b363555c42cf23",
+  "representative": false
+}
