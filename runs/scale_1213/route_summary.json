@@ -1,0 +1,114 @@
+[
+  {
+    "target": "PMC6031728",
+    "candidate": {
+      "node_id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+      "score": 0.6306045128814679
+    },
+    "expanded_sources": [
+      "PMC11902993",
+      "PMC12008643",
+      "PMC6031728"
+    ],
+    "count": 19,
+    "union": 24
+  },
+  {
+    "target": "PMC6031728",
+    "candidate": {
+      "node_id": "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "score": 0.6006492690664318
+    },
+    "expanded_sources": [
+      "PMC11181626",
+      "PMC11902993",
+      "PMC12008643"
+    ],
+    "count": 19,
+    "union": 24
+  },
+  {
+    "target": "PMC11181626",
+    "candidate": {
+      "node_id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+      "score": 0.6482755910784859
+    },
+    "expanded_sources": [
+      "PMC11902993",
+      "PMC12008643",
+      "PMC6031728"
+    ],
+    "count": 19,
+    "union": 24
+  },
+  {
+    "target": "PMC11181626",
+    "candidate": {
+      "node_id": "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "score": 0.6292498469405206
+    },
+    "expanded_sources": [
+      "PMC11181626",
+      "PMC11902993",
+      "PMC12008643"
+    ],
+    "count": 19,
+    "union": 24
+  },
+  {
+    "target": "PMC11902993",
+    "candidate": {
+      "node_id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+      "score": 0.6430799052705767
+    },
+    "expanded_sources": [
+      "PMC11902993",
+      "PMC12008643",
+      "PMC6031728"
+    ],
+    "count": 19,
+    "union": 25
+  },
+  {
+    "target": "PMC11902993",
+    "candidate": {
+      "node_id": "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "score": 0.6047763596326079
+    },
+    "expanded_sources": [
+      "PMC11181626",
+      "PMC11902993",
+      "PMC12008643"
+    ],
+    "count": 19,
+    "union": 25
+  },
+  {
+    "target": "PMC12008643",
+    "candidate": {
+      "node_id": "leaf:top:258d8d77-19df-5bde-9800-7ea8b5398645",
+      "score": 0.641488610025647
+    },
+    "expanded_sources": [
+      "PMC11902993",
+      "PMC12008643",
+      "PMC6031728"
+    ],
+    "count": 19,
+    "union": 24
+  },
+  {
+    "target": "PMC12008643",
+    "candidate": {
+      "node_id": "leaf:top:acb3617a-c113-50e2-928d-bf327a56cc3d",
+      "score": 0.6240402137534862
+    },
+    "expanded_sources": [
+      "PMC11181626",
+      "PMC11902993",
+      "PMC12008643"
+    ],
+    "count": 19,
+    "union": 24
+  }
+]
